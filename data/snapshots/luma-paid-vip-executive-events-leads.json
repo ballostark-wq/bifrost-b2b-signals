@@ -1,7 +1,7 @@
 {
   "slug": "luma-paid-vip-executive-events-leads",
   "actor_id": "ACT-025",
-  "refreshed_at_utc": "2026-11-29T05:56:36Z",
+  "refreshed_at_utc": "2026-11-29T06:00:06Z",
   "source_mode": "direct_http:luma",
   "row_count": 25,
   "rows": [
@@ -107,7 +107,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 82,
+      "guest_count": 83,
       "primary_host_name": "Khushi Loomba"
     },
     {
