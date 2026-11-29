@@ -1,0 +1,1465 @@
+[
+  {
+    "id": "D01",
+    "slug": "samgov-federal-it-cybersecurity-rfps",
+    "title": "Federal IT & Cybersecurity RFPs on SAM.gov (Verified Officer Contacts)",
+    "seo_title": "SAM.gov Federal IT & Cybersecurity RFPs Sample Dataset (25+ Rows)",
+    "seo_description": "Live sample of active US federal IT, cloud, and cybersecurity contract solicitations (NAICS 5415) from SAM.gov with Contracting Officer email domains, set-asides, and deadlines.",
+    "vertical": "GovCon & Federal Procurement",
+    "actor_id": "ACT-021",
+    "actor_slug": "bifrost-data/samgov-federal-contracts-leads-scraper",
+    "task_slug": "bifrost-data/samgov-federal-contracts-leads-scraper/examples/find-federal-it-cybersecurity-rfps-with-contacts",
+    "apify_task_api_id": "bifrost-data~find-federal-it-cybersecurity-rfps-with-contacts",
+    "ppe_price": "$2.00 / 1,000 leads",
+    "primary_key": "notice_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "samgov",
+      "query": "cybersecurity cloud software",
+      "naics_prefix": "5415",
+      "notice_types": [
+        "o",
+        "k",
+        "p",
+        "r"
+      ],
+      "active_only": true
+    },
+    "columns": [
+      {
+        "field": "solicitation_number",
+        "label": "Solicitation #",
+        "format": "code"
+      },
+      {
+        "field": "title",
+        "label": "Opportunity Title",
+        "format": "link",
+        "url_field": "sam_url"
+      },
+      {
+        "field": "department",
+        "label": "Federal Agency",
+        "format": "text"
+      },
+      {
+        "field": "primary_naics",
+        "label": "NAICS",
+        "format": "code"
+      },
+      {
+        "field": "set_aside_code",
+        "label": "Set-Aside",
+        "format": "badge"
+      },
+      {
+        "field": "days_until_deadline",
+        "label": "Days Left",
+        "format": "int"
+      },
+      {
+        "field": "primary_contact_email",
+        "label": "Officer Email (Masked)",
+        "format": "mask_email"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "make"
+    ],
+    "faqs": [
+      {
+        "q": "How often is this SAM.gov cybersecurity RFP sample refreshed?",
+        "a": "Twice weekly (Tuesday and Friday UTC) via automated public HTTP snapshots with a strict 20-row minimum quality gate."
+      },
+      {
+        "q": "Do I need a Login.gov account or 90-day SAM.gov API key to export full unmasked contacts?",
+        "a": "No. The linked Apify Public Example Task extracts full .gov/.mil Contracting Officer emails, phone numbers, and RFP PDF attachments without an API key."
+      },
+      {
+        "q": "How are filtered-out or expired notices billed on Apify?",
+        "a": "Filtered-out, canceled, or expired notices cost $0.00; only verified matching contract leads are billed at $2.00 per 1,000 rows."
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "slug": "samgov-small-business-8a-sdvosb-bids",
+    "title": "Small Business, 8(a) & SDVOSB Set-Aside Federal Bids Monitor",
+    "seo_title": "SAM.gov Small Business, 8(a) & SDVOSB Set-Aside Bids Sample (25+ Rows)",
+    "seo_description": "Verified sample table of open US federal solicitations reserved for Total Small Business (SBA), 8(a), SDVOSB, WOSB, and HUBZone contractors.",
+    "vertical": "GovCon & Federal Procurement",
+    "actor_id": "ACT-021",
+    "actor_slug": "bifrost-data/samgov-federal-contracts-leads-scraper",
+    "task_slug": "bifrost-data/samgov-federal-contracts-leads-scraper/examples/monitor-small-business-8a-sdvosb-set-aside-bids",
+    "apify_task_api_id": "bifrost-data~monitor-small-business-8a-sdvosb-set-aside-bids",
+    "ppe_price": "$2.00 / 1,000 leads",
+    "primary_key": "notice_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "samgov",
+      "query": "support services engineering",
+      "set_aside_only": true,
+      "notice_types": [
+        "o",
+        "k",
+        "r"
+      ],
+      "active_only": true
+    },
+    "columns": [
+      {
+        "field": "solicitation_number",
+        "label": "Solicitation #",
+        "format": "code"
+      },
+      {
+        "field": "title",
+        "label": "Set-Aside Opportunity",
+        "format": "link",
+        "url_field": "sam_url"
+      },
+      {
+        "field": "set_aside_code",
+        "label": "Set-Aside Tier",
+        "format": "badge"
+      },
+      {
+        "field": "place_state",
+        "label": "State",
+        "format": "code"
+      },
+      {
+        "field": "primary_naics",
+        "label": "NAICS",
+        "format": "code"
+      },
+      {
+        "field": "days_until_deadline",
+        "label": "Days Left",
+        "format": "int"
+      },
+      {
+        "field": "primary_contact_email",
+        "label": "Officer Email (Masked)",
+        "format": "mask_email"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "make",
+      "instantly"
+    ],
+    "faqs": [
+      {
+        "q": "Which federal set-aside designations are covered in this feed?",
+        "a": "Total Small Business (SBA), 8(a) Sole Source/Competitive, Service-Disabled Veteran-Owned (SDVOSB), Women-Owned (WOSB), and HUBZone notices."
+      },
+      {
+        "q": "Can I route daily set-aside alerts straight to Slack or HubSpot?",
+        "a": "Yes. Connect the one-click Apify Example Task to Make or n8n to push matching NAICS bids to Slack, HubSpot, or Google Sheets every morning."
+      },
+      {
+        "q": "Why are Contracting Officer emails partially masked on this public web preview?",
+        "a": "Local parts are masked on the open web preview to deter spam bots while confirming .gov/.mil domain validity prior to full dataset export."
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "slug": "samgov-recent-contract-awards-subcontracting",
+    "title": "Recent Federal Contract Awards, Prime Awardee UEIs & Subcontracting Signals",
+    "seo_title": "SAM.gov Recent Federal Contract Awards & Prime UEIs Dataset (25+ Rows)",
+    "seo_description": "Track newly awarded US federal prime contracts, award dollar values, winning vendor UEIs, and Contracting Officer contacts for B2B subcontracting outreach.",
+    "vertical": "GovCon & Federal Procurement",
+    "actor_id": "ACT-021",
+    "actor_slug": "bifrost-data/samgov-federal-contracts-leads-scraper",
+    "task_slug": "bifrost-data/samgov-federal-contracts-leads-scraper/examples/track-federal-contract-awards-and-sole-source-ja",
+    "apify_task_api_id": "bifrost-data~track-federal-contract-awards-and-sole-source-ja",
+    "ppe_price": "$2.00 / 1,000 leads",
+    "primary_key": "notice_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "samgov",
+      "query": "IT cloud logistics engineering",
+      "notice_types": [
+        "a",
+        "j",
+        "u"
+      ],
+      "active_only": false
+    },
+    "columns": [
+      {
+        "field": "solicitation_number",
+        "label": "Contract / Notice #",
+        "format": "code"
+      },
+      {
+        "field": "title",
+        "label": "Awarded Scope",
+        "format": "link",
+        "url_field": "sam_url"
+      },
+      {
+        "field": "department",
+        "label": "Awarding Agency",
+        "format": "text"
+      },
+      {
+        "field": "awardee_name",
+        "label": "Winning Prime Vendor",
+        "format": "text"
+      },
+      {
+        "field": "award_amount_usd",
+        "label": "Award Value (USD)",
+        "format": "usd"
+      },
+      {
+        "field": "primary_naics",
+        "label": "NAICS",
+        "format": "code"
+      },
+      {
+        "field": "primary_contact_email",
+        "label": "Officer Email (Masked)",
+        "format": "mask_email"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "clay"
+    ],
+    "faqs": [
+      {
+        "q": "Why target Prime Contractors right after a SAM.gov Award Notice?",
+        "a": "Newly awarded prime contractors immediately onboard specialized staffing, cloud compliance, cybersecurity, and regional subcontractors to fulfill contract deliverables."
+      },
+      {
+        "q": "Are Unique Entity Identifiers (UEI) and exact award dollar amounts included?",
+        "a": "Yes. Full Apify exports include awardee_name, awardee_uei, award_amount_usd, award_number, and attachment links when published by the agency."
+      },
+      {
+        "q": "Can I cross-check winning vendors against GLEIF LEI and OFAC sanctions?",
+        "a": "Yes. Pair exported awardee UEIs/names with the Bifrost Sanctions & LEI Remote MCP tool before initiating vendor onboarding."
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "slug": "yc-actively-hiring-ai-b2b-startups",
+    "title": "Actively Hiring Y Combinator AI & B2B Startups (W26–W25 Cohorts)",
+    "seo_title": "Actively Hiring YC AI & B2B Startups List With Domains (25+ Rows)",
+    "seo_description": "Live verified sample of funded Y Combinator AI and B2B startups currently hiring, with batch cohort, headcount, clean company domain, founder title, and open roles.",
+    "vertical": "Venture & Startup Deal-Flow",
+    "actor_id": "ACT-022",
+    "actor_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper",
+    "task_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper/examples/actively-hiring-yc-ai-b2b-startups-with-founders",
+    "apify_task_api_id": "bifrost-data~actively-hiring-yc-ai-b2b-startups-with-founders",
+    "ppe_price": "$2.80 / 1,000 leads",
+    "primary_key": "slug",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "yc",
+      "mode": "hiring",
+      "industry_filter": "B2B",
+      "query": "AI"
+    },
+    "columns": [
+      {
+        "field": "name",
+        "label": "Startup",
+        "format": "link",
+        "url_field": "yc_url"
+      },
+      {
+        "field": "batch",
+        "label": "YC Batch",
+        "format": "badge"
+      },
+      {
+        "field": "company_domain",
+        "label": "Domain",
+        "format": "code"
+      },
+      {
+        "field": "team_size",
+        "label": "Team Size",
+        "format": "int"
+      },
+      {
+        "field": "primary_industry",
+        "label": "Industry",
+        "format": "text"
+      },
+      {
+        "field": "primary_founder_title",
+        "label": "Founder Role",
+        "format": "text"
+      },
+      {
+        "field": "open_jobs_count",
+        "label": "Open Roles",
+        "format": "int"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "clay"
+    ],
+    "faqs": [
+      {
+        "q": "How does $2.80/1,000 compare with legacy Y Combinator scrapers?",
+        "a": "It is 72% lower than $10.00/1,000 incumbents while combining clean company domains, founder LinkedIn/X links, and open job compensation bands."
+      },
+      {
+        "q": "Why filter YC startups by is_hiring = true for B2B outbound?",
+        "a": "Funded YC startups with active job openings hold fresh seed/Series A capital and actively purchase SOC2, cloud, payroll, recruiting, and GTM software."
+      },
+      {
+        "q": "Does company_domain map directly into Clay, Apollo, and Instantly?",
+        "a": "Yes. Normalized root domains (e.g., relace.ai) plug straight into Clay waterfalls, Apollo enrichment, and Instantly cold outreach campaigns."
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "slug": "yc-fintech-healthcare-scaleup-leads",
+    "title": "Funded Y Combinator Fintech & Healthcare Scaleups (10–250 Employees)",
+    "seo_title": "YC Fintech & Healthcare Scaleup Leads (10–250 Headcount, 25+ Rows)",
+    "seo_description": "Curated B2B prospect sample of funded Y Combinator Fintech and Healthcare companies scaling between 10 and 250 employees with active hiring budgets.",
+    "vertical": "Venture & Startup Deal-Flow",
+    "actor_id": "ACT-022",
+    "actor_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper",
+    "task_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper/examples/yc-fintech-healthcare-saas-outbound-sales-leads",
+    "apify_task_api_id": "bifrost-data~yc-fintech-healthcare-saas-outbound-sales-leads",
+    "ppe_price": "$2.80 / 1,000 leads",
+    "primary_key": "slug",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "yc",
+      "mode": "all",
+      "industries_any": [
+        "Fintech",
+        "Healthcare"
+      ],
+      "min_team": 10,
+      "max_team": 250
+    },
+    "columns": [
+      {
+        "field": "name",
+        "label": "Scaleup",
+        "format": "link",
+        "url_field": "yc_url"
+      },
+      {
+        "field": "batch",
+        "label": "YC Batch",
+        "format": "badge"
+      },
+      {
+        "field": "primary_industry",
+        "label": "Sector",
+        "format": "text"
+      },
+      {
+        "field": "team_size",
+        "label": "Headcount",
+        "format": "int"
+      },
+      {
+        "field": "company_domain",
+        "label": "Domain",
+        "format": "code"
+      },
+      {
+        "field": "locations",
+        "label": "HQ Location",
+        "format": "text"
+      },
+      {
+        "field": "is_hiring",
+        "label": "Hiring",
+        "format": "bool"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "make",
+      "instantly"
+    ],
+    "faqs": [
+      {
+        "q": "Why target 10-to-250 employee YC Fintech and Healthcare companies?",
+        "a": "Regulated post-seed and Series A/B teams in Fintech and Healthcare spend heavily on KYC/AML, HIPAA/SOC2 compliance, security, data infra, and specialized staffing."
+      },
+      {
+        "q": "Are inactive or shut-down startups automatically excluded?",
+        "a": "Yes. Status filters restrict output strictly to Active companies at $0.00 cost for skipped records."
+      },
+      {
+        "q": "Are direct founder LinkedIn and X URLs included in the full Apify run?",
+        "a": "Yes. Enabling enrich_founders_and_jobs populates founder names, titles, and public LinkedIn/X profile URLs."
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "slug": "yc-startup-engineering-jobs-salary-equity",
+    "title": "Y Combinator Startup Engineering & AI Roles With Salary & Equity Signals",
+    "seo_title": "YC Startup Engineering & AI Jobs With Hiring Signals (25+ Rows)",
+    "seo_description": "Discover Y Combinator startups actively recruiting founding engineers, ML researchers, and product builders, ready for technical recruiting agencies.",
+    "vertical": "Venture & Startup Deal-Flow",
+    "actor_id": "ACT-022",
+    "actor_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper",
+    "task_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper/examples/yc-engineering-product-startup-jobs-salary-equity",
+    "apify_task_api_id": "bifrost-data~yc-engineering-product-startup-jobs-salary-equity",
+    "ppe_price": "$2.80 / 1,000 leads",
+    "primary_key": "slug",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "yc",
+      "mode": "hiring",
+      "query": "engineer"
+    },
+    "columns": [
+      {
+        "field": "name",
+        "label": "Startup",
+        "format": "link",
+        "url_field": "yc_url"
+      },
+      {
+        "field": "batch",
+        "label": "Cohort",
+        "format": "badge"
+      },
+      {
+        "field": "company_domain",
+        "label": "Domain",
+        "format": "code"
+      },
+      {
+        "field": "team_size",
+        "label": "Team Size",
+        "format": "int"
+      },
+      {
+        "field": "one_liner",
+        "label": "Product Focus",
+        "format": "text"
+      },
+      {
+        "field": "open_jobs_count",
+        "label": "Open Roles",
+        "format": "int"
+      },
+      {
+        "field": "locations",
+        "label": "Location",
+        "format": "text"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "apollo"
+    ],
+    "faqs": [
+      {
+        "q": "How do recruiting agencies use this feed alongside ATS job scrapers?",
+        "a": "Recruiters spot newly funded YC teams opening high-priority engineering roles and reach out directly to Founding CEOs/CTOs with pre-vetted candidates."
+      },
+      {
+        "q": "What compensation fields are extracted per open job in full exports?",
+        "a": "Published job items include title, remote_policy, salary_range, equity_range, min_experience, skills, and direct apply_url."
+      },
+      {
+        "q": "Can I combine this with Greenhouse, Lever, and Ashby job board feeds?",
+        "a": "Yes. Pair ACT-022 with our Multi-ATS Hiring Signals feed (D16-D18) for full-market startup recruiting coverage."
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "slug": "fmcsa-new-for-hire-trucking-carriers",
+    "title": "Newly Registered US For-Hire Trucking Carriers (USDOT Census + Insurance)",
+    "seo_title": "New USDOT For-Hire Trucking Carrier Leads Sample (25+ Verified Rows)",
+    "seo_description": "Daily-refreshed sample of newly registered Authorized-For-Hire US trucking companies from official FMCSA open data with USDOT, MC docket, truck count, and masked contact preview.",
+    "vertical": "Supply Chain & Fleet Logistics",
+    "actor_id": "ACT-023",
+    "actor_slug": "bifrost-data/fmcsa-trucking-carrier-leads-scraper",
+    "task_slug": "bifrost-data/fmcsa-trucking-carrier-leads-scraper/examples/daily-new-usdot-for-hire-trucking-leads-with-email",
+    "apify_task_api_id": "bifrost-data~daily-new-usdot-for-hire-trucking-leads-with-email",
+    "ppe_price": "$2.60 / 1,000 leads",
+    "primary_key": "dot_number",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "fmcsa",
+      "mode": "new_registrations",
+      "days": 30,
+      "min_units": 1,
+      "max_units": 50
+    },
+    "columns": [
+      {
+        "field": "dot_number",
+        "label": "USDOT #",
+        "format": "link",
+        "url_field": "safer_url"
+      },
+      {
+        "field": "mc_docket",
+        "label": "MC Docket",
+        "format": "code"
+      },
+      {
+        "field": "legal_name",
+        "label": "Carrier Legal Name",
+        "format": "text"
+      },
+      {
+        "field": "physical_state",
+        "label": "State",
+        "format": "code"
+      },
+      {
+        "field": "power_units",
+        "label": "Trucks",
+        "format": "int"
+      },
+      {
+        "field": "phone_formatted",
+        "label": "Officer Phone (Masked)",
+        "format": "mask_phone"
+      },
+      {
+        "field": "email_address",
+        "label": "Business Email (Masked)",
+        "format": "mask_email"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "make"
+    ],
+    "faqs": [
+      {
+        "q": "Why are newly registered FMCSA Authorized-For-Hire carriers high-intent B2B leads?",
+        "a": "Every new interstate for-hire motor carrier must secure $750k-$1M BIPD liability insurance, cargo coverage, ELD hardware, fuel cards, and factoring before hauling freight."
+      },
+      {
+        "q": "Where does this trucking carrier data originate?",
+        "a": "Directly from official U.S. Department of Transportation FMCSA Company Census (az4n-8mr2) and Licensing & Insurance (6eyk-hxee) open datasets."
+      },
+      {
+        "q": "Are phone numbers normalized to E.164 in the full Apify export?",
+        "a": "Yes. Full exports provide both E.164 (+1XXXXXXXXXX) and formatted US numbers alongside business emails from public MCS-150 filings."
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "slug": "fmcsa-refrigerated-reefer-fleet-leads",
+    "title": "Active US Refrigerated & Produce Trucking Fleets (5–100 Power Units)",
+    "seo_title": "US Refrigerated (Reefer) Trucking Fleets 5–100 Trucks Sample (25+ Rows)",
+    "seo_description": "Verified sample of active interstate refrigerated food and fresh produce motor carriers operating 5 to 100 trucks, joined with MC authority and BIPD insurance.",
+    "vertical": "Supply Chain & Fleet Logistics",
+    "actor_id": "ACT-023",
+    "actor_slug": "bifrost-data/fmcsa-trucking-carrier-leads-scraper",
+    "task_slug": "bifrost-data/fmcsa-trucking-carrier-leads-scraper/examples/refrigerated-reefer-produce-fleet-capacity-leads",
+    "apify_task_api_id": "bifrost-data~refrigerated-reefer-produce-fleet-capacity-leads",
+    "ppe_price": "$2.60 / 1,000 leads",
+    "primary_key": "dot_number",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "fmcsa",
+      "mode": "reefer_fleets",
+      "min_units": 5,
+      "max_units": 100
+    },
+    "columns": [
+      {
+        "field": "dot_number",
+        "label": "USDOT #",
+        "format": "link",
+        "url_field": "safer_url"
+      },
+      {
+        "field": "legal_name",
+        "label": "Cold-Chain Carrier",
+        "format": "text"
+      },
+      {
+        "field": "physical_state",
+        "label": "State",
+        "format": "code"
+      },
+      {
+        "field": "power_units",
+        "label": "Power Units",
+        "format": "int"
+      },
+      {
+        "field": "total_drivers",
+        "label": "Drivers",
+        "format": "int"
+      },
+      {
+        "field": "bipd_insurance_on_file_usd",
+        "label": "BIPD Insurance",
+        "format": "usd"
+      },
+      {
+        "field": "email_address",
+        "label": "Dispatch Email (Masked)",
+        "format": "mask_email"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "make",
+      "instantly"
+    ],
+    "faqs": [
+      {
+        "q": "How does the scraper avoid Socrata's text-sorting bug on fleet size?",
+        "a": "ACT-023 casts power_units::number server-side in SoQL so 5-to-100 truck mid-market fleets are filtered numerically with zero false drops."
+      },
+      {
+        "q": "Who uses mid-sized refrigerated carrier lists?",
+        "a": "Cold-chain freight brokers, food & beverage shippers, reefer telematics/IoT vendors, and commercial fleet maintenance providers."
+      },
+      {
+        "q": "How much cheaper is ACT-023 than $5/1,000 FMCSA scrapers?",
+        "a": "At $2.60 per 1,000 verified leads (down to $2.08/1k on Apify Gold+), it cuts data acquisition costs by up to 48%."
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "slug": "fmcsa-tx-ca-fl-owner-operator-leads",
+    "title": "Texas, California & Florida Owner-Operator Carriers (1–3 Trucks)",
+    "seo_title": "TX, CA & FL Owner-Operator Trucking Leads (1–3 Trucks, 25+ Rows)",
+    "seo_description": "Sample outbound list of active 1-to-3 power-unit owner-operator motor carriers across Texas, California, and Florida for dispatch, factoring, and fuel cards.",
+    "vertical": "Supply Chain & Fleet Logistics",
+    "actor_id": "ACT-023",
+    "actor_slug": "bifrost-data/fmcsa-trucking-carrier-leads-scraper",
+    "task_slug": "bifrost-data/fmcsa-trucking-carrier-leads-scraper/examples/texas-california-florida-owner-operator-dispatch-leads",
+    "apify_task_api_id": "bifrost-data~texas-california-florida-owner-operator-dispatch-leads",
+    "ppe_price": "$2.60 / 1,000 leads",
+    "primary_key": "dot_number",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "fmcsa",
+      "mode": "owner_operators",
+      "states": [
+        "TX",
+        "CA",
+        "FL"
+      ],
+      "min_units": 1,
+      "max_units": 3
+    },
+    "columns": [
+      {
+        "field": "dot_number",
+        "label": "USDOT #",
+        "format": "link",
+        "url_field": "safer_url"
+      },
+      {
+        "field": "legal_name",
+        "label": "Owner-Operator Entity",
+        "format": "text"
+      },
+      {
+        "field": "physical_city",
+        "label": "City",
+        "format": "text"
+      },
+      {
+        "field": "physical_state",
+        "label": "State",
+        "format": "badge"
+      },
+      {
+        "field": "power_units",
+        "label": "Trucks",
+        "format": "int"
+      },
+      {
+        "field": "phone_formatted",
+        "label": "Phone (Masked)",
+        "format": "mask_phone"
+      },
+      {
+        "field": "email_address",
+        "label": "Email (Masked)",
+        "format": "mask_email"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "make"
+    ],
+    "faqs": [
+      {
+        "q": "Can I customize state filters to Midwest or Southeast freight corridors?",
+        "a": "Yes. Pass any array of 2-letter US state codes (e.g., GA, IL, OH, PA, TN) in the Apify Task input."
+      },
+      {
+        "q": "Are carriers missing an email or phone skipped free of charge?",
+        "a": "Yes. Upstream SoQL filters exclude incomplete records before dataset storage so you pay $0.00 for skipped rows."
+      },
+      {
+        "q": "What compliance rules apply when contacting motor carriers?",
+        "a": "Records originate from public federal MCS-150 business filings; outbound teams must follow TCPA, CAN-SPAM, and state telemarketing rules."
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "slug": "luma-sf-nyc-ai-tech-event-organizers",
+    "title": "San Francisco & NYC AI / Tech Luma Events & Organizer Sponsorship Leads",
+    "seo_title": "SF & NYC AI / Tech Luma Events & Host Leads Sample (25+ Rows)",
+    "seo_description": "Upcoming San Francisco and New York AI, founder, and developer events on Luma (luma.com) with RSVP/capacity signals and organizer social availability.",
+    "vertical": "Events, DevRel & Sponsorships",
+    "actor_id": "ACT-025",
+    "actor_slug": "bifrost-data/luma-events-organizers-leads-scraper",
+    "task_slug": "bifrost-data/luma-events-organizers-leads-scraper/examples/san-francisco-nyc-ai-tech-events-and-host-leads",
+    "apify_task_api_id": "bifrost-data~san-francisco-nyc-ai-tech-events-and-host-leads",
+    "ppe_price": "$2.00 / 1,000 leads",
+    "primary_key": "event_api_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "luma",
+      "cities": [
+        "sf",
+        "nyc"
+      ],
+      "categories": [
+        "ai",
+        "tech"
+      ]
+    },
+    "columns": [
+      {
+        "field": "title",
+        "label": "Event Title",
+        "format": "link",
+        "url_field": "event_url"
+      },
+      {
+        "field": "city",
+        "label": "Hub",
+        "format": "badge"
+      },
+      {
+        "field": "start_at",
+        "label": "Start (UTC)",
+        "format": "date"
+      },
+      {
+        "field": "calendar_name",
+        "label": "Organizer / Calendar",
+        "format": "text"
+      },
+      {
+        "field": "is_free",
+        "label": "Free RSVP",
+        "format": "bool"
+      },
+      {
+        "field": "guest_count",
+        "label": "RSVPs",
+        "format": "int"
+      },
+      {
+        "field": "primary_host_name",
+        "label": "Lead Host",
+        "format": "text"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "make"
+    ],
+    "faqs": [
+      {
+        "q": "Why did older lu.ma scrapers stop returning category results?",
+        "a": "Luma migrated primary discovery to api.luma.com and requires geo-coordinates on category queries. ACT-025 pairs 45+ hub coordinates automatically."
+      },
+      {
+        "q": "What organizer contact links are included in full Apify exports?",
+        "a": "Each enriched row extracts deduplicated host_websites, host_linkedin_urls, host_x_urls, and community calendar social URLs."
+      },
+      {
+        "q": "Does this scraper log in or submit RSVPs on Luma?",
+        "a": "Never. It operates in 100% unauthenticated read-only mode."
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "slug": "luma-london-berlin-singapore-startup-events",
+    "title": "London, Berlin & Singapore In-Person Tech Events For B2B Sponsorships",
+    "seo_title": "London, Berlin & Singapore Luma Tech Event Sponsorship Leads (25+ Rows)",
+    "seo_description": "Upcoming offline startup, AI, and fintech events across London, Berlin, and Singapore on Luma with organizer calendars, venue cities, and capacity flags.",
+    "vertical": "Events, DevRel & Sponsorships",
+    "actor_id": "ACT-025",
+    "actor_slug": "bifrost-data/luma-events-organizers-leads-scraper",
+    "task_slug": "bifrost-data/luma-events-organizers-leads-scraper/examples/london-berlin-singapore-startup-popup-sponsorship-leads",
+    "apify_task_api_id": "bifrost-data~london-berlin-singapore-startup-popup-sponsorship-leads",
+    "ppe_price": "$2.00 / 1,000 leads",
+    "primary_key": "event_api_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "luma",
+      "cities": [
+        "london",
+        "berlin",
+        "singapore"
+      ],
+      "offline_only": true
+    },
+    "columns": [
+      {
+        "field": "title",
+        "label": "In-Person Event",
+        "format": "link",
+        "url_field": "event_url"
+      },
+      {
+        "field": "city",
+        "label": "City",
+        "format": "badge"
+      },
+      {
+        "field": "start_at",
+        "label": "Start Date",
+        "format": "date"
+      },
+      {
+        "field": "venue_name",
+        "label": "Venue",
+        "format": "text"
+      },
+      {
+        "field": "calendar_name",
+        "label": "Host Community",
+        "format": "text"
+      },
+      {
+        "field": "is_sold_out",
+        "label": "Sold Out",
+        "format": "bool"
+      },
+      {
+        "field": "primary_host_name",
+        "label": "Organizer",
+        "format": "text"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "make",
+      "instantly"
+    ],
+    "faqs": [
+      {
+        "q": "How do DevRel and field marketing teams use European & APAC Luma feeds?",
+        "a": "Teams identify founder mixers and AI hackathons 3-6 weeks ahead to pitch co-sponsorships, catering, cloud credits, or developer workshops."
+      },
+      {
+        "q": "Can I filter strictly to offline venue events that are not sold out?",
+        "a": "Yes. Set location_filter='offline_only' and exclude_sold_out=true; skipped virtual or sold-out events cost $0.00."
+      },
+      {
+        "q": "Which additional global hubs are built in?",
+        "a": "Over 45 hubs including Tokyo, Seoul, Paris, Amsterdam, Zurich, Toronto, Austin, Seattle, and Dubai."
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "slug": "luma-paid-vip-executive-events-leads",
+    "title": "Curated VIP, Approval-Gated & Paid Executive Events on Luma",
+    "seo_title": "VIP Approval-Gated & Paid Executive Luma Events Sample (25+ Rows)",
+    "seo_description": "High-intent paid conferences, approval-gated founder dinners, and summits on Luma across major US & UK tech hubs with ticket prices and organizer hosts.",
+    "vertical": "Events, DevRel & Sponsorships",
+    "actor_id": "ACT-025",
+    "actor_slug": "bifrost-data/luma-events-organizers-leads-scraper",
+    "task_slug": "bifrost-data/luma-events-organizers-leads-scraper/examples/high-demand-paid-and-approval-gated-vip-luma-events",
+    "apify_task_api_id": "bifrost-data~high-demand-paid-and-approval-gated-vip-luma-events",
+    "ppe_price": "$2.00 / 1,000 leads",
+    "primary_key": "event_api_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "luma",
+      "cities": [
+        "sf",
+        "nyc",
+        "austin",
+        "la",
+        "london"
+      ],
+      "vip_or_paid": true
+    },
+    "columns": [
+      {
+        "field": "title",
+        "label": "Curated / Paid Event",
+        "format": "link",
+        "url_field": "event_url"
+      },
+      {
+        "field": "city",
+        "label": "City",
+        "format": "badge"
+      },
+      {
+        "field": "start_at",
+        "label": "Date",
+        "format": "date"
+      },
+      {
+        "field": "require_approval",
+        "label": "Approval Gated",
+        "format": "bool"
+      },
+      {
+        "field": "ticket_price_usd",
+        "label": "Ticket (USD)",
+        "format": "usd"
+      },
+      {
+        "field": "calendar_name",
+        "label": "Community",
+        "format": "text"
+      },
+      {
+        "field": "primary_host_name",
+        "label": "Host",
+        "format": "text"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "clay"
+    ],
+    "faqs": [
+      {
+        "q": "Why filter by require_approval or paid ticketed events?",
+        "a": "Approval-gated and ticketed events represent curated executive dinners and summits with real production budgets for AV, venues, and B2B sponsors."
+      },
+      {
+        "q": "Are ticket currency and remaining capacity captured?",
+        "a": "Yes. Each record includes ticket_price_usd, ticket_currency, spots_remaining, and is_near_capacity."
+      },
+      {
+        "q": "How fast can this feed sync to HubSpot or Clay?",
+        "a": "Using our ready-made n8n and Make templates, verified event host leads land in Clay or HubSpot in under 60 seconds."
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "slug": "resy-nyc-prime-dinner-open-slots",
+    "title": "New York City Prime-Dinner Open Resy Slots & 30-Day Scarcity Monitor",
+    "seo_title": "NYC Resy Live Open Dinner Slots & 30d Scarcity Sample (25+ Rows)",
+    "seo_description": "100% read-only snapshot of New York City Resy restaurant dinner openings (18:00-21:30), 30-day sold-out scarcity rates, neighborhoods, and venue links.",
+    "vertical": "Hospitality & Restaurant Tech",
+    "actor_id": "ACT-026",
+    "actor_slug": "bifrost-data/resy-michelin-dining-availability-scraper",
+    "task_slug": "bifrost-data/resy-michelin-dining-availability-scraper/examples/nyc-resy-dining-live-open-slots",
+    "apify_task_api_id": "bifrost-data~nyc-resy-dining-live-open-slots",
+    "ppe_price": "$3.20 / 1,000 venues",
+    "primary_key": "venue_key",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "resy_michelin",
+      "mode": "resy_venue_search",
+      "city_code": "ny",
+      "queries": [
+        "italian",
+        "steakhouse",
+        "french",
+        "japanese"
+      ]
+    },
+    "columns": [
+      {
+        "field": "restaurant_name",
+        "label": "Restaurant",
+        "format": "link",
+        "url_field": "booking_url"
+      },
+      {
+        "field": "neighborhood",
+        "label": "Neighborhood",
+        "format": "text"
+      },
+      {
+        "field": "price_tier",
+        "label": "Tier",
+        "format": "code"
+      },
+      {
+        "field": "target_date",
+        "label": "Check Date",
+        "format": "code"
+      },
+      {
+        "field": "open_slot_count",
+        "label": "Open Slots",
+        "format": "int"
+      },
+      {
+        "field": "prime_window_slot_count",
+        "label": "Prime (6-9:30p)",
+        "format": "int"
+      },
+      {
+        "field": "scarcity_rate_30d_pct",
+        "label": "30d Scarcity %",
+        "format": "pct"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "make",
+      "elevenlabs"
+    ],
+    "faqs": [
+      {
+        "q": "Does this tool ever hold, reserve, or block restaurant tables?",
+        "a": "Never. Checkout and booking endpoints (/3/details, /3/book) are permanently blocked in code; only public read-only availability is queried."
+      },
+      {
+        "q": "Do users need to share personal Resy credentials or credit cards?",
+        "a": "No. Zero personal logins, cookies, or payment methods are used—eliminating account suspension and proxy-booking risk."
+      },
+      {
+        "q": "What does scarcity_rate_30d_pct measure?",
+        "a": "The percentage of sold-out calendar days over the upcoming 30-day window, ideal for hospitality demand analytics and VIP concierges."
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "slug": "michelin-restaurants-booking-widget-leads",
+    "title": "MICHELIN Guide Restaurants Fingerprinted by Booking Tech Stack",
+    "seo_title": "MICHELIN Star & Bib Gourmand Restaurants Booking Tech Stack (25+ Rows)",
+    "seo_description": "Hospitality B2B lead sample mapping MICHELIN Star and Bib Gourmand restaurants across Resy, OpenTable, SevenRooms, and Tock reservation widgets.",
+    "vertical": "Hospitality & Restaurant Tech",
+    "actor_id": "ACT-026",
+    "actor_slug": "bifrost-data/resy-michelin-dining-availability-scraper",
+    "task_slug": "bifrost-data/resy-michelin-dining-availability-scraper/examples/michelin-booking-widget-b2b-leads",
+    "apify_task_api_id": "bifrost-data~michelin-booking-widget-b2b-leads",
+    "ppe_price": "$3.20 / 1,000 venues",
+    "primary_key": "venue_key",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "resy_michelin",
+      "mode": "michelin_directory_only",
+      "city_code": "ny"
+    },
+    "columns": [
+      {
+        "field": "restaurant_name",
+        "label": "MICHELIN Venue",
+        "format": "link",
+        "url_field": "michelin_url"
+      },
+      {
+        "field": "michelin_distinction",
+        "label": "Distinction",
+        "format": "badge"
+      },
+      {
+        "field": "booking_platform",
+        "label": "Booking Widget",
+        "format": "code"
+      },
+      {
+        "field": "locality",
+        "label": "City",
+        "format": "text"
+      },
+      {
+        "field": "neighborhood",
+        "label": "Neighborhood",
+        "format": "text"
+      },
+      {
+        "field": "website_url",
+        "label": "Official Site",
+        "format": "link",
+        "url_field": "website_url"
+      },
+      {
+        "field": "phone_number",
+        "label": "Venue Phone (Masked)",
+        "format": "mask_phone"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "elevenlabs"
+    ],
+    "faqs": [
+      {
+        "q": "Which reservation platforms are automatically fingerprinted?",
+        "a": "Resy, OpenTable, SevenRooms, Tock (ExploreTock), TheFork, TableCheck, CatchTable, Yelp, and direct web booking."
+      },
+      {
+        "q": "How do POS, payment, and AI receptionist SaaS teams use this dataset?",
+        "a": "Hospitality SDRs filter restaurants by exact competitor widget (e.g., OpenTable or SevenRooms) and pitch POS, payment, or opt-in AI phone host solutions."
+      },
+      {
+        "q": "How much does this save compared to $19/1,000 Michelin scrapers?",
+        "a": "At $3.20 per 1,000 verified records, it reduces cost by 83% while adding live booking stack intelligence."
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "slug": "resy-sf-omakase-fine-dining-availability",
+    "title": "San Francisco Bay Area Fine Dining & Omakase Read-Only Availability",
+    "seo_title": "San Francisco Fine Dining & Omakase Resy Availability Sample (25+ Rows)",
+    "seo_description": "Read-only availability and 30-day calendar scarcity across San Francisco fine dining, omakase, and Californian tasting-menu restaurants.",
+    "vertical": "Hospitality & Restaurant Tech",
+    "actor_id": "ACT-026",
+    "actor_slug": "bifrost-data/resy-michelin-dining-availability-scraper",
+    "task_slug": "bifrost-data/resy-michelin-dining-availability-scraper/examples/sf-omakase-fine-dining-slot-finder",
+    "apify_task_api_id": "bifrost-data~sf-omakase-fine-dining-slot-finder",
+    "ppe_price": "$3.20 / 1,000 venues",
+    "primary_key": "venue_key",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "resy_michelin",
+      "mode": "resy_venue_search",
+      "city_code": "sf",
+      "queries": [
+        "omakase",
+        "californian",
+        "steakhouse",
+        "italian"
+      ]
+    },
+    "columns": [
+      {
+        "field": "restaurant_name",
+        "label": "SF Venue",
+        "format": "link",
+        "url_field": "booking_url"
+      },
+      {
+        "field": "neighborhood",
+        "label": "Neighborhood",
+        "format": "text"
+      },
+      {
+        "field": "price_tier",
+        "label": "Price Tier",
+        "format": "code"
+      },
+      {
+        "field": "target_date",
+        "label": "Check Date",
+        "format": "code"
+      },
+      {
+        "field": "open_slot_count",
+        "label": "Open Slots",
+        "format": "int"
+      },
+      {
+        "field": "prime_window_slot_count",
+        "label": "Prime Slots",
+        "format": "int"
+      },
+      {
+        "field": "scarcity_rate_30d_pct",
+        "label": "30d Scarcity %",
+        "format": "pct"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "make",
+      "elevenlabs"
+    ],
+    "faqs": [
+      {
+        "q": "Who uses San Francisco fine-dining availability feeds?",
+        "a": "Executive assistants scheduling VC/founder dinners, corporate event teams, and premium F&B distributors tracking venue demand."
+      },
+      {
+        "q": "Are dining room areas (Counter vs Main Dining Room vs Patio) captured?",
+        "a": "Yes. Full Apify exports include dining_areas[], slot_times_local[], and deposit/cancellation policy flags."
+      },
+      {
+        "q": "Can I switch city_code to Los Angeles, Chicago, Miami, or London?",
+        "a": "Yes. Over 20 metro codes including ny, sf, la, chi, mia, dc, bos, aus, lon, tor, seoul, tokyo, and paris are built in."
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "slug": "ats-ai-saas-engineering-jobs-150k-salaries",
+    "title": "AI & B2B SaaS Engineering Jobs With Published $150k+ Salaries (Multi-ATS)",
+    "seo_title": "Greenhouse, Lever & Ashby AI/SaaS Engineering Jobs $150k+ (25+ Rows)",
+    "seo_description": "Live public JSON feed across Greenhouse, Lever, and Ashby career boards surfacing AI, infrastructure, and software engineering roles with transparent $150k+ pay bands.",
+    "vertical": "Multi-ATS Hiring Signals",
+    "actor_id": "ACT-027",
+    "actor_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper",
+    "task_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper/examples/yc-engineering-product-startup-jobs-salary-equity",
+    "apify_task_api_id": "bifrost-data~greenhouse-lever-ashby-hiring-signals-scraper",
+    "ppe_price": "$1.80 / 1,000 jobs",
+    "primary_key": "job_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "multi_ats",
+      "filter_mode": "eng_salary_150k"
+    },
+    "columns": [
+      {
+        "field": "company_name",
+        "label": "Company",
+        "format": "text"
+      },
+      {
+        "field": "ats_platform",
+        "label": "ATS",
+        "format": "badge"
+      },
+      {
+        "field": "title",
+        "label": "Engineering Role",
+        "format": "link",
+        "url_field": "job_url"
+      },
+      {
+        "field": "workplace_type",
+        "label": "Workplace",
+        "format": "code"
+      },
+      {
+        "field": "location_raw",
+        "label": "Location",
+        "format": "text"
+      },
+      {
+        "field": "salary_summary",
+        "label": "Published Salary",
+        "format": "code"
+      },
+      {
+        "field": "hiring_signal_category",
+        "label": "Signal Tag",
+        "format": "badge"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "instantly",
+      "clay"
+    ],
+    "faqs": [
+      {
+        "q": "How are salaries extracted across Greenhouse, Lever, and Ashby?",
+        "a": "Directly from official public posting APIs (Greenhouse pay_input_ranges, Lever salaryRange, and Ashby includeCompensation=true) with deterministic regex fallback."
+      },
+      {
+        "q": "Does this scraper ever submit job applications or POST requests?",
+        "a": "Never. Only unauthenticated HTTP GET endpoints on public job boards are queried."
+      },
+      {
+        "q": "Why track $150k+ AI and infrastructure engineering roles for B2B sales?",
+        "a": "Companies hiring senior AI/ML and infrastructure engineers are actively investing in GPU compute, observability, security, and developer tooling."
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "slug": "ats-b2b-founding-ae-gtm-hiring-signals",
+    "title": "Tech Companies Hiring Founding AEs, RevOps & GTM Leaders (Outbound Trigger)",
+    "seo_title": "Startups Hiring Founding AE, Sales & RevOps Leaders List (25+ Rows)",
+    "seo_description": "Real-time B2B outbound buying trigger feed tracking SaaS companies hiring Account Executives, SDR Managers, RevOps, and Heads of Marketing across Greenhouse, Lever, and Ashby.",
+    "vertical": "Multi-ATS Hiring Signals",
+    "actor_id": "ACT-027",
+    "actor_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper",
+    "task_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper/examples/actively-hiring-yc-ai-b2b-startups-with-founders",
+    "apify_task_api_id": "bifrost-data~greenhouse-lever-ashby-hiring-signals-scraper",
+    "ppe_price": "$1.80 / 1,000 jobs",
+    "primary_key": "job_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "multi_ats",
+      "filter_mode": "sales_gtm_expansion"
+    },
+    "columns": [
+      {
+        "field": "company_name",
+        "label": "Company",
+        "format": "text"
+      },
+      {
+        "field": "company_domain",
+        "label": "Domain",
+        "format": "code"
+      },
+      {
+        "field": "ats_platform",
+        "label": "ATS",
+        "format": "badge"
+      },
+      {
+        "field": "title",
+        "label": "GTM / Sales Role",
+        "format": "link",
+        "url_field": "job_url"
+      },
+      {
+        "field": "seniority_level",
+        "label": "Seniority",
+        "format": "code"
+      },
+      {
+        "field": "location_raw",
+        "label": "Location",
+        "format": "text"
+      },
+      {
+        "field": "salary_summary",
+        "label": "OTE / Base Band",
+        "format": "code"
+      }
+    ],
+    "recommended_tools": [
+      "instantly",
+      "clay",
+      "apollo"
+    ],
+    "faqs": [
+      {
+        "q": "Why is a Founding AE or RevOps job posting one of the highest-converting B2B triggers?",
+        "a": "New sales and RevOps hires immediately evaluate and purchase cold email sequencers (Instantly), data enrichment (Clay/Apollo), dialers, and CRM automation (Make/n8n)."
+      },
+      {
+        "q": "Which ATS platforms are unified into one schema?",
+        "a": "Greenhouse, Lever (US & EU instances), and Ashby—covering the majority of venture-backed B2B SaaS companies."
+      },
+      {
+        "q": "Are company domains included for instant outbound enrichment?",
+        "a": "Yes. Every row maps board tokens back to clean company_domain values for zero-friction CRM matching."
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "slug": "ats-remote-product-data-jobs-7d",
+    "title": "Remote-Friendly Tech Product, Design & Data Roles (Multi-ATS Live Feed)",
+    "seo_title": "Remote Tech Product, Design & Data Jobs Across Greenhouse & Ashby (25+ Rows)",
+    "seo_description": "Verified multi-ATS feed of remote and hybrid Product Management, Data Science, Analytics, and Security roles across fast-growing technology companies.",
+    "vertical": "Multi-ATS Hiring Signals",
+    "actor_id": "ACT-027",
+    "actor_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper",
+    "task_slug": "bifrost-data/ycombinator-startups-founders-hiring-scraper/examples/yc-fintech-healthcare-saas-outbound-sales-leads",
+    "apify_task_api_id": "bifrost-data~greenhouse-lever-ashby-hiring-signals-scraper",
+    "ppe_price": "$1.80 / 1,000 jobs",
+    "primary_key": "job_id",
+    "min_rows": 20,
+    "target_rows": 25,
+    "collector": {
+      "type": "multi_ats",
+      "filter_mode": "remote_product_data"
+    },
+    "columns": [
+      {
+        "field": "company_name",
+        "label": "Company",
+        "format": "text"
+      },
+      {
+        "field": "ats_platform",
+        "label": "ATS",
+        "format": "badge"
+      },
+      {
+        "field": "title",
+        "label": "Role Title",
+        "format": "link",
+        "url_field": "job_url"
+      },
+      {
+        "field": "department",
+        "label": "Department",
+        "format": "text"
+      },
+      {
+        "field": "workplace_type",
+        "label": "Policy",
+        "format": "badge"
+      },
+      {
+        "field": "location_raw",
+        "label": "Region",
+        "format": "text"
+      },
+      {
+        "field": "salary_summary",
+        "label": "Compensation",
+        "format": "code"
+      }
+    ],
+    "recommended_tools": [
+      "apify",
+      "make",
+      "instantly"
+    ],
+    "faqs": [
+      {
+        "q": "How is workplace_type classified across three different ATS APIs?",
+        "a": "Native workplaceType/isRemote flags from Ashby and Lever are combined with deterministic location parsing on Greenhouse into remote, hybrid, or onsite."
+      },
+      {
+        "q": "Who subscribes to remote product and data hiring feeds?",
+        "a": "Specialized recruiting agencies, near-shore engineering partners, BI/analytics SaaS vendors, and job board operators."
+      },
+      {
+        "q": "How often does the portal refresh these sample postings?",
+        "a": "Every Tuesday and Friday via automated GitHub Actions Direct HTTP collection."
+      }
+    ]
+  }
+]
