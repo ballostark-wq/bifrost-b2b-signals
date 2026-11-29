@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "A01",
+    "slug": "legal-ai-voice-and-workflow-alternatives",
+    "title": "20 Legal Opt-In AI Voice, Call & Workflow Platforms (Zero Proxy-Login Risk)",
+    "seo_title": "20 Legal Enterprise AI Voice & Workflow Agent Alternatives (2026 Matrix)",
+    "seo_description": "Following major telecom and portal blocks against consumer proxy-calling bots, compare 20 compliant opt-in voice AI and workflow automation platforms across pricing, API webhooks, and legal safety.",
+    "summary_lead": "In November 2026, major telecom carriers (SKT, KT, LGU+) and portals restricted unverified consumer AI proxy calls due to unclear legal agency and call-center disruption. Businesses and operators need first-party opt-in SIP/API voice agents and official webhook workflow engines—never credential-sharing macros.",
+    "recommended_tools": [
+      "elevenlabs",
+      "make",
+      "instantly"
+    ],
+    "columns": [
+      {
+        "field": "tool_name",
+        "label": "Platform",
+        "format": "link",
+        "url_field": "vendor_go_or_source"
+      },
+      {
+        "field": "category",
+        "label": "Layer",
+        "format": "badge"
+      },
+      {
+        "field": "published_pricing",
+        "label": "2026 Verified Pricing",
+        "format": "code"
+      },
+      {
+        "field": "auth_compliance",
+        "label": "Compliance Model",
+        "format": "text"
+      },
+      {
+        "field": "webhook_crm",
+        "label": "Webhook / SIP / API",
+        "format": "text"
+      },
+      {
+        "field": "best_fit",
+        "label": "Primary B2B Use Case",
+        "format": "text"
+      },
+      {
+        "field": "source_label",
+        "label": "Audit Source",
+        "format": "link",
+        "url_field": "source_url"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why were consumer AI proxy-calling assistants blocked by telecoms and portals in November 2026?",
+        "a": "Carriers and platforms cited inability to verify legal agency on third-party outbound calls, identity verification rules, and repetitive bot queries delaying human support queues."
+      },
+      {
+        "q": "What makes an enterprise voice or workflow AI agent legally compliant?",
+        "a": "Running on your own verified business numbers/SIP trunks for opt-in inbound/outbound workflows and authenticating to SaaS tools via official OAuth2 or API keys rather than shared user passwords."
+      },
+      {
+        "q": "Which platforms offer the fastest path from B2B lead list to compliant automated outreach?",
+        "a": "Make or n8n for webhook orchestration, Instantly for warmed domain email sequences, and ElevenLabs Agents or Retell AI for opt-in inbound/callback voice reception."
+      }
+    ],
+    "rows": [
+      {
+        "tool_name": "ElevenLabs Agents",
+        "vendor_go_or_source": "/go/elevenlabs",
+        "category": "Voice Agent",
+        "published_pricing": "~$0.08/min overage + LLM",
+        "auth_compliance": "First-party SIP / Twilio number",
+        "webhook_crm": "Twilio, SIP trunk, tool webhooks",
+        "best_fit": "Multilingual inbound concierge & callback",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "tool_name": "Retell AI",
+        "vendor_go_or_source": "/go/retell",
+        "category": "Voice Agent",
+        "published_pricing": "$0.07-$0.31/min all-in",
+        "auth_compliance": "Owned $2/mo number or BYO SIP",
+        "webhook_crm": "Twilio, Telnyx, Vonage, REST",
+        "best_fit": "High-volume sales & support call ops",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "tool_name": "Vapi",
+        "vendor_go_or_source": "/go/vapi",
+        "category": "Voice API",
+        "published_pricing": "$0.05/min + STT/LLM/TTS at cost",
+        "auth_compliance": "Owned SIP / Twilio + HIPAA opt-in",
+        "webhook_crm": "OpenAI-compatible URL, SIP, webhooks",
+        "best_fit": "Developer custom voice agent stacks",
+        "source_label": "Morph 2026",
+        "source_url": "https://www.morphllm.com/best-ai-voice-agent-platforms"
+      },
+      {
+        "tool_name": "Bland AI",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "category": "Voice Agent",
+        "published_pricing": "$0.14/min Start; $0.12 Build ($299/mo)",
+        "auth_compliance": "Bundled closed stack + EU option",
+        "webhook_crm": "Carrier pass-through, warm transfer",
+        "best_fit": "Predictable bundled outbound/inbound",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "tool_name": "Twilio ConversationRelay",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "category": "Telephony AI",
+        "published_pricing": "$0.07/min + PSTN ($0.0085/min) + LLM",
+        "auth_compliance": "Carrier-grade verified SHAKEN/STIR",
+        "webhook_crm": "Native PSTN, SIP, IVR, WebSockets",
+        "best_fit": "Enterprises already on Twilio voice",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "tool_name": "LiveKit Agents",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "category": "Open Voice",
+        "published_pricing": "$0.01/agent-min cloud or $0 self-host",
+        "auth_compliance": "Full self-hosted / EU cloud control",
+        "webhook_crm": "WebRTC, SIP ingress, Python/Node SDK",
+        "best_fit": "Low-latency zero-lock-in voice apps",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "tool_name": "Cartesia Managed Agents",
+        "vendor_go_or_source": "https://www.cartesia.ai/learn/ai-voice-agent-platforms",
+        "category": "Voice Agent",
+        "published_pricing": "$0.03/min + $0.014/min number + LLM",
+        "auth_compliance": "Dedicated provisioned phone line",
+        "webhook_crm": "Sonic 3.6 TTS, API & tool calls",
+        "best_fit": "Ultra-low-latency receptionist lines",
+        "source_label": "Cartesia Oct 2026",
+        "source_url": "https://www.cartesia.ai/learn/ai-voice-agent-platforms"
+      },
+      {
+        "tool_name": "Deepgram Voice Agent API",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "category": "Speech API",
+        "published_pricing": "$0.075 (Std) - $0.163/min (Adv)",
+        "auth_compliance": "BYO compliant telephony carrier",
+        "webhook_crm": "Streaming WebSocket + turn detection",
+        "best_fit": "High-accuracy speech & cost control",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "tool_name": "OpenAI Realtime API",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "category": "Speech Model",
+        "published_pricing": "$32 / $64 per 1M audio tokens in/out",
+        "auth_compliance": "First-party enterprise API key",
+        "webhook_crm": "Native SIP, Twilio, WebRTC, tools",
+        "best_fit": "Reasoning-heavy multilingual voice",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "tool_name": "Google Conversational Agents",
+        "vendor_go_or_source": "https://www.cekura.ai/blogs/dialogflow-cx-pricing",
+        "category": "Cloud Contact",
+        "published_pricing": "$0.06/min Flows; $0.12/min Playbooks",
+        "auth_compliance": "GCP enterprise IAM & audit logs",
+        "webhook_crm": "Dialogflow CX webhooks, telephony",
+        "best_fit": "Deterministic IVR & Gemini contact center",
+        "source_label": "Cekura Oct 2026",
+        "source_url": "https://www.cekura.ai/blogs/dialogflow-cx-pricing"
+      },
+      {
+        "tool_name": "Amazon Connect",
+        "vendor_go_or_source": "https://superdupr.com/blog/voice-ai-pricing",
+        "category": "Cloud Contact",
+        "published_pricing": "~$49 per 1,200 mins benchmark",
+        "auth_compliance": "AWS enterprise compliance & PSTN",
+        "webhook_crm": "AWS Lambda, Lex, S3, CRM adapters",
+        "best_fit": "Lowest-cost AWS-native call centers",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "tool_name": "Pipecat Cloud (Daily)",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "category": "Open Voice",
+        "published_pricing": "$0.01/agent-min + $0.018/min PSTN",
+        "auth_compliance": "Open-source Python + EU hosting",
+        "webhook_crm": "Daily WebRTC, SIP, 40+ AI plugins",
+        "best_fit": "Multimodal voice + video workflows",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "tool_name": "Synthflow AI",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "category": "Enterprise Voice",
+        "published_pricing": "Enterprise contract (~$30k+/yr floor)",
+        "auth_compliance": "SOC2, HIPAA, GDPR, ISO 27001",
+        "webhook_crm": "Native telephony, HubSpot, GoHighLevel",
+        "best_fit": "Managed enterprise contact centers",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "tool_name": "Make",
+        "vendor_go_or_source": "/go/make",
+        "category": "Workflow iPaaS",
+        "published_pricing": "From $9-$10.59/mo (10k ops)",
+        "auth_compliance": "Official OAuth2 / API keys (3,000+ apps)",
+        "webhook_crm": "Instant webhooks, JSON iterators, HTTP",
+        "best_fit": "Visual B2B lead & CRM orchestration",
+        "source_label": "Amplence Jul 2026",
+        "source_url": "https://amplence.com/blog/n8n-vs-make-vs-zapier"
+      },
+      {
+        "tool_name": "n8n (Cloud & Self-Host)",
+        "vendor_go_or_source": "/go/n8n",
+        "category": "Agent Workflow",
+        "published_pricing": "EUR 24/mo Cloud or $0 self-hosted",
+        "auth_compliance": "Self-hosted data sovereignty / OAuth2",
+        "webhook_crm": "400+ nodes, LangChain, MCP, webhooks",
+        "best_fit": "High-volume multi-step agent pipelines",
+        "source_label": "Macha Sep 2026",
+        "source_url": "https://www.getmacha.com/blog/relevance-ai-vs-n8n"
+      },
+      {
+        "tool_name": "Zapier",
+        "vendor_go_or_source": "https://amplence.com/blog/n8n-vs-make-vs-zapier",
+        "category": "Workflow iPaaS",
+        "published_pricing": "From $19.99/mo (750 tasks)",
+        "auth_compliance": "Official OAuth2 across 8,000+ SaaS apps",
+        "webhook_crm": "Webhooks, Tables, Zapier Agents",
+        "best_fit": "Non-technical quick SaaS connectors",
+        "source_label": "Amplence Jul 2026",
+        "source_url": "https://amplence.com/blog/n8n-vs-make-vs-zapier"
+      },
+      {
+        "tool_name": "Pipedream",
+        "vendor_go_or_source": "https://bizflowai.io/blog/top-workflow-automation-platforms-compared-for-2026",
+        "category": "Dev Workflow",
+        "published_pricing": "Typically $19-$49/mo compute-based",
+        "auth_compliance": "Managed OAuth tokens + isolated serverless",
+        "webhook_crm": "Node.js/Python code steps, event webhooks",
+        "best_fit": "Webhook-heavy API & developer glue",
+        "source_label": "BizFlowAI Aug 2026",
+        "source_url": "https://bizflowai.io/blog/top-workflow-automation-platforms-compared-for-2026"
+      },
+      {
+        "tool_name": "Activepieces",
+        "vendor_go_or_source": "https://www.activepieces.com/blog/lindy-ai-pricing-2026-plans-credits-cost-per-task",
+        "category": "Open iPaaS",
+        "published_pricing": "Free 1k credits; Plus $20/mo; $5/flow",
+        "auth_compliance": "Open-source MIT / OAuth2 connectors",
+        "webhook_crm": "Unlimited runs per active-flow option",
+        "best_fit": "Predictable flat-cost team automations",
+        "source_label": "Activepieces Nov 2026",
+        "source_url": "https://www.activepieces.com/blog/lindy-ai-pricing-2026-plans-credits-cost-per-task"
+      },
+      {
+        "tool_name": "Lindy AI",
+        "vendor_go_or_source": "https://www.activepieces.com/blog/lindy-ai-pricing-2026-plans-credits-cost-per-task",
+        "category": "AI Workspace",
+        "published_pricing": "Plus $29.99/seat/mo; Pro $49.99/mo",
+        "auth_compliance": "OAuth2 calendar, inbox & CRM permissions",
+        "webhook_crm": "Email triage, meeting scheduling, triggers",
+        "best_fit": "Executive inbox & calendar triage agents",
+        "source_label": "Activepieces Nov 2026",
+        "source_url": "https://www.activepieces.com/blog/lindy-ai-pricing-2026-plans-credits-cost-per-task"
+      },
+      {
+        "tool_name": "Relevance AI",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/relevance-ai-vs-n8n",
+        "category": "B2B Workforce",
+        "published_pricing": "Pro $29/mo ($19 yr, 2.5k Actions)",
+        "auth_compliance": "API-first multi-agent B2B tool runs",
+        "webhook_crm": "BYO LLM keys, HubSpot/Salesforce actions",
+        "best_fit": "No-code multi-agent GTM & research teams",
+        "source_label": "Macha Sep 2026",
+        "source_url": "https://www.getmacha.com/blog/relevance-ai-vs-n8n"
+      }
+    ]
+  },
+  {
+    "id": "A02",
+    "slug": "enterprise-voice-ai-pricing-latency-benchmark",
+    "title": "Enterprise Voice AI Per-Minute Cost, Concurrency & Bill Breakdown (20 Configurations)",
+    "seo_title": "Voice AI Pricing Benchmark 2026: Loaded $/Min Across 20 Configurations",
+    "seo_description": "Sticker voice AI rates hide separate STT, LLM, TTS, and carrier fees. Compare 20 verified Voice AI platform configurations by true loaded $/min and concurrency.",
+    "summary_lead": "A '$0.05/min' headline rate is often orchestration only—once STT ($0.01/min), LLM ($0.01-$0.04/min), TTS ($0.015-$0.10/min), and PSTN telephony ($0.015/min) are added, the real invoice doubles or triples. This 20-row rate card normalizes every component.",
+    "recommended_tools": [
+      "elevenlabs",
+      "retell",
+      "vapi"
+    ],
+    "columns": [
+      {
+        "field": "stack_name",
+        "label": "Voice Stack / Tier",
+        "format": "link",
+        "url_field": "vendor_go_or_source"
+      },
+      {
+        "field": "base_fee",
+        "label": "Platform Fee",
+        "format": "code"
+      },
+      {
+        "field": "stt_llm_tts",
+        "label": "STT + LLM + Voice",
+        "format": "text"
+      },
+      {
+        "field": "telephony_fee",
+        "label": "Telephony / SIP",
+        "format": "code"
+      },
+      {
+        "field": "loaded_per_min",
+        "label": "Loaded $/Min",
+        "format": "badge"
+      },
+      {
+        "field": "concurrency",
+        "label": "Concurrency Cap",
+        "format": "text"
+      },
+      {
+        "field": "source_label",
+        "label": "Rate Source",
+        "format": "link",
+        "url_field": "source_url"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why does a $0.05/min voice platform bill $0.10-$0.15/min in production?",
+        "a": "Orchestration-only platforms pass through Deepgram STT, OpenAI/Anthropic LLM tokens, ElevenLabs/Cartesia TTS, and Twilio PSTN minutes as separate line items."
+      },
+      {
+        "q": "Which setup is most predictable for a 1,200-minute/month SMB receptionist?",
+        "a": "Published October 2026 worked bills put 1,200 minutes around $111-$184/month across Vapi Core, Retell + GPT-5.4 mini, ElevenLabs Agents, and Bland Start."
+      },
+      {
+        "q": "What hidden voice billing clauses catch outbound teams off guard?",
+        "a": "Warm-transfer per-minute surcharges ($0.04-$0.05/min on Bland) and 2x burst pricing when simultaneous calls exceed plan concurrency."
+      }
+    ],
+    "rows": [
+      {
+        "stack_name": "ElevenLabs Agents (Paid Plan Overage)",
+        "vendor_go_or_source": "/go/elevenlabs",
+        "base_fee": "$0.08/min agent+TTS",
+        "stt_llm_tts": "Voice + STT incl.; Gemini Flash ~$0.003/m",
+        "telephony_fee": "BYO SIP / Twilio",
+        "loaded_per_min": "~$0.09-$0.12/min",
+        "concurrency": "6-40 by plan ($0.16 burst)",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "ElevenLabs Agents (Burst Concurrency)",
+        "vendor_go_or_source": "/go/elevenlabs",
+        "base_fee": "$0.16/min burst rate",
+        "stt_llm_tts": "Triggered above plan concurrency cap",
+        "telephony_fee": "BYO SIP / Twilio",
+        "loaded_per_min": "~$0.17-$0.20/min",
+        "concurrency": "Up to 3x plan spike",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Retell AI + Native Voice + Mini LLM",
+        "vendor_go_or_source": "/go/retell",
+        "base_fee": "$0.055/min infra",
+        "stt_llm_tts": "STT incl. + $0.015 TTS + $0.024 LLM",
+        "telephony_fee": "$0.015/min ($0 BYO SIP)",
+        "loaded_per_min": "~$0.109/min",
+        "concurrency": "20 incl. (+$8/call/mo)",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Retell AI + ElevenLabs v3 + Frontier LLM",
+        "vendor_go_or_source": "/go/retell",
+        "base_fee": "$0.055/min infra",
+        "stt_llm_tts": "STT incl. + $0.10 TTS + frontier LLM",
+        "telephony_fee": "$0.015/min Retell PSTN",
+        "loaded_per_min": "$0.18-$0.31/min",
+        "concurrency": "20 incl. (billed per sec)",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Vapi Free Tier + Cost-Optimized BYOK",
+        "vendor_go_or_source": "/go/vapi",
+        "base_fee": "$0.050/min hosting",
+        "stt_llm_tts": "Deepgram $0.01 + Mini $0.008 + TTS $0.015",
+        "telephony_fee": "$0 SIP / carrier at cost",
+        "loaded_per_min": "~$0.082-$0.095/min",
+        "concurrency": "4 concurrent calls",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Vapi Core ($29/mo) + Standard Stack",
+        "vendor_go_or_source": "/go/vapi",
+        "base_fee": "$29/mo + $0.05/min",
+        "stt_llm_tts": "Passthrough STT + GPT-4o/Claude + TTS",
+        "telephony_fee": "Twilio / free US lines",
+        "loaded_per_min": "~$0.106-$0.135/min",
+        "concurrency": "10 incl. (+$10/line/mo)",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Bland AI Start Plan ($0 Monthly)",
+        "vendor_go_or_source": "https://superdupr.com/blog/voice-ai-pricing",
+        "base_fee": "$0.140/min bundled",
+        "stt_llm_tts": "STT, in-house LLM & voice all included",
+        "telephony_fee": "Carrier extra (+$0.05 xfer)",
+        "loaded_per_min": "~$0.150/min",
+        "concurrency": "10 concurrent calls",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Bland AI Build Plan ($299/mo)",
+        "vendor_go_or_source": "https://superdupr.com/blog/voice-ai-pricing",
+        "base_fee": "$299/mo + $0.12/min",
+        "stt_llm_tts": "Bundled (saves vs Start >14,950 mins)",
+        "telephony_fee": "Carrier extra (+$0.04 xfer)",
+        "loaded_per_min": "~$0.13-$0.14/min",
+        "concurrency": "50 concurrent calls",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Bland AI Scale Plan ($499/mo)",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "$499/mo + $0.11/min",
+        "stt_llm_tts": "Bundled model + transcription + voice",
+        "telephony_fee": "Pass-through carrier",
+        "loaded_per_min": "~$0.12/min at scale",
+        "concurrency": "High-volume outbound caps",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "stack_name": "Cartesia Managed Agents + Cartesia Line",
+        "vendor_go_or_source": "https://www.cartesia.ai/learn/ai-voice-agent-platforms",
+        "base_fee": "$0.030/min agent",
+        "stt_llm_tts": "Ink 2 + Sonic 3.6 incl.; BYO LLM extra",
+        "telephony_fee": "$0.014/min Cartesia #",
+        "loaded_per_min": "~$0.055-$0.08/min",
+        "concurrency": "8 Free to 60 Scale",
+        "source_label": "Cartesia Oct 2026",
+        "source_url": "https://www.cartesia.ai/learn/ai-voice-agent-platforms"
+      },
+      {
+        "stack_name": "Twilio ConversationRelay + BYO LLM",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "$0.070/min relay",
+        "stt_llm_tts": "Twilio STT/TTS incl.; BYO LLM extra",
+        "telephony_fee": "$0.0085/min US inbound",
+        "loaded_per_min": "~$0.09-$0.12/min",
+        "concurrency": "Twilio elastic trunking",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "stack_name": "LiveKit Cloud Managed Agents",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "$0.010/agent-min",
+        "stt_llm_tts": "BYO Deepgram + LLM + Cartesia at cost",
+        "telephony_fee": "SIP ingress / US numbers",
+        "loaded_per_min": "~$0.045-$0.085/min",
+        "concurrency": "Elastic cloud sessions",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "stack_name": "Pipecat Cloud + Daily PSTN",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "$0.010/agent-min",
+        "stt_llm_tts": "BYO open/commercial speech & LLM",
+        "telephony_fee": "$0.018/min Daily PSTN",
+        "loaded_per_min": "~$0.055-$0.095/min",
+        "concurrency": "Configurable workers",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "stack_name": "Deepgram Voice Agent API (Standard)",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "$0.075/min API",
+        "stt_llm_tts": "Nova STT + Aura TTS + standard LLM",
+        "telephony_fee": "BYO Twilio / Telnyx",
+        "loaded_per_min": "~$0.085-$0.095/min",
+        "concurrency": "API rate-limit tiers",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "stack_name": "Deepgram Voice Agent API (Advanced)",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "$0.163/min API",
+        "stt_llm_tts": "Frontier BYO/managed LLM + speech",
+        "telephony_fee": "BYO Twilio / Telnyx",
+        "loaded_per_min": "~$0.175-$0.185/min",
+        "concurrency": "Enterprise streaming",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "stack_name": "Google Conversational Agents (Flows)",
+        "vendor_go_or_source": "https://www.cekura.ai/blogs/dialogflow-cx-pricing",
+        "base_fee": "$0.001/sec ($0.06/m)",
+        "stt_llm_tts": "Deterministic NLU flow voice included",
+        "telephony_fee": "Carrier / CCAI partner",
+        "loaded_per_min": "~$0.07-$0.085/min",
+        "concurrency": "$600 new-user trial credit",
+        "source_label": "Cekura Oct 2026",
+        "source_url": "https://www.cekura.ai/blogs/dialogflow-cx-pricing"
+      },
+      {
+        "stack_name": "Google Conversational Agents (Playbooks)",
+        "vendor_go_or_source": "https://www.cekura.ai/blogs/dialogflow-cx-pricing",
+        "base_fee": "$0.002/sec ($0.12/m)",
+        "stt_llm_tts": "Generative Gemini Playbooks voice",
+        "telephony_fee": "Carrier / CCAI partner",
+        "loaded_per_min": "~$0.13-$0.145/min",
+        "concurrency": "$1,000 trial credit (12m)",
+        "source_label": "Cekura Oct 2026",
+        "source_url": "https://www.cekura.ai/blogs/dialogflow-cx-pricing"
+      },
+      {
+        "stack_name": "OpenAI Realtime API (gpt-realtime-2.1)",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "Token metered",
+        "stt_llm_tts": "$32/1M audio in + $64/1M audio out",
+        "telephony_fee": "Native SIP / Twilio extra",
+        "loaded_per_min": "~$0.14-$0.28/min",
+        "concurrency": "Tier RPM/TPM limits",
+        "source_label": "Plavno Oct 2026",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      },
+      {
+        "stack_name": "Amazon Connect Native Voice",
+        "vendor_go_or_source": "https://superdupr.com/blog/voice-ai-pricing",
+        "base_fee": "Usage metered",
+        "stt_llm_tts": "AWS Lex + Polly (~$49 / 1,200m bill)",
+        "telephony_fee": "Bundled AWS telephony",
+        "loaded_per_min": "~$0.041/min",
+        "concurrency": "AWS enterprise quotas",
+        "source_label": "SuperDupr Oct 2026",
+        "source_url": "https://superdupr.com/blog/voice-ai-pricing"
+      },
+      {
+        "stack_name": "Synthflow Enterprise Managed",
+        "vendor_go_or_source": "https://plavno.io/blog/best-voice-ai-platforms",
+        "base_fee": "From ~$2,500/mo",
+        "stt_llm_tts": "Managed voice engine + hosted LLM",
+        "telephony_fee": "Native / BYO Twilio",
+        "loaded_per_min": "Annual enterprise contract",
+        "concurrency": "Dedicated enterprise lines",
+        "source_label": "SuperDupr & Plavno",
+        "source_url": "https://plavno.io/blog/best-voice-ai-platforms"
+      }
+    ]
+  },
+  {
+    "id": "A03",
+    "slug": "b2b-cold-email-and-lead-enrichment-matrix",
+    "title": "B2B Cold Email Sequencers, Enrichment Waterfalls & Verifiers (20-Plan Matrix)",
+    "seo_title": "2026 B2B Cold Email & Lead Enrichment Pricing Matrix (Instantly, Clay, Apollo)",
+    "seo_description": "Compare 20 verified B2B outbound plans across Instantly, Smartlead, Lemlist, Clay, Apollo.io, Hunter, Findymail, and ZeroBounce by real monthly spend, mailbox caps, and warmup.",
+    "summary_lead": "Exporting verified leads from SAM.gov, YC, FMCSA, or Luma is step one; turning them into booked meetings requires unlimited-mailbox warmup, catch-all verification, and domain enrichment without hidden per-seat traps.",
+    "recommended_tools": [
+      "instantly",
+      "clay",
+      "apollo"
+    ],
+    "columns": [
+      {
+        "field": "plan_name",
+        "label": "Tool & Plan",
+        "format": "link",
+        "url_field": "vendor_go_or_source"
+      },
+      {
+        "field": "role_type",
+        "label": "Role",
+        "format": "badge"
+      },
+      {
+        "field": "monthly_price",
+        "label": "Monthly (Annual)",
+        "format": "code"
+      },
+      {
+        "field": "mailboxes_warmup",
+        "label": "Mailboxes & Warmup",
+        "format": "text"
+      },
+      {
+        "field": "volume_allowance",
+        "label": "Monthly Allowance",
+        "format": "text"
+      },
+      {
+        "field": "unit_economics",
+        "label": "Effective Unit Rate",
+        "format": "code"
+      },
+      {
+        "field": "source_label",
+        "label": "Verified Source",
+        "format": "link",
+        "url_field": "source_url"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which cold email sequencer includes unlimited sender mailboxes and warmup out of the box?",
+        "a": "Instantly (Growth $47/mo, Hypergrowth $107/mo) includes unlimited connected mailboxes and warmup on outreach plans, whereas Smartlead Base ($39/mo) charges extra for warmup unless on Unlimited tiers."
+      },
+      {
+        "q": "How did Clay's pricing change in March 2026?",
+        "a": "Clay introduced two meters—Data Credits (marketplace data) and Actions (platform/API/CRM steps)—with Launch at $185/mo ($167/mo annual) and Growth at $495/mo ($446/mo annual), all with unlimited seats."
+      },
+      {
+        "q": "Why verify Apify-scraped MCS-150 or corporate emails before sequencing?",
+        "a": "Running scraped domains through ZeroBounce ($99/mo for 10k) or Findymail keeps hard bounces well below 2%, protecting sender domain reputation."
+      }
+    ],
+    "rows": [
+      {
+        "plan_name": "Instantly — Growth",
+        "vendor_go_or_source": "/go/instantly",
+        "role_type": "Sequencer",
+        "monthly_price": "$47/mo ($37.60 yr)",
+        "mailboxes_warmup": "Unlimited mailboxes + Unlimited warmup",
+        "volume_allowance": "5,000 emails / 1,000 active leads",
+        "unit_economics": "$9.40 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Instantly — Hypergrowth",
+        "vendor_go_or_source": "/go/instantly",
+        "role_type": "Sequencer",
+        "monthly_price": "$107/mo ($85.58 yr)",
+        "mailboxes_warmup": "Unlimited mailboxes + Unlimited warmup",
+        "volume_allowance": "125,000 emails / 25,000 uploaded leads",
+        "unit_economics": "$0.86 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Smartlead — Base",
+        "vendor_go_or_source": "/go/smartlead",
+        "role_type": "Sequencer",
+        "monthly_price": "$39/mo ($32 yr)",
+        "mailboxes_warmup": "Unlimited mailboxes (Warmup +$59 add-on)",
+        "volume_allowance": "6,000 emails / 2,000 stored leads",
+        "unit_economics": "$6.50 / 1k emails",
+        "source_label": "Lemlist & Macha",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Smartlead — Pro",
+        "vendor_go_or_source": "/go/smartlead",
+        "role_type": "Sequencer",
+        "monthly_price": "$94/mo ($78 yr)",
+        "mailboxes_warmup": "Unlimited mailboxes (+$29/client whitelabel)",
+        "volume_allowance": "90,000 emails / 30,000 stored leads",
+        "unit_economics": "$1.04 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Smartlead — Unlimited Smart",
+        "vendor_go_or_source": "/go/smartlead",
+        "role_type": "Agency Seq",
+        "monthly_price": "$174/mo ($144 yr)",
+        "mailboxes_warmup": "Unlimited mailboxes + Warmup included",
+        "volume_allowance": "150,000 emails / Unlimited leads",
+        "unit_economics": "$1.16 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Lemlist — Email 50k",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Sequencer",
+        "monthly_price": "$69/mo ($55 yr)",
+        "mailboxes_warmup": "Unlimited senders + lemwarm included",
+        "volume_allowance": "50,000 emails/mo, Unlimited leads",
+        "unit_economics": "$1.38 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Lemlist — Multichannel",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Multichannel",
+        "monthly_price": "$109/user ($87 yr)",
+        "mailboxes_warmup": "5 senders/user + LinkedIn + Dialer",
+        "volume_allowance": "Email, LinkedIn, SMS & calls",
+        "unit_economics": "$21.80 / mailbox",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Saleshandy — Starter",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Sequencer",
+        "monthly_price": "$41/mo ($34 yr)",
+        "mailboxes_warmup": "Unlimited (rotates 10 mailboxes)",
+        "volume_allowance": "6,000 emails / 2,000 prospects",
+        "unit_economics": "$6.83 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Saleshandy — Pro",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Sequencer",
+        "monthly_price": "$99/mo ($76 yr)",
+        "mailboxes_warmup": "Unlimited (rotates 100 mailboxes)",
+        "volume_allowance": "100,000 emails / 30,000 prospects",
+        "unit_economics": "$0.99 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Woodpecker — 5k Plan",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Sequencer",
+        "monthly_price": "$39/mo ($26 yr)",
+        "mailboxes_warmup": "Unlimited (warms 3, +$5 each extra)",
+        "volume_allowance": "5,000 emails/mo, Unlimited stored",
+        "unit_economics": "$7.80 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Reply.io — Email Volume 5k",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Sequencer",
+        "monthly_price": "$99/user ($89 yr)",
+        "mailboxes_warmup": "125 mailboxes included",
+        "volume_allowance": "5,000 active contacts, uncapped sends",
+        "unit_economics": "$19.80 / 1k leads",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "QuickMail — Growth",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Sequencer",
+        "monthly_price": "$99/mo",
+        "mailboxes_warmup": "Unlimited inbox rotation",
+        "volume_allowance": "100,000 emails / 25,000 contacts",
+        "unit_economics": "$0.99 / 1k emails",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Snov.io — Starter",
+        "vendor_go_or_source": "https://www.getmacha.com/blog/best-cold-email-software",
+        "role_type": "Finder + Seq",
+        "monthly_price": "$39/mo",
+        "mailboxes_warmup": "Unlimited mailboxes (warms 3)",
+        "volume_allowance": "5,000 recipients + 1,000 credits",
+        "unit_economics": "$7.80 / 1k leads",
+        "source_label": "Macha Nov 2026",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Hunter.io — Starter",
+        "vendor_go_or_source": "https://www.saleshandy.com/blog/hunter-io-pricing/",
+        "role_type": "Domain Finder",
+        "monthly_price": "$49/mo ($34 yr)",
+        "mailboxes_warmup": "3 mailboxes (+$10 extra)",
+        "volume_allowance": "2,000 credits / 2,500 per sequence",
+        "unit_economics": "$19.60 / 1k leads",
+        "source_label": "Macha & Saleshandy",
+        "source_url": "https://www.getmacha.com/blog/best-cold-email-software"
+      },
+      {
+        "plan_name": "Apollo.io — Basic",
+        "vendor_go_or_source": "/go/apollo",
+        "role_type": "B2B DB + Seq",
+        "monthly_price": "$65/seat ($49 yr)",
+        "mailboxes_warmup": "1 mailbox/seat (250 sends/day cap)",
+        "volume_allowance": "2,500 credits/seat/mo (Phone=8 cr)",
+        "unit_economics": "$0.026 / email cr",
+        "source_label": "Floqer Nov 2026",
+        "source_url": "https://floqer.com/guides/apollo-pricing"
+      },
+      {
+        "plan_name": "Apollo.io — Professional",
+        "vendor_go_or_source": "/go/apollo",
+        "role_type": "B2B DB + Seq",
+        "monthly_price": "$99/seat ($79 yr)",
+        "mailboxes_warmup": "Unlimited Gmail/M365 mailboxes",
+        "volume_allowance": "4,000 credits/seat/mo + call record",
+        "unit_economics": "$0.025 / email cr",
+        "source_label": "Floqer Nov 2026",
+        "source_url": "https://floqer.com/guides/apollo-pricing"
+      },
+      {
+        "plan_name": "Clay — Launch",
+        "vendor_go_or_source": "/go/clay",
+        "role_type": "Waterfall GTM",
+        "monthly_price": "$185/mo ($167 yr)",
+        "mailboxes_warmup": "Unlimited seats (BYO API keys free)",
+        "volume_allowance": "2,500 Data Credits + 15,000 Actions",
+        "unit_economics": "~$0.05/cr; <$0.01/act",
+        "source_label": "DevCommX Nov 2026",
+        "source_url": "https://www.devcommx.com/blogs/clay-pricing-breakdown"
+      },
+      {
+        "plan_name": "Clay — Growth",
+        "vendor_go_or_source": "/go/clay",
+        "role_type": "Waterfall GTM",
+        "monthly_price": "$495/mo ($446 yr)",
+        "mailboxes_warmup": "Unlimited seats + HubSpot/SFDC/Webhooks",
+        "volume_allowance": "6,000 Data Credits + 40,000 Actions",
+        "unit_economics": "BYOK uses Actions only",
+        "source_label": "DevCommX Nov 2026",
+        "source_url": "https://www.devcommx.com/blogs/clay-pricing-breakdown"
+      },
+      {
+        "plan_name": "Findymail — Starter Credit",
+        "vendor_go_or_source": "https://nerdyjoe.com/blog/findymail-review/",
+        "role_type": "Email Finder",
+        "monthly_price": "$49/mo (1k) / $99 (5k)",
+        "mailboxes_warmup": "Pushes natively to Instantly/Smartlead",
+        "volume_allowance": "1,000-5,000 found verified emails",
+        "unit_economics": "$0.0198 / found email",
+        "source_label": "NerdyJoe Nov 2026",
+        "source_url": "https://nerdyjoe.com/blog/findymail-review/"
+      },
+      {
+        "plan_name": "ZeroBounce — ONE Subscription",
+        "vendor_go_or_source": "https://www.genflows.com/blog/zerobounce-vs-neverbounce-2026",
+        "role_type": "Verifier",
+        "monthly_price": "$99/mo ($39 PAYG 2k)",
+        "mailboxes_warmup": "Catch-all scoring + bounce shield",
+        "volume_allowance": "10,000 verification credits/mo",
+        "unit_economics": "$0.0099 / verification",
+        "source_label": "GenFlows Nov 2026",
+        "source_url": "https://www.genflows.com/blog/zerobounce-vs-neverbounce-2026"
+      }
+    ]
+  },
+  {
+    "id": "A04",
+    "slug": "b2b-workflow-automation-cost-comparison",
+    "title": "Make vs n8n vs Zapier: 20 B2B Lead & AI Automation Cost Scenarios (2026)",
+    "seo_title": "Make vs n8n vs Zapier Pricing Across 20 B2B Lead Scenarios (2026)",
+    "seo_description": "Per-task billing scales painfully when B2B scrapers return 100 rows per run. Compare monthly TCO across Make, n8n Cloud, n8n Self-Hosted, and Zapier across 20 real workloads.",
+    "summary_lead": "When an Apify B2B lead scraper outputs 80-100 rows every weekday morning, per-step billing (Zapier/Make) multiplies every iterator item, while per-execution billing (n8n) charges once per workflow run. Compare exact 2026 tier breakpoints below.",
+    "recommended_tools": [
+      "make",
+      "n8n",
+      "apify"
+    ],
+    "columns": [
+      {
+        "field": "scenario",
+        "label": "B2B Automation Workload",
+        "format": "text"
+      },
+      {
+        "field": "monthly_volume",
+        "label": "Monthly Volume",
+        "format": "code"
+      },
+      {
+        "field": "make_cost",
+        "label": "Make.com",
+        "format": "link",
+        "url_field": "make_go"
+      },
+      {
+        "field": "n8n_cloud_cost",
+        "label": "n8n Cloud",
+        "format": "code"
+      },
+      {
+        "field": "n8n_self_cost",
+        "label": "n8n Self-Host",
+        "format": "code"
+      },
+      {
+        "field": "zapier_cost",
+        "label": "Zapier",
+        "format": "code"
+      },
+      {
+        "field": "winner_note",
+        "label": "Best-Fit Engine",
+        "format": "badge"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Why is Make 40%-70% cheaper than Zapier for small and mid-sized B2B lead pipelines?",
+        "a": "Make's Core tier starts around $10/month for 10,000 operations compared with Zapier's $20/month for 750 tasks or $49/month for 2,000 tasks."
+      },
+      {
+        "q": "When does n8n overtake Make on total cost of ownership?",
+        "a": "Whenever a single workflow loops over 100+ scraped leads or runs 10+ enrichment steps per item—n8n counts the entire multi-step run as 1 execution."
+      },
+      {
+        "q": "Where can I download free Make and n8n templates for SAM.gov, YC, and FMCSA leads?",
+        "a": "Ready-to-import JSON workflows and 4-module blueprints are published free in our Open B2B Lead Automation Playbooks GitHub repository."
+      }
+    ],
+    "rows": [
+      {
+        "scenario": "1. Micro Ops Alert (Webhook -> Slack)",
+        "monthly_volume": "500 steps / 500 runs",
+        "make_cost": "$0 Free (1k ops)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$6-$10 VPS",
+        "zapier_cost": "$19.99/mo (750t)",
+        "winner_note": "Make Free"
+      },
+      {
+        "scenario": "2. Daily YC AI Founder Digest (22 runs x 40 rows)",
+        "monthly_volume": "~1,000 ops / 22 runs",
+        "make_cost": "$10/mo Core (10k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$6-$10 VPS",
+        "zapier_cost": "$49/mo Pro (2kt)",
+        "winner_note": "Make ($10/mo)"
+      },
+      {
+        "scenario": "3. SAM.gov Set-Aside Bid -> HubSpot + Slack",
+        "monthly_volume": "3,500 ops / 66 runs",
+        "make_cost": "$10/mo Core (10k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$10 VPS",
+        "zapier_cost": "$69-$89/mo tier",
+        "winner_note": "Make ($10/mo)"
+      },
+      {
+        "scenario": "4. FMCSA Day-1 Carrier -> Instantly Campaign",
+        "monthly_volume": "8,000 ops / 110 runs",
+        "make_cost": "$10/mo Core (10k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$10 VPS",
+        "zapier_cost": "~$129/mo tier",
+        "winner_note": "Make ($10/mo)"
+      },
+      {
+        "scenario": "5. Luma SF/NYC Host Leads -> Clay Webhook",
+        "monthly_volume": "9,500 ops / 90 runs",
+        "make_cost": "$10/mo Core (10k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$10 VPS",
+        "zapier_cost": "~$129/mo tier",
+        "winner_note": "Make ($10/mo)"
+      },
+      {
+        "scenario": "6. Multi-City Resy Prime Slot VIP Notifier",
+        "monthly_volume": "15,000 ops / 720 runs",
+        "make_cost": "~$16-$29/mo Pro",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo (2.5k ex)",
+        "n8n_self_cost": "~$10 VPS",
+        "zapier_cost": "~$199+/mo",
+        "winner_note": "Make / n8n Tie"
+      },
+      {
+        "scenario": "7. Growing SaaS CRM Sync (PricePulse Benchmark)",
+        "monthly_volume": "25,000 ops / 2,500 runs",
+        "make_cost": "$30-$89/mo (60k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24-60/mo",
+        "n8n_self_cost": "~$12 VPS",
+        "zapier_cost": "$299/mo (50kt)",
+        "winner_note": "Make / n8n"
+      },
+      {
+        "scenario": "8. MICHELIN Tech-Stack Outbound + Domain Check",
+        "monthly_volume": "40,000 ops / 500 runs",
+        "make_cost": "$30/mo Pro (60k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$12 VPS",
+        "zapier_cost": "$299/mo (50kt)",
+        "winner_note": "n8n / Make Pro"
+      },
+      {
+        "scenario": "9. Multi-ATS 50-Board Daily Job Signal Diff",
+        "monthly_volume": "55,000 ops / 1,500 runs",
+        "make_cost": "$30/mo Pro (60k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$12 VPS",
+        "zapier_cost": "$399+/mo",
+        "winner_note": "n8n Cloud"
+      },
+      {
+        "scenario": "10. 1,000 AI Support Tickets + LLM Triage (Macha)",
+        "monthly_volume": "10,000 steps / 1k runs",
+        "make_cost": "$10-$30/mo + LLM",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24 + $19 LLM",
+        "n8n_self_cost": "$12 + $19 LLM",
+        "zapier_cost": "$129+ + LLM",
+        "winner_note": "n8n + Mini LLM"
+      },
+      {
+        "scenario": "11. Agency 5-Client Cold Reply Sentiment Router",
+        "monthly_volume": "75,000 ops / 5,000 runs",
+        "make_cost": "$89/mo (180k ops)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 60/mo Pro (10k)",
+        "n8n_self_cost": "~$15 VPS",
+        "zapier_cost": "$480+/mo",
+        "winner_note": "n8n Pro / Make"
+      },
+      {
+        "scenario": "12. 3,000 AI Support Tickets + GPT-5.4 Mini",
+        "monthly_volume": "30,000 steps / 3k runs",
+        "make_cost": "$30-$89 + $57 LLM",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 60 + $57 LLM",
+        "n8n_self_cost": "$15 + $57 LLM",
+        "zapier_cost": "$299+ + $57 LLM",
+        "winner_note": "n8n Pro"
+      },
+      {
+        "scenario": "13. Nationwide FMCSA All-State Daily Sync",
+        "monthly_volume": "120,000 ops / 600 runs",
+        "make_cost": "$89/mo (180k ops)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 24/mo Starter",
+        "n8n_self_cost": "~$15 VPS",
+        "zapier_cost": "$500+/mo",
+        "winner_note": "n8n (Batch Array)"
+      },
+      {
+        "scenario": "14. Voice AI Post-Call Transcript -> HubSpot + Slack",
+        "monthly_volume": "160,000 ops / 8,000 runs",
+        "make_cost": "$89/mo (180k ops)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 60/mo Pro (10k)",
+        "n8n_self_cost": "~$20 VPS",
+        "zapier_cost": "$500+/mo",
+        "winner_note": "n8n Pro"
+      },
+      {
+        "scenario": "15. E-Commerce / Order 10-Step Sync (Amplence)",
+        "monthly_volume": "200,000 steps / 20k runs",
+        "make_cost": "$150-$200+/mo",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "~$60-$120/mo",
+        "n8n_self_cost": "~$12-$20 VPS",
+        "zapier_cost": "$500+/mo",
+        "winner_note": "n8n Self/Cloud"
+      },
+      {
+        "scenario": "16. OFAC + GLEIF LEI Pre-Onboarding Compliance Gate",
+        "monthly_volume": "45,000 ops / 4,500 runs",
+        "make_cost": "$30/mo Pro (60k)",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 60/mo Pro",
+        "n8n_self_cost": "~$12 VPS",
+        "zapier_cost": "$299/mo",
+        "winner_note": "Make Pro ($30)"
+      },
+      {
+        "scenario": "17. High-Frequency Webhook API Ingestion",
+        "monthly_volume": "350,000 ops / 35k runs",
+        "make_cost": "$200+/mo",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "EUR 60-150/mo",
+        "n8n_self_cost": "~$25 VPS + PG",
+        "zapier_cost": "$750+/mo",
+        "winner_note": "n8n Self-Host"
+      },
+      {
+        "scenario": "18. 10-Seat RevOps Waterfall (Enrich + Verify + CRM)",
+        "monthly_volume": "500,000 ops / 25k runs",
+        "make_cost": "$200+/mo",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "~$120-$200/mo",
+        "n8n_self_cost": "~$30 VPS + PG",
+        "zapier_cost": "$1,000+/mo",
+        "winner_note": "n8n Self-Host"
+      },
+      {
+        "scenario": "19. 100k Autonomous Agent Executions (BizFlowAI)",
+        "monthly_volume": "1M+ steps / 100k runs",
+        "make_cost": "Custom Enterprise",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "$667/mo Business",
+        "n8n_self_cost": "~$40 VPS + PG",
+        "zapier_cost": "Enterprise $1.5k+",
+        "winner_note": "n8n Self-Host"
+      },
+      {
+        "scenario": "20. Enterprise 1M+ Ops Governance Pipeline",
+        "monthly_volume": "1,000,000+ ops/mo",
+        "make_cost": "$200+/mo Teams/Ent",
+        "make_go": "/go/make",
+        "n8n_cloud_cost": "Custom / EUR 667",
+        "n8n_self_cost": "$40-$200 infra",
+        "zapier_cost": "$500-$2,000+/mo",
+        "winner_note": "Make Ent / n8n"
+      }
+    ]
+  }
+]
