@@ -1,0 +1,61 @@
+name: Twice-Weekly B2B Signal Portal Static Build & Deploy
+
+on:
+  schedule:
+    # Runs every Tuesday & Friday at 06:30 UTC (15:30 KST) — after 09:30 KST daily actor canaries finish
+    - cron: "30 6 * * 2,5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloudflare-pages-portal-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-verify-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install lightweight HTTP collector dependency
+        run: pip install --no-cache-dir httpx
+
+      - name: Run self-test suite (10/10 gates)
+        run: python3 -W error::SyntaxWarning scripts/verify_dist_gate.py --selftest
+
+      - name: Refresh verified >=20-row live snapshots (Apify Public Dataset + Direct HTTP)
+        env:
+          APIFY_PUBLIC_READ_TOKEN: ${{ secrets.APIFY_PUBLIC_READ_TOKEN }}
+        run: python3 scripts/fetch_live_samples.py --min-rows 20 --fallback-cached
+
+      - name: Build pure static HTML5 portal, JSON-LD schemas, _headers & _redirects
+        run: python3 scripts/build_static_portal.py --output-dir dist
+
+      - name: Enforce Fail-Closed Hard Gate (SYSTEM_PRINCIPLES v1.1 >=20 rows, PII Masking, Zero Dead Slugs)
+        run: python3 scripts/verify_dist_gate.py --dist-dir dist --min-rows 20
+
+      - name: Ensure Cloudflare Pages project exists & deploy verified static directory
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
+        run: |
+          npx --yes wrangler@3 pages project create bifrost-b2b-signals --production-branch=main || true
+          npx --yes wrangler@3 pages deploy dist --project-name=bifrost-b2b-signals --branch=main --commit-dirty=true
+
+      - name: Commit updated fallback snapshots if modified
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots/*.json 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "chore(snapshots): refresh verified >=20-row B2B snapshots [skip ci]"
+          git push
