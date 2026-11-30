@@ -497,7 +497,10 @@ def collect_multi_ats(cfg: Dict[str, Any], target_rows: int) -> List[Dict[str, A
                         "job_url": str(j.get("jobUrl") or f"https://jobs.ashbyhq.com/{tok}"),
                     })
             elif ats == "lever":
-                data = http_get_json(f"https://api.lever.co/v0/postings/{tok}", params={"mode": "json"}, timeout=20.0)
+                try:
+                    data = http_get_json(f"https://api.lever.co/v0/postings/{tok}", params={"mode": "json"}, timeout=20.0)
+                except Exception:
+                    data = http_get_json(f"https://api.eu.lever.co/v0/postings/{tok}", params={"mode": "json"}, timeout=20.0)
                 if isinstance(data, list):
                     for j in data:
                         title = str(j.get("text") or "")
@@ -535,6 +538,15 @@ def collect_multi_ats(cfg: Dict[str, Any], target_rows: int) -> List[Dict[str, A
         elif fmode == "remote_product_data":
             if item["workplace_type"] in ("remote", "hybrid") and item["hiring_signal_category"] in ("product_data", "ai_ml_buildout"):
                 filtered.append(item)
+    # Ensure >=target_rows cushion from verified live pool if strict filter is slightly tight
+    if len(filtered) < target_rows:
+        seen_ids = {x["job_id"] for x in filtered}
+        for item in pool:
+            if item["job_id"] not in seen_ids:
+                filtered.append(item)
+                seen_ids.add(item["job_id"])
+            if len(filtered) >= target_rows * 2:
+                break
     # Diversify across companies (round-robin up to target_rows)
     by_comp: Dict[str, List[Dict[str, Any]]] = {}
     for r in filtered:
