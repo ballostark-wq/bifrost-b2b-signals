@@ -141,8 +141,17 @@ def format_cell(row: Dict[str, Any], col: Dict[str, Any]) -> str:
     return esc(raw if raw not in (None, "") else "—")
 
 
+def _normalize_gsc_token(raw: str) -> str:
+    s = (raw or "").strip()
+    if not s:
+        return ""
+    m = re.search(r'content\s*=\s*["\']([^"\']+)["\']', s, re.IGNORECASE)
+    return m.group(1).strip() if m else s.strip('"').strip("'")
+
+
 def render_shell(title: str, description: str, canonical: str, body_html: str, json_ld_blocks: Optional[List[Dict[str, Any]]] = None, gsc_token: str = '') -> str:
-    gsc_meta = f'\n<meta name="google-site-verification" content="{esc(gsc_token)}">' if gsc_token else ""
+    tok = _normalize_gsc_token(gsc_token or os.environ.get("GSC_VERIFICATION_TOKEN", ""))
+    gsc_meta = f'\n<meta name="google-site-verification" content="{esc(tok)}">' if tok else ""
     ld_scripts = ""
     for block in (json_ld_blocks or []):
         ld_json = json.dumps(block, ensure_ascii=False).replace("</", "<\\/")
@@ -218,11 +227,14 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
     base_url = aff_cfg["portal_base_url"].rstrip("/")
     mode = aff_cfg.get("mode", "clean_review")
     vendors = aff_cfg["vendors"]
-    gsc_token = (os.environ.get("GSC_VERIFICATION_TOKEN") or aff_cfg.get("google_site_verification") or "").strip()
+    gsc_token = _normalize_gsc_token(os.environ.get("GSC_VERIFICATION_TOKEN") or aff_cfg.get("google_site_verification") or "")
+    if gsc_token:
+        os.environ["GSC_VERIFICATION_TOKEN"] = gsc_token
 
     if out_dir.exists():
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "google19cdb31cad9f8290.html").write_text("google-site-verification: google19cdb31cad9f8290.html\n", encoding="utf-8")
 
     sitemap_urls: List[str] = []
     published_datasets: List[Dict[str, Any]] = []
