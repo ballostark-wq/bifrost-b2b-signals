@@ -1,7 +1,7 @@
 {
   "slug": "ats-b2b-founding-ae-gtm-hiring-signals",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-11-30T02:04:07Z",
+  "refreshed_at_utc": "2026-11-30T02:06:29Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -90,18 +90,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4739727005"
     },
     {
-      "job_id": "gh:brex:8686667002",
+      "job_id": "gh:brex:8688112002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
       "title": "Account Executive, Small Business",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "San Francisco, California, United States",
-      "salary_summary": "$122K - $152K",
+      "location_raw": "Salt Lake City, Utah, United States",
+      "salary_summary": "$100K - $125K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8686667002?gh_jid=8686667002"
+      "job_url": "https://www.brex.com/careers/8688112002?gh_jid=8688112002"
     },
     {
       "job_id": "gh:gusto:8092462",
@@ -216,18 +216,18 @@
       "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8392878?gh_jid=8392878"
     },
     {
-      "job_id": "gh:datadog:7463765",
+      "job_id": "gh:datadog:6512321",
       "company_name": "Datadog",
       "company_domain": "datadoghq.com",
       "ats_platform": "greenhouse",
       "title": "Commercial Account Executive",
       "department": "Commercial Sales",
       "workplace_type": "onsite",
-      "location_raw": "Sydney, Australia",
+      "location_raw": "Bangalore, India",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://careers.datadoghq.com/detail/7463765/?gh_jid=7463765"
+      "job_url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321"
     },
     {
       "job_id": "gh:figma:5579204004",
@@ -258,18 +258,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753839005"
     },
     {
-      "job_id": "gh:brex:8688112002",
+      "job_id": "gh:brex:8686667002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
       "title": "Account Executive, Small Business",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "Salt Lake City, Utah, United States",
-      "salary_summary": "$100K - $125K",
+      "location_raw": "San Francisco, California, United States",
+      "salary_summary": "$122K - $152K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8688112002?gh_jid=8688112002"
+      "job_url": "https://www.brex.com/careers/8686667002?gh_jid=8686667002"
     },
     {
       "job_id": "gh:gusto:8374008",
