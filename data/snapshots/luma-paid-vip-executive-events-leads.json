@@ -1,7 +1,7 @@
 {
   "slug": "luma-paid-vip-executive-events-leads",
   "actor_id": "ACT-025",
-  "refreshed_at_utc": "2026-11-29T06:00:06Z",
+  "refreshed_at_utc": "2026-11-30T01:51:32Z",
   "source_mode": "direct_http:luma",
   "row_count": 25,
   "rows": [
@@ -14,7 +14,7 @@
       "venue_name": "Local Economy",
       "calendar_name": "Local Economy",
       "is_free": false,
-      "is_sold_out": true,
+      "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 10.0,
       "guest_count": 0,
@@ -22,7 +22,7 @@
     },
     {
       "event_api_id": "evt-KO3RoxJDEgASlUN",
-      "title": "intelligence x design salon @ Mission Robotics",
+      "title": "ai x design salon @ Mission Robotics",
       "event_url": "https://luma.com/80gmvbcg",
       "city": "San Francisco",
       "start_at": "2026-12-01",
@@ -107,7 +107,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 83,
+      "guest_count": 86,
       "primary_host_name": "Khushi Loomba"
     },
     {
@@ -182,7 +182,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 118,
+      "guest_count": 267,
       "primary_host_name": "Shumo Chu"
     },
     {
@@ -212,7 +212,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 247,
+      "guest_count": 250,
       "primary_host_name": "Katy Carrigan"
     },
     {
@@ -231,21 +231,6 @@
       "primary_host_name": "The Love Potion Library"
     },
     {
-      "event_api_id": "evt-3bQw2UAWnHghTh0",
-      "title": "San Francisco | Claude Community x Release Before Ready",
-      "event_url": "https://luma.com/clauderbr",
-      "city": "San Francisco",
-      "start_at": "2026-12-05",
-      "venue_name": "Registered Guests Venue",
-      "calendar_name": "Claude Community Events",
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 0,
-      "primary_host_name": "Ricardo Lira de la Vega"
-    },
-    {
       "event_api_id": "evt-0zGu9ZSXHIuDwyl",
       "title": "Sapiens: A hackathon for human intelligence",
       "event_url": "https://luma.com/utnutt5f",
@@ -261,51 +246,6 @@
       "primary_host_name": "Rex"
     },
     {
-      "event_api_id": "evt-8vymDIpNYNad9BP",
-      "title": "SOFA RUN CLUB Ep. 2",
-      "event_url": "https://luma.com/r9s5hyny",
-      "city": "New York",
-      "start_at": "2026-11-29",
-      "venue_name": "SOFACLUB CANNABIS",
-      "calendar_name": "Personal",
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 38,
-      "primary_host_name": "SOFACLUB NYC"
-    },
-    {
-      "event_api_id": "evt-48QDg92GXfhjzwT",
-      "title": "Context Engineering Guild of New York City: November Edition",
-      "event_url": "https://luma.com/gl8rycz0",
-      "city": "Brooklyn",
-      "start_at": "2026-11-29",
-      "venue_name": "Registered Guests Venue",
-      "calendar_name": "Context Engineering Guild of New York City",
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 174,
-      "primary_host_name": "Atin Woodard"
-    },
-    {
-      "event_api_id": "evt-7oic5E9J3EQ687T",
-      "title": "Candlelit Yoga & Sound Bath with Live Sarod | Benefit for Flatbush Relief",
-      "event_url": "https://luma.com/r6f5koe8",
-      "city": "Brooklyn",
-      "start_at": "2026-11-29",
-      "venue_name": "Registered Guests Venue",
-      "calendar_name": "New York Wellness Events 2026 Curated By The Mama Green",
-      "is_free": false,
-      "is_sold_out": false,
-      "require_approval": false,
-      "ticket_price_usd": 50.0,
-      "guest_count": 0,
-      "primary_host_name": "Destiny Taylor"
-    },
-    {
       "event_api_id": "evt-a7bh7ky4V5SPqxc",
       "title": "The Marketing & Comms Holiday Wind-Down",
       "event_url": "https://luma.com/pvq7bisv",
@@ -317,7 +257,7 @@
       "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 170,
+      "guest_count": 163,
       "primary_host_name": "Mariam Asmar"
     },
     {
@@ -344,11 +284,26 @@
       "venue_name": "Registered Guests Venue",
       "calendar_name": "Higgsfield AI",
       "is_free": true,
+      "is_sold_out": true,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 82,
+      "primary_host_name": "Mariam Asmar"
+    },
+    {
+      "event_api_id": "evt-3ESqj5Yi4zI2OlL",
+      "title": "2026 Deep Tech Founders & Investors Summit | Robotics, World Models, & AI Infrastructure",
+      "event_url": "https://luma.com/rfrr11la",
+      "city": "Brooklyn",
+      "start_at": "2026-12-01",
+      "venue_name": "Registered Guests Venue",
+      "calendar_name": "Personal",
+      "is_free": true,
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 74,
-      "primary_host_name": "Mariam Asmar"
+      "guest_count": 0,
+      "primary_host_name": "Tyler Raciti"
     },
     {
       "event_api_id": "evt-44AEDCViRGi0vKX",
@@ -377,8 +332,53 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 35.0,
-      "guest_count": 76,
+      "guest_count": 80,
       "primary_host_name": "Tony Wang"
+    },
+    {
+      "event_api_id": "evt-5l5TaMPeIPJemEM",
+      "title": "Deck the Paws Yoga",
+      "event_url": "https://luma.com/d7569nzd",
+      "city": "New York",
+      "start_at": "2026-12-01",
+      "venue_name": "Boris & Horton",
+      "calendar_name": "Personal",
+      "is_free": false,
+      "is_sold_out": false,
+      "require_approval": false,
+      "ticket_price_usd": 28.0,
+      "guest_count": 17,
+      "primary_host_name": "more or less with jess"
+    },
+    {
+      "event_api_id": "evt-4YqfHHMfk9Ohrfg",
+      "title": "New York Review of Architecture Winter Party",
+      "event_url": "https://luma.com/8826osxx",
+      "city": "Queens",
+      "start_at": "2026-12-02",
+      "venue_name": "Gottscheer Hall",
+      "calendar_name": "Personal",
+      "is_free": false,
+      "is_sold_out": false,
+      "require_approval": true,
+      "ticket_price_usd": 7.0,
+      "guest_count": 0,
+      "primary_host_name": "New York Review of Architecture"
+    },
+    {
+      "event_api_id": "evt-l8fgRJvHNZggxR2",
+      "title": "The world after Trump with Andrew Sullivan",
+      "event_url": "https://luma.com/aftertrump",
+      "city": "New York",
+      "start_at": "2026-12-02",
+      "venue_name": "Registered Guests Venue",
+      "calendar_name": "UnHerd",
+      "is_free": false,
+      "is_sold_out": false,
+      "require_approval": false,
+      "ticket_price_usd": 45.0,
+      "guest_count": 0,
+      "primary_host_name": "UnHerd"
     }
   ]
 }

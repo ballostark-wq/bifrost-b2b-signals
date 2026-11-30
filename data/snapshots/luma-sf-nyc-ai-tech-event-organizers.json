@@ -1,40 +1,10 @@
 {
   "slug": "luma-sf-nyc-ai-tech-event-organizers",
   "actor_id": "ACT-025",
-  "refreshed_at_utc": "2026-11-29T06:00:06Z",
+  "refreshed_at_utc": "2026-11-30T01:51:32Z",
   "source_mode": "direct_http:luma",
   "row_count": 25,
   "rows": [
-    {
-      "event_api_id": "evt-oDKXOeYJpxH5ikt",
-      "title": "GTM & AI Builders Brunch · San Francisco",
-      "event_url": "https://luma.com/xm2tkg6e",
-      "city": "San Francisco",
-      "start_at": "2026-11-29",
-      "venue_name": "425 Bush St",
-      "calendar_name": "Personal",
-      "is_free": true,
-      "is_sold_out": true,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 40,
-      "primary_host_name": "Rishi Gaurav Bhatnagar"
-    },
-    {
-      "event_api_id": "evt-8xuI3e7WNAtKPGb",
-      "title": "Sundae Robotics 12: What Scale Does Not Fix — Representation and Architecture in Robot Manipulation",
-      "event_url": "https://luma.com/gcvq12da",
-      "city": "San Francisco",
-      "start_at": "2026-11-29",
-      "venue_name": "Founders, Inc. | San Francisco Lab",
-      "calendar_name": "Personal",
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 158,
-      "primary_host_name": "Edmond"
-    },
     {
       "event_api_id": "evt-FtYXLC4rANVThDB",
       "title": "Stop AI Meeting Berkeley",
@@ -47,7 +17,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 9,
+      "guest_count": 11,
       "primary_host_name": "Stop AI Bay Area"
     },
     {
@@ -62,7 +32,7 @@
       "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 122,
+      "guest_count": 123,
       "primary_host_name": "Callum Davis"
     },
     {
@@ -74,7 +44,7 @@
       "venue_name": "Registered Guests Venue",
       "calendar_name": "3plus1.ai",
       "is_free": true,
-      "is_sold_out": false,
+      "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
       "guest_count": 0,
@@ -109,6 +79,21 @@
       "ticket_price_usd": 0.0,
       "guest_count": 0,
       "primary_host_name": "Ruby Yeh"
+    },
+    {
+      "event_api_id": "evt-KO3RoxJDEgASlUN",
+      "title": "ai x design salon @ Mission Robotics",
+      "event_url": "https://luma.com/80gmvbcg",
+      "city": "San Francisco",
+      "start_at": "2026-12-01",
+      "venue_name": "Mission Robotics",
+      "calendar_name": "Personal",
+      "is_free": false,
+      "is_sold_out": true,
+      "require_approval": true,
+      "ticket_price_usd": 200.0,
+      "guest_count": 0,
+      "primary_host_name": "Skylar Gu"
     },
     {
       "event_api_id": "evt-Q1Rru7YKKnZORIn",
@@ -167,7 +152,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 139,
+      "guest_count": 142,
       "primary_host_name": "Brian Hubbard"
     },
     {
@@ -182,7 +167,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 12,
+      "guest_count": 35,
       "primary_host_name": "Ronald Mannak"
     },
     {
@@ -201,6 +186,21 @@
       "primary_host_name": "Agentics Foundation"
     },
     {
+      "event_api_id": "evt-lbX1mV3y3I4RA78",
+      "title": "Learning Layer Paper Reading Club - Week 42 - World Models and Latent Memory",
+      "event_url": "https://luma.com/edmv1qq3",
+      "city": "San Francisco",
+      "start_at": "2026-12-02",
+      "venue_name": "Homebrew Club",
+      "calendar_name": "Learning Layer Labs",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false,
+      "ticket_price_usd": 0.0,
+      "guest_count": 21,
+      "primary_host_name": "Thomas"
+    },
+    {
       "event_api_id": "evt-nmQuFiCpyhIWvgh",
       "title": "AGI Society San Francisco December Chapter Event",
       "event_url": "https://luma.com/lq654fq4",
@@ -212,7 +212,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 104,
+      "guest_count": 120,
       "primary_host_name": "Andrew Kemendo"
     },
     {
@@ -227,7 +227,7 @@
       "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 70,
+      "guest_count": 69,
       "primary_host_name": "Unsiloed Events"
     },
     {
@@ -242,7 +242,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 279,
+      "guest_count": 302,
       "primary_host_name": "dana"
     },
     {
@@ -272,7 +272,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 6,
+      "guest_count": 11,
       "primary_host_name": "Martijn Lancee"
     },
     {
@@ -347,7 +347,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 182,
+      "guest_count": 222,
       "primary_host_name": "Mariane Bekker"
     },
     {
@@ -377,7 +377,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 43,
+      "guest_count": 44,
       "primary_host_name": "Roma Nagle"
     }
   ]

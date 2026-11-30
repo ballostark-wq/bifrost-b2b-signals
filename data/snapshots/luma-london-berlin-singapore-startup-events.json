@@ -1,40 +1,10 @@
 {
   "slug": "luma-london-berlin-singapore-startup-events",
   "actor_id": "ACT-025",
-  "refreshed_at_utc": "2026-11-29T06:00:06Z",
+  "refreshed_at_utc": "2026-11-30T01:51:32Z",
   "source_mode": "direct_http:luma",
   "row_count": 25,
   "rows": [
-    {
-      "event_api_id": "evt-veRsoodYDt2zGJr",
-      "title": "Imperial BioHack x Anthropic",
-      "event_url": "https://luma.com/m21rdpv1",
-      "city": "London",
-      "start_at": "2026-11-28",
-      "venue_name": "City & Guilds Building",
-      "calendar_name": "Personal",
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 148,
-      "primary_host_name": "Maxim"
-    },
-    {
-      "event_api_id": "evt-pcGZ7C93wM7bCAC",
-      "title": "Notion November 2026: Build a Theme Park Together 🎡",
-      "event_url": "https://luma.com/nn26",
-      "city": "London",
-      "start_at": "2026-11-29",
-      "venue_name": "Shoreditch Exchange",
-      "calendar_name": "Notion London: Campus Leaders",
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 356,
-      "primary_host_name": "Aritro Roy"
-    },
     {
       "event_api_id": "evt-WQIadG2URe4i9UL",
       "title": "From University to a $13.7B IPO: Founder of Unity",
@@ -47,7 +17,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 422,
+      "guest_count": 439,
       "primary_host_name": "Ryaan Sultan"
     },
     {
@@ -77,7 +47,7 @@
       "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 64,
+      "guest_count": 63,
       "primary_host_name": "Catherine Park"
     },
     {
@@ -122,7 +92,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 56,
+      "guest_count": 58,
       "primary_host_name": "Rhianon Nasta"
     },
     {
@@ -152,7 +122,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 43,
+      "guest_count": 45,
       "primary_host_name": "Restless Egg"
     },
     {
@@ -197,7 +167,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 180,
+      "guest_count": 189,
       "primary_host_name": "Ryan Britnell"
     },
     {
@@ -242,7 +212,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 96,
+      "guest_count": 98,
       "primary_host_name": "LWD London"
     },
     {
@@ -317,7 +287,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 108,
+      "guest_count": 113,
       "primary_host_name": "Tikhon"
     },
     {
@@ -379,6 +349,36 @@
       "ticket_price_usd": 0.0,
       "guest_count": 0,
       "primary_host_name": "Michael Klas"
+    },
+    {
+      "event_api_id": "evt-wQHJB5sgPwJCpTl",
+      "title": "Showcase: Artlist x Wonder",
+      "event_url": "https://luma.com/wonder-817j",
+      "city": "London",
+      "start_at": "2026-12-03",
+      "venue_name": "Registered Guests Venue",
+      "calendar_name": "Wonder Studios",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 0,
+      "primary_host_name": "Sasha Verhoven"
+    },
+    {
+      "event_api_id": "evt-fljtyQNo0BCW0vx",
+      "title": "London | Claude x RepresentAI x BCS Pride | Festive meet-up",
+      "event_url": "https://luma.com/claude-tb3g",
+      "city": "London",
+      "start_at": "2026-12-04",
+      "venue_name": "BCS, The Chartered Institute for IT",
+      "calendar_name": "Claude Community Events",
+      "is_free": true,
+      "is_sold_out": true,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 0,
+      "primary_host_name": "Ana Cassaniga Simmons"
     }
   ]
 }
