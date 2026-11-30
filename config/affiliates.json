@@ -2,7 +2,7 @@
   "portal_base_url": "https://bifrost-b2b-signals.pages.dev",
   "brand_name": "Bifrost B2B Signal & Agent Stack Directory",
   "mode": "clean_review",
-  "notes": "Keep mode='clean_review' during Day-1 PartnerStack / Apify / Make manual review. Once approved, paste tracking URLs under affiliate_urls and switch mode='affiliate_live'.",
+  "notes": "Keep mode='clean_review' until Instantly (PartnerStack) and Apify (FirstPromoter) approvals arrive. Make code (?pc=bifrostsignals) is already pre-filled. Once approved, paste Instantly/Apify tracking URLs and switch mode='affiliate_live'. Optionally set google_site_verification for Google Search Console HTML tag.",
   "vendors": {
     "apify": {
       "name": "Apify Store & Cloud Automation",
@@ -19,7 +19,7 @@
     "make": {
       "name": "Make Visual Workflow Automation",
       "clean_url": "https://www.make.com/en/pricing",
-      "affiliate_url": "https://www.make.com/en/register?pc=REPLACE_WITH_MAKE_CODE",
+      "affiliate_url": "https://www.make.com/en/register?pc=bifrostsignals",
       "commission_note": "35% recurring for 12 months"
     },
     "elevenlabs": {
@@ -69,5 +69,6 @@
     "playbooks_repo": "https://github.com/ballostark-wq/b2b-lead-automation-playbooks",
     "bifrost_mcp_repo": "https://github.com/ballostark-wq/bifrost-kfinance-mcp",
     "apify_profile": "https://apify.com/bifrost-data"
-  }
+  },
+  "google_site_verification": ""
 }
