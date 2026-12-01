@@ -1,40 +1,10 @@
 {
   "slug": "luma-paid-vip-executive-events-leads",
   "actor_id": "ACT-025",
-  "refreshed_at_utc": "2026-11-30T02:06:29Z",
+  "refreshed_at_utc": "2026-12-01T12:33:29Z",
   "source_mode": "direct_http:luma",
   "row_count": 25,
   "rows": [
-    {
-      "event_api_id": "evt-h1SfBMwzZBuhKZ9",
-      "title": "Pulitzer Prize-winning artist and illustrator Mona Chalabi on her new book, Ten Lives, and wealth in America",
-      "event_url": "https://luma.com/5wpizor6",
-      "city": "Oakland",
-      "start_at": "2026-11-30",
-      "venue_name": "Local Economy",
-      "calendar_name": "Local Economy",
-      "is_free": false,
-      "is_sold_out": false,
-      "require_approval": false,
-      "ticket_price_usd": 10.0,
-      "guest_count": 0,
-      "primary_host_name": "Local Economy"
-    },
-    {
-      "event_api_id": "evt-KO3RoxJDEgASlUN",
-      "title": "ai x design salon @ Mission Robotics",
-      "event_url": "https://luma.com/80gmvbcg",
-      "city": "San Francisco",
-      "start_at": "2026-12-01",
-      "venue_name": "Mission Robotics",
-      "calendar_name": "Personal",
-      "is_free": false,
-      "is_sold_out": true,
-      "require_approval": true,
-      "ticket_price_usd": 200.0,
-      "guest_count": 0,
-      "primary_host_name": "Skylar Gu"
-    },
     {
       "event_api_id": "evt-iZ0WpkO2OAaePJE",
       "title": "Nobody Reads Your Tweets (Yet): X for Founders",
@@ -66,6 +36,21 @@
       "primary_host_name": "Mithilesh Gaurihar"
     },
     {
+      "event_api_id": "evt-Jvjlz62ZJ40YAwz",
+      "title": "Valid.co poker night #3 - consumer app & ecom!",
+      "event_url": "https://luma.com/bahin71d",
+      "city": "San Francisco",
+      "start_at": "2026-12-02",
+      "venue_name": "251 Post St",
+      "calendar_name": "Valid.co",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 42,
+      "primary_host_name": "Jacob Shrader"
+    },
+    {
       "event_api_id": "evt-DR0EEZAxPnQ5M5N",
       "title": "Land, Data, and the Taste of Place: A Honey Tasting with HiveTracks",
       "event_url": "https://luma.com/9zero-mzgy",
@@ -79,6 +64,21 @@
       "ticket_price_usd": 0.0,
       "guest_count": 0,
       "primary_host_name": "9Zero"
+    },
+    {
+      "event_api_id": "evt-HuLwXjnJrIpknzX",
+      "title": "SF Behavioral Science Club Happy Hour",
+      "event_url": "https://luma.com/pvq3gb22",
+      "city": "San Francisco",
+      "start_at": "2026-12-03",
+      "venue_name": "425 Mission St",
+      "calendar_name": "The Psychohistorian Society",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 13,
+      "primary_host_name": "Yolanda Cao"
     },
     {
       "event_api_id": "evt-kuEvIAdVfelEYqH",
@@ -107,7 +107,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 86,
+      "guest_count": 115,
       "primary_host_name": "Khushi Loomba"
     },
     {
@@ -134,10 +134,10 @@
       "venue_name": "Madrone Art Bar",
       "calendar_name": "Big Brain Lectures - Bay Area",
       "is_free": false,
-      "is_sold_out": true,
+      "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 27.0,
-      "guest_count": 87,
+      "guest_count": 86,
       "primary_host_name": "Big Brain Bay Area"
     },
     {
@@ -182,7 +182,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 267,
+      "guest_count": 307,
       "primary_host_name": "Shumo Chu"
     },
     {
@@ -212,8 +212,23 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 250,
+      "guest_count": 272,
       "primary_host_name": "Katy Carrigan"
+    },
+    {
+      "event_api_id": "evt-9Plv6F48z5rjdl6",
+      "title": "Cardinal x Circleback: GTM After Hours",
+      "event_url": "https://luma.com/wu5l0poh",
+      "city": "San Francisco",
+      "start_at": "2026-12-04",
+      "venue_name": "Registered Guests Venue",
+      "calendar_name": "Personal",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 0,
+      "primary_host_name": "Swaraj Agarwal"
     },
     {
       "event_api_id": "evt-4p8z4gtAxnuuwgF",
@@ -246,36 +261,6 @@
       "primary_host_name": "Rex"
     },
     {
-      "event_api_id": "evt-a7bh7ky4V5SPqxc",
-      "title": "The Marketing & Comms Holiday Wind-Down",
-      "event_url": "https://luma.com/pvq7bisv",
-      "city": "New York",
-      "start_at": "2026-11-30",
-      "venue_name": "45 Grand St",
-      "calendar_name": "Higgsfield AI",
-      "is_free": true,
-      "is_sold_out": true,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 163,
-      "primary_host_name": "Mariam Asmar"
-    },
-    {
-      "event_api_id": "evt-oCUlFAD8taiosCk",
-      "title": "HOLIDAY PRINCESS CAKE",
-      "event_url": "https://luma.com/yourbest-uq0v",
-      "city": "New York",
-      "start_at": "2026-11-30",
-      "venue_name": "Living Gallery SoHo",
-      "calendar_name": "Your Best Friend",
-      "is_free": false,
-      "is_sold_out": true,
-      "require_approval": false,
-      "ticket_price_usd": 98.0,
-      "guest_count": 0,
-      "primary_host_name": "Your Best Friend NYC"
-    },
-    {
       "event_api_id": "evt-z0ChWarDznEJAHN",
       "title": "MiniMax × Higgsfield Holiday Workshop: From Brief to Every Market",
       "event_url": "https://luma.com/cxuiz850",
@@ -287,7 +272,7 @@
       "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 82,
+      "guest_count": 111,
       "primary_host_name": "Mariam Asmar"
     },
     {
@@ -311,7 +296,7 @@
       "event_url": "https://luma.com/5tn71uhc",
       "city": "New York",
       "start_at": "2026-12-01",
-      "venue_name": "151 W 43rd St",
+      "venue_name": "Registered Guests Venue",
       "calendar_name": "Databento",
       "is_free": true,
       "is_sold_out": false,
@@ -332,7 +317,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 35.0,
-      "guest_count": 80,
+      "guest_count": 89,
       "primary_host_name": "Tony Wang"
     },
     {
@@ -344,41 +329,56 @@
       "venue_name": "Boris & Horton",
       "calendar_name": "Personal",
       "is_free": false,
-      "is_sold_out": false,
+      "is_sold_out": true,
       "require_approval": false,
-      "ticket_price_usd": 28.0,
-      "guest_count": 17,
+      "ticket_price_usd": null,
+      "guest_count": 18,
       "primary_host_name": "more or less with jess"
     },
     {
-      "event_api_id": "evt-4YqfHHMfk9Ohrfg",
-      "title": "New York Review of Architecture Winter Party",
-      "event_url": "https://luma.com/8826osxx",
-      "city": "Queens",
-      "start_at": "2026-12-02",
-      "venue_name": "Gottscheer Hall",
-      "calendar_name": "Personal",
-      "is_free": false,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 7.0,
-      "guest_count": 0,
-      "primary_host_name": "New York Review of Architecture"
-    },
-    {
-      "event_api_id": "evt-l8fgRJvHNZggxR2",
-      "title": "The world after Trump with Andrew Sullivan",
-      "event_url": "https://luma.com/aftertrump",
-      "city": "New York",
-      "start_at": "2026-12-02",
-      "venue_name": "Registered Guests Venue",
-      "calendar_name": "UnHerd",
+      "event_api_id": "evt-oRRKawPTUlXIayN",
+      "title": "Not Your Mother’s Mahjong 12/1",
+      "event_url": "https://luma.com/nymm-7csx",
+      "city": "Brooklyn",
+      "start_at": "2026-12-01",
+      "venue_name": "Birdie's Sporting Club",
+      "calendar_name": "NYMM",
       "is_free": false,
       "is_sold_out": false,
       "require_approval": false,
-      "ticket_price_usd": 45.0,
+      "ticket_price_usd": 25.0,
       "guest_count": 0,
-      "primary_host_name": "UnHerd"
+      "primary_host_name": "Not Your Mother’s Mahjong"
+    },
+    {
+      "event_api_id": "evt-rc2Atfn3KdjQSU0",
+      "title": "Happy Hour @ Mercor NYC",
+      "event_url": "https://luma.com/zjqitfkm",
+      "city": "New York",
+      "start_at": "2026-12-02",
+      "venue_name": "Registered Guests Venue",
+      "calendar_name": "Mercor",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 62,
+      "primary_host_name": "Mercor"
+    },
+    {
+      "event_api_id": "evt-K9ymfLbhheOeHWO",
+      "title": "letters for later: a letter-writing experience in nyc",
+      "event_url": "https://luma.com/rew3qjj6",
+      "city": "New York",
+      "start_at": "2026-12-02",
+      "venue_name": "Registered Guests Venue",
+      "calendar_name": "letters for later",
+      "is_free": false,
+      "is_sold_out": true,
+      "require_approval": false,
+      "ticket_price_usd": null,
+      "guest_count": 41,
+      "primary_host_name": "team @ letters for later"
     }
   ]
 }
