@@ -1,32 +1,32 @@
 {
   "portal_base_url": "https://bifrost-b2b-signals.pages.dev",
   "brand_name": "Bifrost B2B Signal & Agent Stack Directory",
-  "mode": "clean_review",
-  "notes": "Keep mode='clean_review' until Instantly (PartnerStack) and Apify (FirstPromoter) approvals arrive. Make code (?pc=bifrostsignals) is already pre-filled. Once approved, paste Instantly/Apify tracking URLs and switch mode='affiliate_live'. Optionally set google_site_verification for Google Search Console HTML tag.",
+  "mode": "affiliate_live",
+  "notes": "Live monetization mode (v1.4.0): Make partner code (?pc=bifrostsignals) is ACTIVE (35% recurring 12m + 1mo Core promo). Instantly (2026-11-30) and Apify Affiliate (2026-12-01) applications were declined due to early pages.dev traffic volume; both remain clean official URLs (Apify points directly to bifrost-data 26-actor store for 80% direct PPE revenue) until re-application.",
   "vendors": {
     "apify": {
-      "name": "Apify Store & Cloud Automation",
+      "name": "Bifrost Data on Apify Store (26 Live Scrapers)",
       "clean_url": "https://apify.com/bifrost-data",
-      "affiliate_url": "https://apify.com/bifrost-data?fpr=REPLACE_WITH_APIFY_FPR",
-      "commission_note": "20% first 3 months, 30% recurring month 4+ ($100 / 3-referral min payout)"
+      "affiliate_url": "https://apify.com/bifrost-data",
+      "commission_note": "Direct 1st-party Bifrost Apify Store (26 live HTTP actors, $5/mo free platform credit)"
     },
     "instantly": {
       "name": "Instantly.ai Cold Email & Warmup",
       "clean_url": "https://instantly.ai/pricing",
-      "affiliate_url": "https://instantly.ai/?via=REPLACE_WITH_PARTNERSTACK_KEY",
-      "commission_note": "20%-35% monthly recurring via PartnerStack ($5 min payout)"
+      "affiliate_url": "https://instantly.ai/pricing",
+      "commission_note": "Official vendor pricing reference (re-apply after organic traffic grows)"
     },
     "make": {
       "name": "Make Visual Workflow Automation",
       "clean_url": "https://www.make.com/en/pricing",
       "affiliate_url": "https://www.make.com/en/register?pc=bifrostsignals",
-      "commission_note": "35% recurring for 12 months"
+      "commission_note": "Official Make Partner — 1-month Core plan free (10,000 credits) via partner link"
     },
     "elevenlabs": {
       "name": "ElevenLabs Conversational Voice Agents",
       "clean_url": "https://elevenlabs.io/agents",
-      "affiliate_url": "https://try.elevenlabs.io/REPLACE_WITH_PARTNERSTACK_KEY",
-      "commission_note": "22% recurring for 12 months via PartnerStack ($5 min payout)"
+      "affiliate_url": "https://elevenlabs.io/agents",
+      "commission_note": "Official vendor reference"
     },
     "clay": {
       "name": "Clay Waterfall Data Enrichment",
@@ -37,20 +37,20 @@
     "apollo": {
       "name": "Apollo.io B2B Database & Sequences",
       "clean_url": "https://www.apollo.io/pricing",
-      "affiliate_url": "https://get.apollo.io/REPLACE_WITH_PARTNERSTACK_KEY",
-      "commission_note": "PartnerStack recurring referral slot"
+      "affiliate_url": "https://www.apollo.io/pricing",
+      "commission_note": "Official vendor reference"
     },
     "n8n": {
       "name": "n8n Workflow Automation",
       "clean_url": "https://n8n.io/pricing/",
-      "affiliate_url": "https://n8n.partnerlinks.io/REPLACE_WITH_PARTNERSTACK_KEY",
-      "commission_note": "PartnerStack / PartnerLinks referral slot"
+      "affiliate_url": "https://n8n.io/pricing/",
+      "commission_note": "Official vendor reference"
     },
     "smartlead": {
       "name": "Smartlead Cold Email Infrastructure",
       "clean_url": "https://www.smartlead.ai/pricing",
-      "affiliate_url": "https://smartlead.ai/?via=REPLACE_WITH_AFFILIATE_KEY",
-      "commission_note": "Recurring cold email affiliate slot"
+      "affiliate_url": "https://www.smartlead.ai/pricing",
+      "commission_note": "Official vendor reference"
     },
     "retell": {
       "name": "Retell AI Enterprise Voice Agents",
