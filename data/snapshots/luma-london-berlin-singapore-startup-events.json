@@ -1,40 +1,10 @@
 {
   "slug": "luma-london-berlin-singapore-startup-events",
   "actor_id": "ACT-025",
-  "refreshed_at_utc": "2026-11-30T02:06:29Z",
+  "refreshed_at_utc": "2026-12-01T12:33:29Z",
   "source_mode": "direct_http:luma",
   "row_count": 25,
   "rows": [
-    {
-      "event_api_id": "evt-WQIadG2URe4i9UL",
-      "title": "From University to a $13.7B IPO: Founder of Unity",
-      "event_url": "https://luma.com/p3vxufg9",
-      "city": "London",
-      "start_at": "2026-11-30",
-      "venue_name": "Imperial College London",
-      "calendar_name": "Imperial Entrepreneurs",
-      "is_free": true,
-      "is_sold_out": false,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 439,
-      "primary_host_name": "Ryaan Sultan"
-    },
-    {
-      "event_api_id": "evt-dM1TrLBh7NBeqfR",
-      "title": "AI Breakfast Club",
-      "event_url": "https://luma.com/4wzc30o7",
-      "city": "London",
-      "start_at": "2026-12-01",
-      "venue_name": "Barclays Innovation Hub Powered by Eagle L",
-      "calendar_name": "Twin Path Ventures",
-      "is_free": true,
-      "is_sold_out": true,
-      "require_approval": true,
-      "ticket_price_usd": 0.0,
-      "guest_count": 0,
-      "primary_host_name": "Twin Path Ventures"
-    },
     {
       "event_api_id": "evt-NYRyxru5W7CxBYo",
       "title": "merry vibe-mas: festive hackathon w/ tiiny.host + plugged",
@@ -47,7 +17,7 @@
       "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 63,
+      "guest_count": 73,
       "primary_host_name": "Catherine Park"
     },
     {
@@ -75,7 +45,7 @@
       "calendar_name": "Personal",
       "is_free": true,
       "is_sold_out": true,
-      "require_approval": false,
+      "require_approval": true,
       "ticket_price_usd": 0.0,
       "guest_count": 0,
       "primary_host_name": "Reece Pagett"
@@ -92,7 +62,7 @@
       "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 58,
+      "guest_count": 59,
       "primary_host_name": "Rhianon Nasta"
     },
     {
@@ -104,10 +74,10 @@
       "venue_name": "Brixton People's Kitchen",
       "calendar_name": "Personal",
       "is_free": false,
-      "is_sold_out": true,
+      "is_sold_out": false,
       "require_approval": false,
-      "ticket_price_usd": null,
-      "guest_count": 25,
+      "ticket_price_usd": 15.0,
+      "guest_count": 23,
       "primary_host_name": "Curiosity Club"
     },
     {
@@ -122,7 +92,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 45,
+      "guest_count": 52,
       "primary_host_name": "Restless Egg"
     },
     {
@@ -167,7 +137,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 189,
+      "guest_count": 208,
       "primary_host_name": "Ryan Britnell"
     },
     {
@@ -209,10 +179,10 @@
       "venue_name": "Auberge",
       "calendar_name": "Personal",
       "is_free": true,
-      "is_sold_out": false,
+      "is_sold_out": true,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 98,
+      "guest_count": 100,
       "primary_host_name": "LWD London"
     },
     {
@@ -224,7 +194,7 @@
       "venue_name": "Registered Guests Venue",
       "calendar_name": "Claude Community Events",
       "is_free": true,
-      "is_sold_out": false,
+      "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
       "guest_count": 0,
@@ -242,7 +212,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 15.0,
-      "guest_count": 0,
+      "guest_count": 84,
       "primary_host_name": "Mo Elzek"
     },
     {
@@ -254,7 +224,7 @@
       "venue_name": "The Bower",
       "calendar_name": "Alpic",
       "is_free": true,
-      "is_sold_out": false,
+      "is_sold_out": true,
       "require_approval": true,
       "ticket_price_usd": 0.0,
       "guest_count": 0,
@@ -269,10 +239,10 @@
       "venue_name": "Registered Guests Venue",
       "calendar_name": "Notion London",
       "is_free": true,
-      "is_sold_out": true,
+      "is_sold_out": false,
       "require_approval": false,
       "ticket_price_usd": 0.0,
-      "guest_count": 200,
+      "guest_count": 236,
       "primary_host_name": "Brendan Rodgers"
     },
     {
@@ -287,7 +257,7 @@
       "is_sold_out": false,
       "require_approval": true,
       "ticket_price_usd": 0.0,
-      "guest_count": 113,
+      "guest_count": 116,
       "primary_host_name": "Tikhon"
     },
     {
@@ -299,11 +269,26 @@
       "venue_name": "upCYCLE LDN",
       "calendar_name": "Margins of Error",
       "is_free": true,
-      "is_sold_out": false,
+      "is_sold_out": true,
       "require_approval": false,
       "ticket_price_usd": 0.0,
       "guest_count": 0,
       "primary_host_name": "three witches collective"
+    },
+    {
+      "event_api_id": "evt-8RMTJHMWDfeX9HD",
+      "title": "Paper Club #8 (Robot Learning Collective)",
+      "event_url": "https://luma.com/aaokawno",
+      "city": "London",
+      "start_at": "2026-12-03",
+      "venue_name": "Registered Guests Venue",
+      "calendar_name": "Robot Learning Collective",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": true,
+      "ticket_price_usd": 0.0,
+      "guest_count": 38,
+      "primary_host_name": "Gleb Zarin"
     },
     {
       "event_api_id": "evt-QuBRkEzOt0YB0oY",
@@ -364,6 +349,21 @@
       "ticket_price_usd": 0.0,
       "guest_count": 0,
       "primary_host_name": "Sasha Verhoven"
+    },
+    {
+      "event_api_id": "evt-hg3DXq8eHJypMEa",
+      "title": "Charity Tools Hack Day #1",
+      "event_url": "https://luma.com/o0nte22k",
+      "city": "London",
+      "start_at": "2026-12-04",
+      "venue_name": "Newspeak House",
+      "calendar_name": "Poteris CIC",
+      "is_free": true,
+      "is_sold_out": false,
+      "require_approval": false,
+      "ticket_price_usd": 0.0,
+      "guest_count": 78,
+      "primary_host_name": "Bobi"
     },
     {
       "event_api_id": "evt-fljtyQNo0BCW0vx",
