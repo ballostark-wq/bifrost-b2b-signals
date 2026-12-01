@@ -276,7 +276,8 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
         )
 
         rec_cards = ""
-        for vkey in page.get("recommended_tools", ["apify", "instantly", "make"]):
+        rec_keys = list(dict.fromkeys(["apify", "make"] + list(page.get("recommended_tools", []))))[:3]
+        for vkey in rec_keys:
             vinfo = vendors.get(vkey, vendors["apify"])
             rec_cards += f"""
             <div class="item-row">
@@ -318,12 +319,13 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
         <section class="kpi-strip">{kpi_html}</section>
         <div class="cta-bar">
           <div>
-            <strong>Need all unmasked records in CSV, JSON, Clay, or HubSpot?</strong>
-            <div class="disclosure-note">Run the pre-configured task on Apify ({esc(page['ppe_price'])}; $0.00 for filtered-out rows; $5/mo free platform credit).</div>
+            <strong>Export all unmasked {esc(page['vertical'])} leads to CSV, JSON, Clay, or CRM</strong>
+            <div class="disclosure-note">Run Bifrost's live Apify actor ({esc(page['ppe_price'])}; $0.00 for filtered-out rows; $5/mo free platform credit) or wire it into an automated Make scenario.</div>
           </div>
-          <div>
-            <a class="btn-primary" href="{esc(task_url)}" target="_blank" rel="noopener noreferrer">Run Full Export Task</a>
-            <a class="btn-secondary" href="/go/apify" rel="nofollow sponsored">Claim Free Apify Credit</a>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a class="btn-primary" href="{esc(task_url)}" target="_blank" rel="noopener noreferrer">Run Full Export Task on Apify</a>
+            <a class="btn-secondary" href="https://apify.com/{esc(page['actor_slug'])}" target="_blank" rel="noopener noreferrer">Open Bifrost Actor Page</a>
+            <a class="btn-secondary" href="/go/make" rel="nofollow sponsored">Automate via Make (1 Mo Free)</a>
           </div>
         </div>
         <h2>Verified Sample Preview ({len(rows)} Unique Records)</h2>
@@ -364,7 +366,8 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
         tbody_html = "\n".join(tr_list)
 
         rec_cards = ""
-        for vkey in mat.get("recommended_tools", ["elevenlabs", "make", "instantly"]):
+        mat_rec_keys = list(dict.fromkeys(["make", "apify"] + list(mat.get("recommended_tools", []))))[:3]
+        for vkey in mat_rec_keys:
             vinfo = vendors.get(vkey, vendors["make"])
             rec_cards += f"""
             <div class="item-row">
@@ -407,6 +410,16 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
           <div class="kpi-item"><div class="kpi-val">{esc(now_date)}</div><div class="kpi-lbl">Rate Card Audit Date</div></div>
           <div class="kpi-item"><div class="kpi-val">API + Webhook</div><div class="kpi-lbl">CRM &amp; Pipeline Ready</div></div>
         </section>
+        <div class="cta-bar">
+          <div>
+            <strong>Pair this stack with live B2B lead feeds &amp; automated Make workflows</strong>
+            <div class="disclosure-note">Feed verified rows from Bifrost's 26 live Apify scrapers (SAM.gov, YC, FMCSA, Luma, MICHELIN, Multi-ATS) straight into Make (Core plan free for 1 month with 10,000 credits).</div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a class="btn-primary" href="/go/make" rel="nofollow sponsored">Start Free Make Workflow (10k Credits)</a>
+            <a class="btn-secondary" href="https://apify.com/bifrost-data" target="_blank" rel="noopener noreferrer">Browse 26 Bifrost Apify Scrapers</a>
+          </div>
+        </div>
         <h2>Side-by-Side Quantitative Comparison ({len(rows)} Verified Rows)</h2>
         <div class="table-wrap">
           <table>
@@ -418,6 +431,15 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
         </div>
         <h2>Top Production Stack Picks</h2>
         <div class="grid-3">{rec_cards}</div>
+        <h2>Live Bifrost Gen-2 B2B Scrapers (Direct Apify Run &amp; Make Sync)</h2>
+        <div class="grid-3">
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/samgov-federal-contracts-leads-scraper" target="_blank" rel="noopener noreferrer">SAM.gov Federal Contracts &amp; RFPs</a></h3><p>Unauthenticated .gov/.mil officer contacts &amp; awards ($2.00/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/ycombinator-startups-founders-hiring-scraper" target="_blank" rel="noopener noreferrer">Y Combinator Startups &amp; Founders</a></h3><p>Hiring YC startups, founder LinkedIn/X &amp; jobs ($2.80/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/fmcsa-trucking-carrier-leads-scraper" target="_blank" rel="noopener noreferrer">FMCSA Trucking &amp; New Authority</a></h3><p>US DOT new for-hire carriers, fleet &amp; BIPD insurance ($2.60/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/luma-events-organizers-leads-scraper" target="_blank" rel="noopener noreferrer">Luma Events &amp; Organizers Leads</a></h3><p>Global AI/tech event hosts, capacity &amp; socials ($2.00/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/resy-michelin-dining-availability-scraper" target="_blank" rel="noopener noreferrer">Resy &amp; MICHELIN Dining Tech Stack</a></h3><p>100% read-only open table slots &amp; booking widgets ($3.20/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/greenhouse-lever-ashby-hiring-signals-scraper" target="_blank" rel="noopener noreferrer">Greenhouse, Lever &amp; Ashby Signals</a></h3><p>Multi-ATS $150k+ engineering &amp; Founding AE triggers ($1.80/1k).</p></div>
+        </div>
         <h2>Frequently Asked Questions</h2>
         <section>{faq_html}</section>
         """
@@ -452,6 +474,16 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
       <div class="kpi-item"><div class="kpi-val">&gt;= 20 Rows</div><div class="kpi-lbl">Hard Quality Floor Per Page</div></div>
       <div class="kpi-item"><div class="kpi-val">2x / Week</div><div class="kpi-lbl">Automated Snapshot Refresh</div></div>
     </section>
+    <div class="cta-bar">
+      <div>
+        <strong>Run 26 Live Bifrost Scrapers on Apify or Automate Syncs via Make</strong>
+        <div class="disclosure-note">Direct pay-per-event Apify Store scrapers ($5/mo free credit) paired with Make automation scenarios (1-month Core plan free via partner link).</div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a class="btn-primary" href="https://apify.com/bifrost-data" target="_blank" rel="noopener noreferrer">Explore 26 Bifrost Apify Scrapers</a>
+        <a class="btn-secondary" href="/go/make" rel="nofollow sponsored">Automate via Make (1 Mo Free)</a>
+      </div>
+    </div>
     <h2>Compliant AI Voice, Outbound &amp; Workflow Benchmarks</h2>
     <div class="grid-3">{mat_cards}</div>
     <h2>Live B2B Lead Sample Directories</h2>
