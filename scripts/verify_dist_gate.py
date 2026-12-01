@@ -249,9 +249,12 @@ def run_selftest() -> int:
         assert blocked_pii, "Gate failed to block unmasked phone!"
         sample_page.write_text(orig_html, encoding="utf-8")
 
-        print("[9/10] Verifying _redirects clean_review vs affiliate_live mode switch...")
+        print("[9/10] Verifying _redirects affiliate_live (Make live + clean official Instantly/Apify)...")
         redir_txt = (dist_dir / "_redirects").read_text(encoding="utf-8")
+        assert "/go/make https://www.make.com/en/register?pc=bifrostsignals 302" in redir_txt
         assert "/go/instantly https://instantly.ai/pricing 302" in redir_txt
+        assert "/go/apify https://apify.com/bifrost-data 302" in redir_txt
+        assert "REPLACE_WITH" not in redir_txt
 
         print("[10/10] Verifying workflow YAML Contents API / Node 24 actions compliance...")
         wf_txt = (ROOT_DIR / ".github" / "workflows" / "build_and_deploy_pages.yml").read_text(encoding="utf-8")
