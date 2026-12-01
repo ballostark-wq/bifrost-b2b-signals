@@ -1,10 +1,24 @@
 {
   "slug": "samgov-small-business-8a-sdvosb-bids",
   "actor_id": "ACT-021",
-  "refreshed_at_utc": "2026-12-01T12:33:29Z",
+  "refreshed_at_utc": "2026-12-01T12:35:58Z",
   "source_mode": "direct_http:samgov",
   "row_count": 25,
   "rows": [
+    {
+      "notice_id": "eeaf38b9365f43768248aa4d1a5e5f71",
+      "solicitation_number": "12FPC427Q0003",
+      "title": "NRCS New Jersey Areawide Market Analysis",
+      "department": "AGRICULTURE, DEPARTMENT OF",
+      "primary_naics": "541512",
+      "set_aside_code": "SBA",
+      "place_state": "DC",
+      "days_until_deadline": 7,
+      "awardee_name": "Pending / Multiple Award",
+      "award_amount_usd": null,
+      "primary_contact_email": "hannah.ward@usda.gov",
+      "sam_url": "https://sam.gov/opp/eeaf38b9365f43768248aa4d1a5e5f71/view"
+    },
     {
       "notice_id": "3b2972750f3545c681debd17ac46acf8",
       "solicitation_number": "FA701427QB001",
@@ -340,20 +354,6 @@
       "award_amount_usd": null,
       "primary_contact_email": "VALENTINO.P.ARENA.CIV@US.NAVY.MIL",
       "sam_url": "https://sam.gov/opp/241687379b0040398e5399eb12165d33/view"
-    },
-    {
-      "notice_id": "7eaf1149d6de4986bcb46771d6cff3aa",
-      "solicitation_number": "N0010427QBD61",
-      "title": "FLANGE,FLAT FACE",
-      "department": "DEPT OF DEFENSE",
-      "primary_naics": "541512",
-      "set_aside_code": "SBA",
-      "place_state": "DC",
-      "days_until_deadline": 30,
-      "awardee_name": "Pending / Multiple Award",
-      "award_amount_usd": null,
-      "primary_contact_email": "HUNTER.R.BREON.CIV@US.NAVY.MIL",
-      "sam_url": "https://sam.gov/opp/7eaf1149d6de4986bcb46771d6cff3aa/view"
     }
   ]
 }
