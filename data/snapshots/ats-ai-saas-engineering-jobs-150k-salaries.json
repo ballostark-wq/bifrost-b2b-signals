@@ -1,7 +1,7 @@
 {
   "slug": "ats-ai-saas-engineering-jobs-150k-salaries",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-01T12:35:58Z",
+  "refreshed_at_utc": "2026-12-02T03:21:13Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -48,18 +48,18 @@
       "job_url": "https://www.brex.com/careers/8606885002?gh_jid=8606885002"
     },
     {
-      "job_id": "gh:gusto:8329271",
+      "job_id": "gh:gusto:8353774",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "AI Control Lead",
-      "department": "Finance & BizOps",
-      "workplace_type": "hybrid",
-      "location_raw": "San Francisco, CA - Hybrid",
-      "salary_summary": "$143K - $176K",
+      "title": "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
+      "department": "Channel Partnerships",
+      "workplace_type": "remote",
+      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
+      "salary_summary": "$170K - $205K",
       "seniority_level": "senior",
-      "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8329271"
+      "hiring_signal_category": "engineering_scale",
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8353774"
     },
     {
       "job_id": "ashby:ramp:34413f8d-26bf-4bbc-8ade-eb309a0e2245",
@@ -118,18 +118,18 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8421091"
     },
     {
-      "job_id": "gh:cloudflare:8350836",
+      "job_id": "gh:cloudflare:8406907",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Customer Engineer AI/ Start Up's",
-      "department": "Solution Engineering",
+      "title": "Community Engineer, AI & Developer Experience",
+      "department": "Developer Relations",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
-      "salary_summary": "$150K - $220K",
+      "salary_summary": "$194K - $250K",
       "seniority_level": "senior",
       "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907"
     },
     {
       "job_id": "gh:brex:8606845002",
@@ -146,18 +146,18 @@
       "job_url": "https://www.brex.com/careers/8606845002?gh_jid=8606845002"
     },
     {
-      "job_id": "gh:gusto:8353774",
+      "job_id": "gh:gusto:7369003",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
-      "department": "Channel Partnerships",
-      "workplace_type": "remote",
-      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
-      "salary_summary": "$153K - $195K",
+      "title": "Enterprise Application AI Engineer",
+      "department": "Security",
+      "workplace_type": "hybrid",
+      "location_raw": "San Francisco, CA - Hybrid",
+      "salary_summary": "$185K - $205K",
       "seniority_level": "senior",
-      "hiring_signal_category": "engineering_scale",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8353774"
+      "hiring_signal_category": "ai_ml_buildout",
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003"
     },
     {
       "job_id": "ashby:ramp:f564dcf9-9390-4a3f-896f-8047a5086040",
@@ -216,18 +216,18 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8421387"
     },
     {
-      "job_id": "gh:cloudflare:8311164",
+      "job_id": "gh:cloudflare:8350836",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Customer Security Compliance Specialist",
-      "department": "Security",
+      "title": "Customer Engineer AI/ Start Up's",
+      "department": "Solution Engineering",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
-      "salary_summary": "$125K - $172K",
+      "salary_summary": "$150K - $220K",
       "seniority_level": "senior",
-      "hiring_signal_category": "engineering_scale",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8311164?gh_jid=8311164"
+      "hiring_signal_category": "ai_ml_buildout",
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836"
     },
     {
       "job_id": "gh:brex:8783482002",
@@ -244,18 +244,18 @@
       "job_url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002"
     },
     {
-      "job_id": "gh:gusto:7369003",
+      "job_id": "gh:gusto:8248374",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Enterprise Application AI Engineer",
-      "department": "Security",
+      "title": "Forward Deployed Solutions Engineer",
+      "department": "Customer Experience",
       "workplace_type": "hybrid",
-      "location_raw": "San Francisco, CA - Hybrid",
-      "salary_summary": "$185K - $205K",
+      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
+      "salary_summary": "$103K - $155K",
       "seniority_level": "senior",
-      "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003"
+      "hiring_signal_category": "engineering_scale",
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8248374"
     },
     {
       "job_id": "ashby:ramp:4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
@@ -314,46 +314,46 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8421000"
     },
     {
-      "job_id": "gh:cloudflare:8163023",
+      "job_id": "gh:cloudflare:8311164",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "DCSC Automation Specialist",
-      "department": "Infrastructure",
+      "title": "Customer Security Compliance Specialist",
+      "department": "Security",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
-      "salary_summary": "$136K - $187K",
+      "salary_summary": "$125K - $172K",
       "seniority_level": "senior",
       "hiring_signal_category": "engineering_scale",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8163023?gh_jid=8163023"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8311164?gh_jid=8311164"
     },
     {
-      "job_id": "gh:brex:8937149002",
+      "job_id": "gh:brex:8937133002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
       "title": "Manager, Technical Recruiting (Engineering)",
       "department": "People",
       "workplace_type": "onsite",
-      "location_raw": "New York, New York, United States",
+      "location_raw": "San Francisco, California, United States",
       "salary_summary": "$189K - $210K",
       "seniority_level": "senior",
       "hiring_signal_category": "engineering_scale",
-      "job_url": "https://www.brex.com/careers/8937149002?gh_jid=8937149002"
+      "job_url": "https://www.brex.com/careers/8937133002?gh_jid=8937133002"
     },
     {
-      "job_id": "gh:gusto:8248374",
+      "job_id": "gh:gusto:7905578",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Forward Deployed Solutions Engineer",
-      "department": "Customer Experience",
+      "title": "IT Internal Controls",
+      "department": "Security",
       "workplace_type": "hybrid",
       "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
-      "salary_summary": "$115K - $181K",
+      "salary_summary": "$205K - $220K",
       "seniority_level": "senior",
       "hiring_signal_category": "engineering_scale",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8248374"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7905578"
     }
   ]
 }

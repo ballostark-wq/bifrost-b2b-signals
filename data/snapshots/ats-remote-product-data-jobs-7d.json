@@ -1,7 +1,7 @@
 {
   "slug": "ats-remote-product-data-jobs-7d",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-01T12:35:58Z",
+  "refreshed_at_utc": "2026-12-02T03:21:13Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -48,18 +48,18 @@
       "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321"
     },
     {
-      "job_id": "gh:gusto:8329271",
+      "job_id": "gh:gusto:7369003",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "AI Control Lead",
-      "department": "Finance & BizOps",
+      "title": "Enterprise Application AI Engineer",
+      "department": "Security",
       "workplace_type": "hybrid",
       "location_raw": "San Francisco, CA - Hybrid",
-      "salary_summary": "$143K - $176K",
+      "salary_summary": "$185K - $205K",
       "seniority_level": "senior",
       "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8329271"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003"
     },
     {
       "job_id": "ashby:ramp:eca54d0e-232a-4c3e-bfcc-d6c6add393f5",
@@ -146,32 +146,32 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8317310"
     },
     {
-      "job_id": "gh:cloudflare:8350836",
+      "job_id": "gh:cloudflare:8406907",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Customer Engineer AI/ Start Up's",
-      "department": "Solution Engineering",
+      "title": "Community Engineer, AI & Developer Experience",
+      "department": "Developer Relations",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
-      "salary_summary": "$150K - $220K",
+      "salary_summary": "$194K - $250K",
       "seniority_level": "senior",
       "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907"
     },
     {
-      "job_id": "gh:gusto:7369003",
+      "job_id": "gh:gusto:8022501",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Enterprise Application AI Engineer",
-      "department": "Security",
+      "title": "Payment Operations Manager",
+      "department": "Product Management",
       "workplace_type": "hybrid",
-      "location_raw": "San Francisco, CA - Hybrid",
-      "salary_summary": "$185K - $205K",
+      "location_raw": "New York, NY - Hybrid; San Francisco, CA - H",
+      "salary_summary": "$126K - $156K",
       "seniority_level": "senior",
-      "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003"
+      "hiring_signal_category": "product_data",
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8022501"
     },
     {
       "job_id": "ashby:ramp:3f4509ad-1858-478b-a7fb-bcd792d9575a",
@@ -258,32 +258,32 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8233889"
     },
     {
-      "job_id": "gh:cloudflare:8109620",
+      "job_id": "gh:cloudflare:8350836",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Data Analyst",
-      "department": "Business Intelligence",
+      "title": "Customer Engineer AI/ Start Up's",
+      "department": "Solution Engineering",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
-      "salary_summary": "Listed on Board",
+      "salary_summary": "$150K - $220K",
       "seniority_level": "senior",
-      "hiring_signal_category": "product_data",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8109620?gh_jid=8109620"
+      "hiring_signal_category": "ai_ml_buildout",
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836"
     },
     {
-      "job_id": "gh:gusto:8144242",
+      "job_id": "gh:gusto:8168848",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Head of Product, New Customer Experience",
+      "title": "Principal Product Manager, Business Money – SMB Banking",
       "department": "Product Management",
       "workplace_type": "hybrid",
-      "location_raw": "San Francisco, CA - Hybrid",
+      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
       "salary_summary": "Listed on Board",
-      "seniority_level": "executive",
+      "seniority_level": "staff",
       "hiring_signal_category": "product_data",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8144242"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8168848"
     },
     {
       "job_id": "ashby:ramp:7c26780b-7923-42d5-8111-9825ff996966",
