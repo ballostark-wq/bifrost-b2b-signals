@@ -1,7 +1,7 @@
 {
   "slug": "ats-b2b-founding-ae-gtm-hiring-signals",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-02T03:21:13Z",
+  "refreshed_at_utc": "2026-12-04T15:13:54Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -34,18 +34,18 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8138044"
     },
     {
-      "job_id": "gh:cloudflare:7695702",
+      "job_id": "gh:cloudflare:8398623",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, FedCiv",
+      "title": "Account Executive Public Sector UKI Central Government ",
       "department": "Field Sales",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
-      "salary_summary": "$269K - $370K",
+      "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/7695702?gh_jid=7695702"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
     },
     {
       "job_id": "gh:datadog:8400585",
@@ -90,18 +90,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753839005"
     },
     {
-      "job_id": "gh:brex:8686667002",
+      "job_id": "gh:brex:8688110002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
       "title": "Account Executive, Small Business",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "San Francisco, California, United States",
+      "location_raw": "New York, New York, United States",
       "salary_summary": "$122K - $152K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8686667002?gh_jid=8686667002"
+      "job_url": "https://www.brex.com/careers/8688110002?gh_jid=8688110002"
     },
     {
       "job_id": "gh:gusto:8092462",
@@ -202,18 +202,18 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8332467"
     },
     {
-      "job_id": "gh:cloudflare:8398623",
+      "job_id": "gh:cloudflare:8392878",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive Public Sector UKI Central Government ",
+      "title": "Account Executive, Start Ups",
       "department": "Field Sales",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8392878?gh_jid=8392878"
     },
     {
       "job_id": "gh:datadog:7463765",
@@ -258,18 +258,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753822005"
     },
     {
-      "job_id": "gh:brex:8688112002",
+      "job_id": "gh:brex:8686667002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
       "title": "Account Executive, Small Business",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "Salt Lake City, Utah, United States",
-      "salary_summary": "$100K - $125K",
+      "location_raw": "San Francisco, California, United States",
+      "salary_summary": "$122K - $152K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8688112002?gh_jid=8688112002"
+      "job_url": "https://www.brex.com/careers/8686667002?gh_jid=8686667002"
     },
     {
       "job_id": "gh:gusto:8374008",
@@ -342,18 +342,18 @@
       "job_url": "https://jobs.ashbyhq.com/openai/dd48e74c-b08e-4527-8d1a-9297856b015a"
     },
     {
-      "job_id": "gh:anthropic:4976314008",
+      "job_id": "gh:anthropic:5499991008",
       "company_name": "Anthropic",
       "company_domain": "anthropic.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, Nonprofit ",
+      "title": "Account Executive, Beneficial Deployments ",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "San Francisco, CA | New York City, NY",
+      "location_raw": "London, UK",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/4976314008"
+      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499991008"
     }
   ]
 }

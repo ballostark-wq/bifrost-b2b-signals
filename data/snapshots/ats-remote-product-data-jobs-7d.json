@@ -1,7 +1,7 @@
 {
   "slug": "ats-remote-product-data-jobs-7d",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-02T03:21:13Z",
+  "refreshed_at_utc": "2026-12-04T15:13:54Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -160,32 +160,32 @@
       "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907"
     },
     {
-      "job_id": "gh:gusto:8022501",
+      "job_id": "gh:gusto:8407126",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Payment Operations Manager",
+      "title": "Head of Gusto PEO",
       "department": "Product Management",
       "workplace_type": "hybrid",
-      "location_raw": "New York, NY - Hybrid; San Francisco, CA - H",
-      "salary_summary": "$126K - $156K",
-      "seniority_level": "senior",
+      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
+      "salary_summary": "$230K - $280K",
+      "seniority_level": "executive",
       "hiring_signal_category": "product_data",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8022501"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8407126"
     },
     {
-      "job_id": "ashby:ramp:3f4509ad-1858-478b-a7fb-bcd792d9575a",
+      "job_id": "ashby:ramp:7c26780b-7923-42d5-8111-9825ff996966",
       "company_name": "Ramp",
       "company_domain": "ramp.com",
       "ats_platform": "ashby",
-      "title": "Product Manager | Procurement",
-      "department": "Product",
+      "title": "Software Engineer, Security, Product",
+      "department": "Engineering",
       "workplace_type": "remote",
       "location_raw": "New York, NY (HQ)",
-      "salary_summary": "$230K – $325K • Offers Equit",
+      "salary_summary": "$257,800 – $354,550 • Offers",
       "seniority_level": "senior",
       "hiring_signal_category": "product_data",
-      "job_url": "https://jobs.ashbyhq.com/ramp/3f4509ad-1858-478b-a7fb-bcd792d9575a"
+      "job_url": "https://jobs.ashbyhq.com/ramp/7c26780b-7923-42d5-8111-9825ff996966"
     },
     {
       "job_id": "ashby:linear:cd5ae036-0223-427a-b038-ba16ef9dcb32",
@@ -272,32 +272,32 @@
       "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836"
     },
     {
-      "job_id": "gh:gusto:8168848",
+      "job_id": "gh:gusto:8022501",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Principal Product Manager, Business Money – SMB Banking",
+      "title": "Payment Operations Manager",
       "department": "Product Management",
       "workplace_type": "hybrid",
-      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
-      "salary_summary": "Listed on Board",
-      "seniority_level": "staff",
+      "location_raw": "San Francisco, CA - Hybrid",
+      "salary_summary": "$127K - $158K",
+      "seniority_level": "senior",
       "hiring_signal_category": "product_data",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8168848"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8022501"
     },
     {
-      "job_id": "ashby:ramp:7c26780b-7923-42d5-8111-9825ff996966",
+      "job_id": "ashby:ramp:ee493d8f-c75e-4ca4-b665-1576e835f522",
       "company_name": "Ramp",
       "company_domain": "ramp.com",
       "ats_platform": "ashby",
-      "title": "Software Engineer, Security, Product",
-      "department": "Engineering",
+      "title": "Lead Recruiter | Design",
+      "department": "People & Talent",
       "workplace_type": "remote",
       "location_raw": "New York, NY (HQ)",
-      "salary_summary": "$257,800 – $354,550 • Offers",
+      "salary_summary": "$158K – $230K • Offers Equit",
       "seniority_level": "senior",
       "hiring_signal_category": "product_data",
-      "job_url": "https://jobs.ashbyhq.com/ramp/7c26780b-7923-42d5-8111-9825ff996966"
+      "job_url": "https://jobs.ashbyhq.com/ramp/ee493d8f-c75e-4ca4-b665-1576e835f522"
     },
     {
       "job_id": "ashby:linear:069c4628-88d7-4e4d-b393-c996fc7f3076",
