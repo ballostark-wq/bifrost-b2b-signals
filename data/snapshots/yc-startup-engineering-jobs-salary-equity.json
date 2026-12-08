@@ -1,7 +1,7 @@
 {
   "slug": "yc-startup-engineering-jobs-salary-equity",
   "actor_id": "ACT-022",
-  "refreshed_at_utc": "2026-12-04T15:13:54Z",
+  "refreshed_at_utc": "2026-12-08T18:55:59Z",
   "source_mode": "direct_http:yc",
   "row_count": 25,
   "rows": [
@@ -188,20 +188,6 @@
       "yc_url": "https://www.ycombinator.com/companies/trm-labs"
     },
     {
-      "slug": "rutter",
-      "name": "Rutter",
-      "batch": "Summer 2019",
-      "company_domain": "rutter.com",
-      "team_size": 24,
-      "primary_industry": "B2B",
-      "primary_founder_title": "Co-Founder & CEO",
-      "open_jobs_count": 1,
-      "one_liner": "The Unified API for Business Financial Data",
-      "locations": "New York City, NY, USA",
-      "is_hiring": true,
-      "yc_url": "https://www.ycombinator.com/companies/rutter"
-    },
-    {
       "slug": "deepnote",
       "name": "Deepnote",
       "batch": "Summer 2019",
@@ -354,6 +340,20 @@
       "locations": "New York City, NY, USA; New York, NY, USA",
       "is_hiring": true,
       "yc_url": "https://www.ycombinator.com/companies/prequel"
+    },
+    {
+      "slug": "vapi",
+      "name": "Vapi",
+      "batch": "Winter 2021",
+      "company_domain": "vapi.ai",
+      "team_size": 50,
+      "primary_industry": "B2B",
+      "primary_founder_title": "Co-Founder & CEO",
+      "open_jobs_count": 1,
+      "one_liner": "Voice AI for developers.",
+      "locations": "San Francisco, CA, USA",
+      "is_hiring": true,
+      "yc_url": "https://www.ycombinator.com/companies/vapi"
     }
   ]
 }

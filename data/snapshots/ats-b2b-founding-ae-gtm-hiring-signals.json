@@ -1,7 +1,7 @@
 {
   "slug": "ats-b2b-founding-ae-gtm-hiring-signals",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-04T15:13:54Z",
+  "refreshed_at_utc": "2026-12-08T18:55:59Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -34,18 +34,18 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8138044"
     },
     {
-      "job_id": "gh:cloudflare:8398623",
+      "job_id": "gh:cloudflare:8419243",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive Public Sector UKI Central Government ",
+      "title": "Account Executive - Digital Natives and Startups, Belgium & Luxembourg",
       "department": "Field Sales",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243"
     },
     {
       "job_id": "gh:datadog:8400585",
@@ -62,18 +62,18 @@
       "job_url": "https://careers.datadoghq.com/detail/8400585/?gh_jid=8400585"
     },
     {
-      "job_id": "gh:figma:5426468004",
+      "job_id": "gh:figma:6280374004",
       "company_name": "Figma",
       "company_domain": "figma.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, Enterprise",
+      "title": "Account Executive, Emerging Enterprise",
       "department": "Sales",
       "workplace_type": "onsite",
       "location_raw": "San Francisco, CA • New York, NY • United St",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004"
+      "job_url": "https://boards.greenhouse.io/figma/jobs/6280374004?gh_jid=6280374004"
     },
     {
       "job_id": "gh:scaleai:4753839005",
@@ -90,18 +90,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753839005"
     },
     {
-      "job_id": "gh:brex:8688110002",
+      "job_id": "gh:brex:8950778002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, Small Business",
+      "title": "Accounting Partnerships Manager",
       "department": "Sales",
       "workplace_type": "onsite",
       "location_raw": "New York, New York, United States",
-      "salary_summary": "$122K - $152K",
+      "salary_summary": "$135K - $169K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8688110002?gh_jid=8688110002"
+      "job_url": "https://www.brex.com/careers/8950778002?gh_jid=8950778002"
     },
     {
       "job_id": "gh:gusto:8092462",
@@ -202,46 +202,46 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8332467"
     },
     {
-      "job_id": "gh:cloudflare:8392878",
+      "job_id": "gh:cloudflare:8398623",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, Start Ups",
+      "title": "Account Executive Public Sector UKI Central Government ",
       "department": "Field Sales",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8392878?gh_jid=8392878"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
     },
     {
-      "job_id": "gh:datadog:7463765",
+      "job_id": "gh:datadog:6512321",
       "company_name": "Datadog",
       "company_domain": "datadoghq.com",
       "ats_platform": "greenhouse",
       "title": "Commercial Account Executive",
       "department": "Commercial Sales",
       "workplace_type": "onsite",
-      "location_raw": "Sydney, Australia",
+      "location_raw": "Bangalore, India",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://careers.datadoghq.com/detail/7463765/?gh_jid=7463765"
+      "job_url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321"
     },
     {
-      "job_id": "gh:figma:5579204004",
+      "job_id": "gh:figma:5426468004",
       "company_name": "Figma",
       "company_domain": "figma.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, Enterprise (Bengaluru, India)",
+      "title": "Account Executive, Enterprise",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "Bengaluru, India",
+      "location_raw": "San Francisco, CA • New York, NY • United St",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/figma/jobs/5579204004?gh_jid=5579204004"
+      "job_url": "https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004"
     },
     {
       "job_id": "gh:scaleai:4753822005",
@@ -258,18 +258,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753822005"
     },
     {
-      "job_id": "gh:brex:8686667002",
+      "job_id": "gh:brex:8950781002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, Small Business",
+      "title": "Accounting Partnerships Manager",
       "department": "Sales",
       "workplace_type": "onsite",
       "location_raw": "San Francisco, California, United States",
-      "salary_summary": "$122K - $152K",
+      "salary_summary": "$135K - $169K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8686667002?gh_jid=8686667002"
+      "job_url": "https://www.brex.com/careers/8950781002?gh_jid=8950781002"
     },
     {
       "job_id": "gh:gusto:8374008",

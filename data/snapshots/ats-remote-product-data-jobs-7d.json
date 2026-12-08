@@ -1,7 +1,7 @@
 {
   "slug": "ats-remote-product-data-jobs-7d",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-04T15:13:54Z",
+  "refreshed_at_utc": "2026-12-08T18:55:59Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -132,18 +132,18 @@
       "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008"
     },
     {
-      "job_id": "gh:stripe:8317310",
+      "job_id": "gh:stripe:8233889",
       "company_name": "Stripe",
       "company_domain": "stripe.com",
       "ats_platform": "greenhouse",
-      "title": "Engineering Manager, Stream Analytics",
-      "department": "8127 Core Infrastructure",
+      "title": "Offensive Security Engineer",
+      "department": "8611 Security Analytics",
       "workplace_type": "remote",
-      "location_raw": "US-Remote",
-      "salary_summary": "Listed on Board",
+      "location_raw": "US - Remote",
+      "salary_summary": "$170K - $255K",
       "seniority_level": "senior",
       "hiring_signal_category": "product_data",
-      "job_url": "https://stripe.com/jobs/search?gh_jid=8317310"
+      "job_url": "https://stripe.com/jobs/search?gh_jid=8233889"
     },
     {
       "job_id": "gh:cloudflare:8406907",
@@ -202,18 +202,18 @@
       "job_url": "https://jobs.ashbyhq.com/linear/cd5ae036-0223-427a-b038-ba16ef9dcb32"
     },
     {
-      "job_id": "ashby:notion:3979a6f5-2abb-447b-bd3a-0565b06bae24",
+      "job_id": "ashby:notion:8b82e596-e828-45db-94d5-b76acc89e749",
       "company_name": "Notion",
       "company_domain": "notion.so",
       "ats_platform": "ashby",
-      "title": "Engineering Manager, Mobile AI",
-      "department": "Engineering",
+      "title": "Product Operations Manager",
+      "department": "User Research and Product Operations",
       "workplace_type": "remote",
-      "location_raw": "New York, New York",
-      "salary_summary": "$255K - $290K",
+      "location_raw": "San Francisco, California",
+      "salary_summary": "$170K - $210K",
       "seniority_level": "senior",
       "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://jobs.ashbyhq.com/notion/3979a6f5-2abb-447b-bd3a-0565b06bae24"
+      "job_url": "https://jobs.ashbyhq.com/notion/8b82e596-e828-45db-94d5-b76acc89e749"
     },
     {
       "job_id": "ashby:openai:2560ed50-5535-42b8-b069-9ebc28ce7493",
@@ -244,18 +244,18 @@
       "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008"
     },
     {
-      "job_id": "gh:stripe:8233889",
+      "job_id": "gh:stripe:8090126",
       "company_name": "Stripe",
       "company_domain": "stripe.com",
       "ats_platform": "greenhouse",
-      "title": "Offensive Security Engineer",
-      "department": "8611 Security Analytics",
+      "title": "Partner Development Manager, Link - Payments Partnerships",
+      "department": "3513 Commerce and Data Partnerships",
       "workplace_type": "remote",
-      "location_raw": "US - Remote",
-      "salary_summary": "$170K - $255K",
+      "location_raw": "US-NYC; US-San Francisco; US-Seattle; US-Rem",
+      "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "product_data",
-      "job_url": "https://stripe.com/jobs/search?gh_jid=8233889"
+      "job_url": "https://stripe.com/jobs/search?gh_jid=8090126"
     },
     {
       "job_id": "gh:cloudflare:8350836",
@@ -314,18 +314,18 @@
       "job_url": "https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076"
     },
     {
-      "job_id": "ashby:notion:8b82e596-e828-45db-94d5-b76acc89e749",
+      "job_id": "ashby:notion:85947779-6b87-466a-98bc-30a640448c28",
       "company_name": "Notion",
       "company_domain": "notion.so",
       "ats_platform": "ashby",
-      "title": "Product Operations Manager",
-      "department": "User Research and Product Operations",
+      "title": "Software Engineer, Early Career (AI)",
+      "department": "Early Career",
       "workplace_type": "remote",
       "location_raw": "San Francisco, California",
-      "salary_summary": "$170K - $210K",
+      "salary_summary": "$130K - $150K",
       "seniority_level": "senior",
       "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://jobs.ashbyhq.com/notion/8b82e596-e828-45db-94d5-b76acc89e749"
+      "job_url": "https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28"
     },
     {
       "job_id": "ashby:openai:3c67f712-697d-48d8-b05c-01be896e61da",
@@ -342,18 +342,18 @@
       "job_url": "https://jobs.ashbyhq.com/openai/3c67f712-697d-48d8-b05c-01be896e61da"
     },
     {
-      "job_id": "gh:anthropic:5432020008",
+      "job_id": "gh:anthropic:5460211008",
       "company_name": "Anthropic",
       "company_domain": "anthropic.com",
       "ats_platform": "greenhouse",
-      "title": "Capacity Deployment Lead - Data Center Operations",
-      "department": "Compute",
+      "title": "Applied AI Architect, Public Sector (GovTech)",
+      "department": "Applied AI",
       "workplace_type": "remote",
-      "location_raw": "Remote-Friendly, United States",
+      "location_raw": "Boston, MA; New York City, NY; Remote-Friend",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
-      "hiring_signal_category": "product_data",
-      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432020008"
+      "hiring_signal_category": "ai_ml_buildout",
+      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008"
     }
   ]
 }
