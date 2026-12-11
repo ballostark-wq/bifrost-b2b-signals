@@ -1,7 +1,7 @@
 {
   "slug": "ats-b2b-founding-ae-gtm-hiring-signals",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-08T18:55:59Z",
+  "refreshed_at_utc": "2026-12-11T23:50:35Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -90,32 +90,32 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753839005"
     },
     {
-      "job_id": "gh:brex:8950778002",
+      "job_id": "gh:brex:8377280002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
-      "title": "Accounting Partnerships Manager",
+      "title": "Account Executive, Mid Market",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "New York, New York, United States",
-      "salary_summary": "$135K - $169K",
+      "location_raw": "Seattle, Washington, United States",
+      "salary_summary": "$208K - $230K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8950778002?gh_jid=8950778002"
+      "job_url": "https://www.brex.com/careers/8377280002?gh_jid=8377280002"
     },
     {
-      "job_id": "gh:gusto:8092462",
+      "job_id": "gh:gusto:8474273",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Expansion Account Executive ",
+      "title": "Benefits Account Executive I, Broker Sales",
       "department": "Sales",
       "workplace_type": "hybrid",
-      "location_raw": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
-      "salary_summary": "$109K - $128K",
+      "location_raw": "Denver, CO - Hybrid",
+      "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8092462"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8474273"
     },
     {
       "job_id": "ashby:ramp:707d5f91-bcf7-42b2-a0e6-8130bf13e56b",
@@ -216,18 +216,18 @@
       "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
     },
     {
-      "job_id": "gh:datadog:6512321",
+      "job_id": "gh:datadog:6009777",
       "company_name": "Datadog",
       "company_domain": "datadoghq.com",
       "ats_platform": "greenhouse",
       "title": "Commercial Account Executive",
       "department": "Commercial Sales",
       "workplace_type": "onsite",
-      "location_raw": "Bangalore, India",
+      "location_raw": "Tokyo, Japan",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321"
+      "job_url": "https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777"
     },
     {
       "job_id": "gh:figma:5426468004",
@@ -258,32 +258,32 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753822005"
     },
     {
-      "job_id": "gh:brex:8950781002",
+      "job_id": "gh:brex:7704444002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
-      "title": "Accounting Partnerships Manager",
+      "title": "Account Executive, Mid Market",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "San Francisco, California, United States",
-      "salary_summary": "$135K - $169K",
+      "location_raw": "New York, New York, United States",
+      "salary_summary": "$208K - $230K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8950781002?gh_jid=8950781002"
+      "job_url": "https://www.brex.com/careers/7704444002?gh_jid=7704444002"
     },
     {
-      "job_id": "gh:gusto:8374008",
+      "job_id": "gh:gusto:8474251",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Expansion AE, Gusto Pro ",
+      "title": "Benefits Account Executive II, Broker Sales",
       "department": "Sales",
       "workplace_type": "hybrid",
-      "location_raw": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location_raw": "Denver, CO - Hybrid",
       "salary_summary": "$109K - $128K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8374008"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8474251"
     },
     {
       "job_id": "ashby:ramp:b55447c0-4adc-42eb-9ca2-f88fd44e0e5b",

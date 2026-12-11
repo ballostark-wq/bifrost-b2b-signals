@@ -1,23 +1,23 @@
 {
   "slug": "ats-ai-saas-engineering-jobs-150k-salaries",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-08T18:55:59Z",
+  "refreshed_at_utc": "2026-12-11T23:50:35Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
     {
-      "job_id": "gh:stripe:8414532",
+      "job_id": "gh:stripe:8197135",
       "company_name": "Stripe",
       "company_domain": "stripe.com",
       "ats_platform": "greenhouse",
-      "title": "Infrastructure Engineer, Workflow Engine",
+      "title": "Software Engineer, High Availability and Disaster Recovery",
       "department": "Global Operations",
       "workplace_type": "onsite",
-      "location_raw": "Seattle, WA ",
-      "salary_summary": "$156K - $235K",
+      "location_raw": "Seattle, WA",
+      "salary_summary": "$206K - $285K",
       "seniority_level": "senior",
-      "hiring_signal_category": "engineering_scale",
-      "job_url": "https://stripe.com/jobs/search?gh_jid=8414532"
+      "hiring_signal_category": "ai_ml_buildout",
+      "job_url": "https://stripe.com/jobs/search?gh_jid=8197135"
     },
     {
       "job_id": "gh:cloudflare:8097321",
@@ -48,18 +48,18 @@
       "job_url": "https://www.brex.com/careers/8606885002?gh_jid=8606885002"
     },
     {
-      "job_id": "gh:gusto:8353774",
+      "job_id": "gh:gusto:7369003",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
-      "department": "Channel Partnerships",
-      "workplace_type": "remote",
-      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
-      "salary_summary": "$170K - $205K",
+      "title": "Enterprise Application AI Engineer",
+      "department": "Security",
+      "workplace_type": "hybrid",
+      "location_raw": "San Francisco, CA - Hybrid",
+      "salary_summary": "$185K - $205K",
       "seniority_level": "senior",
-      "hiring_signal_category": "engineering_scale",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8353774"
+      "hiring_signal_category": "ai_ml_buildout",
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003"
     },
     {
       "job_id": "ashby:ramp:34413f8d-26bf-4bbc-8ade-eb309a0e2245",
@@ -104,20 +104,6 @@
       "job_url": "https://jobs.ashbyhq.com/openai/8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3"
     },
     {
-      "job_id": "gh:stripe:8197135",
-      "company_name": "Stripe",
-      "company_domain": "stripe.com",
-      "ats_platform": "greenhouse",
-      "title": "Software Engineer, High Availability and Disaster Recovery",
-      "department": "Global Operations",
-      "workplace_type": "onsite",
-      "location_raw": "Seattle, WA",
-      "salary_summary": "$206K - $285K",
-      "seniority_level": "senior",
-      "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://stripe.com/jobs/search?gh_jid=8197135"
-    },
-    {
       "job_id": "gh:cloudflare:8406907",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
@@ -146,18 +132,18 @@
       "job_url": "https://www.brex.com/careers/8606845002?gh_jid=8606845002"
     },
     {
-      "job_id": "gh:gusto:7369003",
+      "job_id": "gh:gusto:8248374",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Enterprise Application AI Engineer",
-      "department": "Security",
+      "title": "Forward Deployed Solutions Engineer",
+      "department": "Customer Experience",
       "workplace_type": "hybrid",
-      "location_raw": "San Francisco, CA - Hybrid",
-      "salary_summary": "$185K - $205K",
+      "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
+      "salary_summary": "$103K - $155K",
       "seniority_level": "senior",
-      "hiring_signal_category": "ai_ml_buildout",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003"
+      "hiring_signal_category": "engineering_scale",
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8248374"
     },
     {
       "job_id": "ashby:ramp:f564dcf9-9390-4a3f-896f-8047a5086040",
@@ -230,18 +216,18 @@
       "job_url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002"
     },
     {
-      "job_id": "gh:gusto:8248374",
+      "job_id": "gh:gusto:7905578",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "Forward Deployed Solutions Engineer",
-      "department": "Customer Experience",
+      "title": "IT Internal Controls",
+      "department": "Security",
       "workplace_type": "hybrid",
       "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
-      "salary_summary": "$103K - $155K",
+      "salary_summary": "$205K - $220K",
       "seniority_level": "senior",
       "hiring_signal_category": "engineering_scale",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8248374"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7905578"
     },
     {
       "job_id": "ashby:ramp:4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
@@ -300,32 +286,32 @@
       "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8311164?gh_jid=8311164"
     },
     {
-      "job_id": "gh:brex:8937133002",
+      "job_id": "gh:brex:8980165002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
-      "title": "Manager, Technical Recruiting (Engineering)",
-      "department": "People",
+      "title": "GRC Engineer II",
+      "department": "Engineering",
       "workplace_type": "onsite",
-      "location_raw": "San Francisco, California, United States",
-      "salary_summary": "$189K - $210K",
+      "location_raw": "Vancouver, British Columbia, Canada",
+      "salary_summary": "$123K - $154K",
       "seniority_level": "senior",
       "hiring_signal_category": "engineering_scale",
-      "job_url": "https://www.brex.com/careers/8937133002?gh_jid=8937133002"
+      "job_url": "https://www.brex.com/careers/8980165002?gh_jid=8980165002"
     },
     {
-      "job_id": "gh:gusto:7905578",
+      "job_id": "gh:gusto:8348189",
       "company_name": "Gusto",
       "company_domain": "gusto.com",
       "ats_platform": "greenhouse",
-      "title": "IT Internal Controls",
+      "title": "Security Operations Analyst",
       "department": "Security",
       "workplace_type": "hybrid",
       "location_raw": "Denver, CO - Hybrid; New York, NY - Hybrid; ",
-      "salary_summary": "$205K - $220K",
+      "salary_summary": "$170K - $186K",
       "seniority_level": "senior",
       "hiring_signal_category": "engineering_scale",
-      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/7905578"
+      "job_url": "https://job-boards.greenhouse.io/gusto/jobs/8348189"
     },
     {
       "job_id": "ashby:ramp:415997bf-a1c2-472d-ad54-04bd0d95259b",
@@ -354,6 +340,20 @@
       "seniority_level": "senior",
       "hiring_signal_category": "ai_ml_buildout",
       "job_url": "https://jobs.ashbyhq.com/notion/8b82e596-e828-45db-94d5-b76acc89e749"
+    },
+    {
+      "job_id": "ashby:openai:3c67f712-697d-48d8-b05c-01be896e61da",
+      "company_name": "OpenAI",
+      "company_domain": "openai.com",
+      "ats_platform": "ashby",
+      "title": "Software Engineer, Scaled Abuse",
+      "department": "Applied AI",
+      "workplace_type": "hybrid",
+      "location_raw": "San Francisco",
+      "salary_summary": "$266K – $445K • Offers Equit",
+      "seniority_level": "senior",
+      "hiring_signal_category": "ai_ml_buildout",
+      "job_url": "https://jobs.ashbyhq.com/openai/3c67f712-697d-48d8-b05c-01be896e61da"
     }
   ]
 }

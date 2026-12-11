@@ -1,7 +1,7 @@
 {
   "slug": "yc-actively-hiring-ai-b2b-startups",
   "actor_id": "ACT-022",
-  "refreshed_at_utc": "2026-12-08T18:55:59Z",
+  "refreshed_at_utc": "2026-12-11T23:50:35Z",
   "source_mode": "direct_http:yc",
   "row_count": 25,
   "rows": [
@@ -18,20 +18,6 @@
       "locations": "San Francisco, CA, USA; Remote",
       "is_hiring": true,
       "yc_url": "https://www.ycombinator.com/companies/streak"
-    },
-    {
-      "slug": "talkable",
-      "name": "Talkable",
-      "batch": "Winter 2011",
-      "company_domain": "talkable.com",
-      "team_size": 76,
-      "primary_industry": "B2B",
-      "primary_founder_title": "Co-Founder & CEO",
-      "open_jobs_count": 1,
-      "one_liner": "Online store referrals.",
-      "locations": "San Francisco, CA, USA",
-      "is_hiring": true,
-      "yc_url": "https://www.ycombinator.com/companies/talkable"
     },
     {
       "slug": "volantio",
@@ -354,6 +340,20 @@
       "locations": "New York City, NY, USA",
       "is_hiring": true,
       "yc_url": "https://www.ycombinator.com/companies/voiceops"
+    },
+    {
+      "slug": "ambient-ai",
+      "name": "Ambient.ai",
+      "batch": "Winter 2017",
+      "company_domain": "ambient.ai",
+      "team_size": 150,
+      "primary_industry": "B2B",
+      "primary_founder_title": "Co-Founder & CEO",
+      "open_jobs_count": 1,
+      "one_liner": "AI company transforming enterprise physical security to prevent…",
+      "locations": "San Francisco, CA, USA",
+      "is_hiring": true,
+      "yc_url": "https://www.ycombinator.com/companies/ambient-ai"
     }
   ]
 }
