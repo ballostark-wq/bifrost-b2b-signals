@@ -1,7 +1,7 @@
 {
   "slug": "yc-startup-engineering-jobs-salary-equity",
   "actor_id": "ACT-022",
-  "refreshed_at_utc": "2026-12-11T23:50:35Z",
+  "refreshed_at_utc": "2026-12-16T02:31:58Z",
   "source_mode": "direct_http:yc",
   "row_count": 25,
   "rows": [
@@ -350,7 +350,7 @@
       "primary_industry": "B2B",
       "primary_founder_title": "Co-Founder & CEO",
       "open_jobs_count": 1,
-      "one_liner": "Voice AI for developers.",
+      "one_liner": "Agents for CX",
       "locations": "San Francisco, CA, USA",
       "is_hiring": true,
       "yc_url": "https://www.ycombinator.com/companies/vapi"

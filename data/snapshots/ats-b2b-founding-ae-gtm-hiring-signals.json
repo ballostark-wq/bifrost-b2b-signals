@@ -1,7 +1,7 @@
 {
   "slug": "ats-b2b-founding-ae-gtm-hiring-signals",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-11T23:50:35Z",
+  "refreshed_at_utc": "2026-12-16T02:31:58Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
@@ -34,18 +34,18 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8138044"
     },
     {
-      "job_id": "gh:cloudflare:8419243",
+      "job_id": "gh:cloudflare:8420352",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive - Digital Natives and Startups, Belgium & Luxembourg",
+      "title": "Account Executive, Commercial",
       "department": "Field Sales",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352"
     },
     {
       "job_id": "gh:datadog:8400585",
@@ -90,18 +90,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753839005"
     },
     {
-      "job_id": "gh:brex:8377280002",
+      "job_id": "gh:brex:8987139002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
       "title": "Account Executive, Mid Market",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "Seattle, Washington, United States",
-      "salary_summary": "$208K - $230K",
+      "location_raw": "Vancouver, British Columbia, Canada",
+      "salary_summary": "$165K - $205K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/8377280002?gh_jid=8377280002"
+      "job_url": "https://www.brex.com/careers/8987139002?gh_jid=8987139002"
     },
     {
       "job_id": "gh:gusto:8474273",
@@ -202,32 +202,32 @@
       "job_url": "https://stripe.com/jobs/search?gh_jid=8332467"
     },
     {
-      "job_id": "gh:cloudflare:8398623",
+      "job_id": "gh:cloudflare:8419243",
       "company_name": "Cloudflare",
       "company_domain": "cloudflare.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive Public Sector UKI Central Government ",
+      "title": "Account Executive - Digital Natives and Startups, Belgium & Luxembourg",
       "department": "Field Sales",
       "workplace_type": "hybrid",
       "location_raw": "Hybrid",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623"
+      "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243"
     },
     {
-      "job_id": "gh:datadog:6009777",
+      "job_id": "gh:datadog:6512321",
       "company_name": "Datadog",
       "company_domain": "datadoghq.com",
       "ats_platform": "greenhouse",
       "title": "Commercial Account Executive",
       "department": "Commercial Sales",
       "workplace_type": "onsite",
-      "location_raw": "Tokyo, Japan",
+      "location_raw": "Bangalore, India",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777"
+      "job_url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321"
     },
     {
       "job_id": "gh:figma:5426468004",
@@ -258,18 +258,18 @@
       "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4753822005"
     },
     {
-      "job_id": "gh:brex:7704444002",
+      "job_id": "gh:brex:8983539002",
       "company_name": "Brex",
       "company_domain": "brex.com",
       "ats_platform": "greenhouse",
       "title": "Account Executive, Mid Market",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "New York, New York, United States",
+      "location_raw": "San Francisco, California, United States",
       "salary_summary": "$208K - $230K",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://www.brex.com/careers/7704444002?gh_jid=7704444002"
+      "job_url": "https://www.brex.com/careers/8983539002?gh_jid=8983539002"
     },
     {
       "job_id": "gh:gusto:8474251",
