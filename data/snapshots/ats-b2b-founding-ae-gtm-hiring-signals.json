@@ -1,23 +1,23 @@
 {
   "slug": "ats-b2b-founding-ae-gtm-hiring-signals",
   "actor_id": "ACT-027",
-  "refreshed_at_utc": "2026-12-16T02:31:58Z",
+  "refreshed_at_utc": "2026-12-18T13:11:54Z",
   "source_mode": "direct_http:multi_ats",
   "row_count": 25,
   "rows": [
     {
-      "job_id": "gh:anthropic:5456619008",
+      "job_id": "gh:anthropic:4461450008",
       "company_name": "Anthropic",
       "company_domain": "anthropic.com",
       "ats_platform": "greenhouse",
-      "title": "3P Revenue Accounting & Reporting",
-      "department": "Finance",
+      "title": "Account Executive, AI Native",
+      "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "San Francisco, CA | Seattle, WA",
+      "location_raw": "New York City, NY; San Francisco, CA | New Y",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5456619008"
+      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/4461450008"
     },
     {
       "job_id": "gh:stripe:8138044",
@@ -174,18 +174,18 @@
       "job_url": "https://jobs.ashbyhq.com/openai/0e078d07-fb0b-4893-b90a-f50e413f3e13"
     },
     {
-      "job_id": "gh:anthropic:4461450008",
+      "job_id": "gh:anthropic:5499991008",
       "company_name": "Anthropic",
       "company_domain": "anthropic.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, AI Native",
+      "title": "Account Executive, Beneficial Deployments ",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "New York City, NY; San Francisco, CA | New Y",
+      "location_raw": "London, UK",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/4461450008"
+      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499991008"
     },
     {
       "job_id": "gh:stripe:8332467",
@@ -216,18 +216,18 @@
       "job_url": "https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243"
     },
     {
-      "job_id": "gh:datadog:6512321",
+      "job_id": "gh:datadog:1694375",
       "company_name": "Datadog",
       "company_domain": "datadoghq.com",
       "ats_platform": "greenhouse",
       "title": "Commercial Account Executive",
       "department": "Commercial Sales",
       "workplace_type": "onsite",
-      "location_raw": "Bangalore, India",
+      "location_raw": "Denver, Colorado, USA",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321"
+      "job_url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375"
     },
     {
       "job_id": "gh:figma:5426468004",
@@ -342,18 +342,18 @@
       "job_url": "https://jobs.ashbyhq.com/openai/dd48e74c-b08e-4527-8d1a-9297856b015a"
     },
     {
-      "job_id": "gh:anthropic:5499991008",
+      "job_id": "gh:anthropic:5505190008",
       "company_name": "Anthropic",
       "company_domain": "anthropic.com",
       "ats_platform": "greenhouse",
-      "title": "Account Executive, Beneficial Deployments ",
+      "title": "Account Executive, Beneficial Deployments - India",
       "department": "Sales",
       "workplace_type": "onsite",
-      "location_raw": "London, UK",
+      "location_raw": "Bangalore, India",
       "salary_summary": "Listed on Board",
       "seniority_level": "senior",
       "hiring_signal_category": "sales_gtm_expansion",
-      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499991008"
+      "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505190008"
     }
   ]
 }

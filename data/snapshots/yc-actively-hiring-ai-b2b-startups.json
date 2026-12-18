@@ -1,7 +1,7 @@
 {
   "slug": "yc-actively-hiring-ai-b2b-startups",
   "actor_id": "ACT-022",
-  "refreshed_at_utc": "2026-12-16T02:31:58Z",
+  "refreshed_at_utc": "2026-12-18T13:11:54Z",
   "source_mode": "direct_http:yc",
   "row_count": 25,
   "rows": [
@@ -252,7 +252,7 @@
       "primary_industry": "B2B",
       "primary_founder_title": "Co-Founder & CEO",
       "open_jobs_count": 1,
-      "one_liner": "Get more leads. Make more money. ",
+      "one_liner": "The #1 AI Operating System for local business",
       "locations": "Lehi, UT, USA",
       "is_hiring": true,
       "yc_url": "https://www.ycombinator.com/companies/podium"
