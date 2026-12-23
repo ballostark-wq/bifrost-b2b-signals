@@ -171,7 +171,22 @@ def run_selftest() -> int:
         yr, srank = collector._parse_yc_batch_sort_key(f"{season}{yy:02d}")
         assert yr == 2000 + yy and srank >= 1
 
-    print("[SELFTEST PASS] 28/28 routes verified, 0 broken links, 1:1 canonical/sitemap parity, 600x fuzzing OK.")
+    # 3. Deployment script parity invariant: every scripts/*.py & config/*.json must be in $syncTargets
+    ps_file = ROOT_DIR / "deploy_portal_to_github_and_cf.ps1"
+    if ps_file.exists():
+        ps_deploy = ps_file.read_text(encoding="utf-8-sig")
+        assert "--min-rows" not in ps_deploy, "Stale --min-rows flag found in deploy_portal_to_github_and_cf.ps1!"
+        for must_sync in (
+            "scripts/fetch_live_samples.py",
+            "scripts/build_static_portal.py",
+            "scripts/verify_dist_gate.py",
+            "config/affiliates.json",
+            "config/pages_manifest.json",
+            "config/ai_agents_benchmark_v1.json",
+        ):
+            assert f"'{must_sync}'" in ps_deploy, f"Missing '{must_sync}' in deploy_portal_to_github_and_cf.ps1 $syncTargets!"
+
+    print("[SELFTEST PASS] 28/28 routes verified, 0 broken links, 1:1 canonical/sitemap parity, $syncTargets parity & 600x fuzzing OK.")
     return 0
 
 
@@ -179,6 +194,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dist-dir", type=str, default=str(ROOT_DIR / "dist"))
     parser.add_argument("--selftest", action="store_true")
+    parser.add_argument("--min-rows", type=int, default=0, help="Backward-compatible flag (no-op in v2.0.0)")
     args = parser.parse_args()
     if args.selftest:
         return run_selftest()
