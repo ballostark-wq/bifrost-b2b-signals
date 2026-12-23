@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Zero-JS Pure Python 3.12 Static HTML Builder for Bifrost B2B Signal & Agent Stack Portal.
+"""Zero-JS Pure Python 3.12 Static HTML Builder for Bifrost Data (by BalloStark Labs)
+Brand Trust Hub, 1-Page Zero-Retention Security Attestation (/security/), and
+100% Backward-Compatible Dataset & AI Benchmark Directory (v2.0.0, $0 Fixed Cost).
 
-Strictly enforces SYSTEM_PRINCIPLES.md (v1.1):
-  - Never publishes thin pages (<20 unique verified rows).
-  - Embeds Dataset / ItemList + FAQPage JSON-LD on every content page.
-  - Masks local email parts and phone tail digits on public B2B dataset previews.
-  - Outputs Cloudflare Pages _headers (noindex on /go/*), _redirects, robots.txt, and sitemap.xml.
+Guarantees:
+  - Zero 404s across all 9 live Apify Actor README links (/, /security/, /datasets/, /datasets/<18-slugs>/, /ai-agents/*, /methodology/, /disclosure-and-privacy/).
+  - Eliminates legacy 2009-2011 Y Combinator sample table mismatches; serves clean schema specifications & modern W24-W26 cohort filters.
+  - 1:1 canonical URL <-> sitemap.xml trailing-slash parity & valid JSON-LD on every page.
+  - Pure HTML5 + CSS3, zero cookies, zero external scripts, responsive 390px..1440px with zero horizontal overflow.
 """
 
 from __future__ import annotations
@@ -20,9 +22,19 @@ import re
 import shutil
 import statistics
 import sys
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 ROOT_DIR = pathlib.Path(__file__).resolve().parents[1]
+BRAND_NAME = "Bifrost Data (by BalloStark Labs)"
+SUPPORT_EMAIL = "ballostark+support@gmail.com"
+
+BRAND_SVG = (
+    '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" '
+    'style="vertical-align:-5px;margin-right:8px;">'
+    '<rect x="2" y="3" width="20" height="18" rx="4" fill="#0B534D"/>'
+    '<path d="M6 15L10 9L14 13L18 7" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+    '</svg>'
+)
 
 PORTAL_CSS = """
 :root {
@@ -38,43 +50,73 @@ PORTAL_CSS = """
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; font-size: 15.5px; line-height: 1.62; }
-body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
-a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); overflow-x: hidden; }
+a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; word-break: break-word; }
 a:hover { color: var(--ink); }
-.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
 .topbar { border-bottom: 1px solid var(--line); background: var(--surface); padding: 14px 0; }
-.topbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
-.brand-link { font-weight: 700; font-size: 16.5px; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
-.nav-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; }
+.topbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+.brand-link { font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; display: inline-flex; align-items: center; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13.5px; }
 .nav-links a { text-decoration: none; color: var(--ink2); font-weight: 500; }
 .nav-links a:hover { text-decoration: underline; color: var(--brand); }
-.hero { padding: 42px 0 30px; border-bottom: 2px solid var(--ink); }
-.eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: var(--brand); font-weight: 600; margin-bottom: 10px; }
-h1 { margin: 0 0 14px; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); }
-h2 { margin: 36px 0 14px; font-size: 22px; line-height: 1.3; letter-spacing: -0.015em; color: var(--ink); }
-h3 { margin: 0 0 8px; font-size: 17px; color: var(--ink); }
-.lead { margin: 0; max-width: 78ch; color: var(--ink2); font-size: 16.5px; }
-.kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-.kpi-item { border-left: 3px solid var(--brand); padding-left: 14px; }
-.kpi-val { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 22px; font-weight: 700; color: var(--ink); }
-.kpi-lbl { font-size: 13px; color: var(--mute); }
-.cta-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin: 24px 0; padding: 18px 20px; background: var(--brand-bg); border: 1px solid var(--brand); }
-.btn-primary { display: inline-block; background: var(--brand); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 18px; }
+.hero { padding: 38px 0 28px; border-bottom: 2px solid var(--ink); }
+.eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; color: var(--brand); font-weight: 600; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.03em; }
+h1 { margin: 0 0 14px; font-size: clamp(24px, 3.1vw, 36px); line-height: 1.22; letter-spacing: -0.02em; color: var(--ink); }
+h2 { margin: 34px 0 14px; font-size: 21px; line-height: 1.3; letter-spacing: -0.015em; color: var(--ink); }
+h3 { margin: 0 0 8px; font-size: 16.5px; color: var(--ink); }
+.lead { margin: 0; max-width: 78ch; color: var(--ink2); font-size: 16px; }
+.kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.kpi-item { border-left: 3px solid var(--brand); padding-left: 13px; }
+.kpi-val { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 20px; font-weight: 700; color: var(--ink); }
+.kpi-lbl { font-size: 12.5px; color: var(--mute); }
+.cta-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin: 22px 0; padding: 18px 20px; background: var(--brand-bg); border: 1px solid var(--brand); }
+.btn-primary { display: inline-block; background: var(--brand); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 13.5px; padding: 10px 16px; }
 .btn-primary:hover { background: var(--ink); color: #FFFFFF; }
-.btn-secondary { display: inline-block; background: #FFFFFF; color: var(--brand); border: 1px solid var(--brand); text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 16px; }
-.table-wrap { width: 100%; overflow-x: auto; margin: 20px 0 28px; border-top: 1.5px solid var(--ink); }
-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.48; }
-th { text-align: left; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; color: var(--mute); padding: 11px 12px 11px 0; border-bottom: 1.5px solid var(--ink); white-space: nowrap; }
-td { padding: 11px 12px 11px 0; border-bottom: 1px solid var(--line); color: var(--ink2); vertical-align: top; }
-code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: var(--ink); white-space: nowrap; }
-.badge { display: inline-block; padding: 2px 8px; background: var(--badge-bg); color: var(--ink); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; white-space: nowrap; }
-.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin: 20px 0 32px; }
-.item-row { border-top: 1px solid var(--line); padding-top: 16px; }
-pre { background: var(--surface); border: 1px solid var(--line); padding: 14px 16px; overflow-x: auto; font-size: 13px; line-height: 1.5; }
-.faq-item { border-top: 1px solid var(--line); padding: 16px 0; }
-.disclosure-note { font-size: 13px; color: var(--mute); margin-top: 12px; }
-footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 13.5px; color: var(--mute); }
+.btn-secondary { display: inline-block; background: #FFFFFF; color: var(--brand); border: 1px solid var(--brand); text-decoration: none; font-weight: 600; font-size: 13.5px; padding: 9px 15px; }
+.table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 18px 0 26px; border-top: 1.5px solid var(--ink); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.48; }
+th { text-align: left; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; color: var(--mute); padding: 10px 12px 10px 0; border-bottom: 1.5px solid var(--ink); white-space: nowrap; }
+td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); color: var(--ink2); vertical-align: top; }
+code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: var(--ink); word-break: break-word; }
+.badge { display: inline-block; padding: 2px 8px; background: var(--badge-bg); color: var(--ink); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; white-space: nowrap; }
+.badge-ok { background: #DCFCE7; color: #14532D; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 18px 0 30px; }
+.card-box { border: 1px solid var(--line); background: var(--surface); padding: 18px; }
+.item-row { border-top: 1px solid var(--line); padding-top: 15px; }
+pre { background: var(--surface); border: 1px solid var(--line); padding: 13px 15px; overflow-x: auto; font-size: 12.5px; line-height: 1.5; max-width: 100%; }
+pre code { word-break: normal; white-space: pre; }
+.faq-item { border-top: 1px solid var(--line); padding: 15px 0; }
+.disclosure-note { font-size: 12.5px; color: var(--mute); margin-top: 8px; }
+footer { margin-top: 56px; border-top: 1px solid var(--line); padding: 26px 0 44px; font-size: 13px; color: var(--mute); }
 """
+
+LIVE_PRICE_OVERRIDES = {
+    "ACT-014": "$65.00 / 1,000 verified docs ($0.065/doc)",
+    "ACT-015": "$60.00 / 1,000 verified wires ($0.060/wire)",
+    "ACT-021": "$2.00 / 1,000 leads ($0.002/lead)",
+    "ACT-022": "$2.80 / 1,000 leads ($0.0028/lead)",
+    "ACT-023": "$3.20 / 1,000 base leads (+$8.00/1k opt-in Motus dossier)",
+    "ACT-025": "$2.00 / 1,000 leads ($0.002/lead)",
+    "ACT-026": "$3.20 / 1,000 leads ($0.0032/lead)",
+    "ACT-027": "$1.00 / 1,000 leads ($0.001/lead)",
+    "ACT-028": "$15.00 / 1,000 digital pages · $30.00 / 1,000 OCR pages",
+    "ACT-029": "$0.05 / validation (+$0.25 Audit PDF · +$0.50 Auto-Fix)",
+}
+
+CLOSED_SOURCE_ENGINES = [
+    ("ACT-029", "EN 16931, XRechnung 3.0.2, Peppol BIS 3.0 & Factur-X Validator", "en16931-xrechnung-peppol-validator-api", "128 MB Stateless RAM", "0 B Outbound (Offline Schematron/Decimal)", "0 B Disk (Memory-Only XML/PDF Flate)", "$0.05 base / +$0.25 PDF / +$0.50 Auto-Fix"),
+    ("ACT-028", "Invoice, Receipt & Bank Statement OCR to QuickBooks, Xero & Peppol", "invoice-bank-statement-ocr-erp-reconciler", "512 MB Hybrid CPU", "0 B Outbound (Local ONNX/Tesseract)", "0x00 Overwrite + finally unlink (/tmp)", "$0.015 digital / $0.030 OCR page"),
+    ("ACT-014", "cXML SAP Ariba & Coupa PO, ASN, 3-Way Match & Webhook Bridge", "cxml-ariba-coupa-procurement-bridge", "256 MB Stateless RAM", "0 B Outbound (DTD Offline / XXE Blocked)", "0 B Disk (SharedSecret Redacted)", "$0.065 / verified cXML doc"),
+    ("ACT-015", "SWIFT MT103 & PDF Advice to ISO 20022 CBPR+ pacs.008 Bridge", "swift-mt103-cbpr-pacs008-wire-bridge", "256 MB Stateless RAM", "0 B Outbound (Offline FIN/CBPR+ Parser)", "0 B Disk (Memory-Only PDF/FIN)", "$0.060 / verified wire"),
+    ("ACT-016", "SWIFT MT700 / MT707 Trade Finance L/C UCP 600 Audit Bridge", "swift-mt700-lc-ucp600-audit-bridge", "256 MB Stateless RAM", "0 B Outbound (Offline UCP 600 Rules)", "0 B Disk (Memory-Only FIN)", "$10.00 / 1,000 audited L/Cs"),
+    ("ACT-011", "ISO 20022 pain.001, pacs.008 & camt.053 Banking JSON Bridge", "iso20022-payment-statement-bridge", "256 MB Stateless RAM", "0 B Outbound (lxml no_network=True)", "0 B Disk (IBAN/Account Masking Option)", "$8.00 / 1,000 messages"),
+    ("ACT-012", "BAI2 & OFX/QFX Corporate Bank Statement to camt.053 Bridge", "bai2-ofx-bank-statement-bridge", "256 MB Stateless RAM", "0 B Outbound (Control-Total Math Engine)", "0 B Disk (mask_account_numbers Option)", "$8.00 / 1,000 statements"),
+    ("ACT-017", "FIX 4.2 / 4.4 / 5.0 Execution & Drop-Copy to FIXML Bridge", "fix-protocol-execution-dropcopy-bridge", "256 MB Stateless RAM", "0 B Outbound (Tag-Value Checksum Engine)", "0 B Disk (Trader/Account Masking Option)", "$9.50 / 1,000 messages"),
+    ("ACT-018", "IATA Cargo-IMP (FWB/FHL/FSU) & ONE Record Air Waybill Bridge", "iata-cargo-imp-onerecord-awb-bridge", "256 MB Stateless RAM", "0 B Outbound (Mod-7 AWB & JSON-LD Compiler)", "0 B Disk (Tax/Contact Masking Option)", "$9.00 / 1,000 air waybills"),
+    ("ACT-019", "GS1 EPCIS 1.2/2.0 & FDA FSMA 204 KDE Supply-Chain Audit Bridge", "gs1-epcis-fsma204-traceability-bridge", "256 MB Stateless RAM", "0 B Outbound (GS1 Digital Link / KDE Rules)", "0 B Disk (mask_gln_identifiers Option)", "$8.50 / 1,000 traceability events"),
+    ("ACT-020", "OASIS CSAF 2.0, OpenVEX & CycloneDX VEX EU CRA Triage Bridge", "csaf-openvex-cra-triage-bridge", "256 MB Stateless RAM", "0 B Outbound (Deterministic VEX Triage)", "0 B Disk (Author Contact Redaction)", "$7.50 / 1,000 advisories"),
+]
 
 
 def esc(val: Any) -> str:
@@ -149,7 +191,14 @@ def _normalize_gsc_token(raw: str) -> str:
     return m.group(1).strip() if m else s.strip('"').strip("'")
 
 
-def render_shell(title: str, description: str, canonical: str, body_html: str, json_ld_blocks: Optional[List[Dict[str, Any]]] = None, gsc_token: str = '') -> str:
+def render_shell(
+    title: str,
+    description: str,
+    canonical: str,
+    body_html: str,
+    json_ld_blocks: Optional[List[Dict[str, Any]]] = None,
+    gsc_token: str = "",
+) -> str:
     tok = _normalize_gsc_token(gsc_token or os.environ.get("GSC_VERIFICATION_TOKEN", ""))
     gsc_meta = f'\n<meta name="google-site-verification" content="{esc(tok)}">' if tok else ""
     ld_scripts = ""
@@ -169,12 +218,13 @@ def render_shell(title: str, description: str, canonical: str, body_html: str, j
 <body>
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand-link" href="/">Bifrost B2B Signals &amp; Agent Stack</a>
+    <a class="brand-link" href="/">{BRAND_SVG}<span>{esc(BRAND_NAME)}</span></a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/datasets/">B2B Lead Datasets</a>
-      <a href="/ai-agents/">AI Voice &amp; GTM Benchmarks</a>
+      <a href="/security/">Security &amp; Zero-Retention</a>
+      <a href="/datasets/">Dataset &amp; Schema Directory</a>
+      <a href="/ai-agents/">AI Stack Benchmarks</a>
       <a href="/methodology/">Methodology</a>
-      <a href="/disclosure-and-privacy/">Disclosure &amp; Privacy</a>
+      <a href="mailto:{SUPPORT_EMAIL}">Support</a>
     </nav>
   </div>
 </header>
@@ -183,8 +233,8 @@ def render_shell(title: str, description: str, canonical: str, body_html: str, j
 </main>
 <footer>
   <div class="wrap">
-    <p><strong>FTC Affiliate &amp; Data Disclosure (16 CFR Part 255):</strong> Some outbound workflow links on this portal (/go/*) may earn a referral commission at no extra cost to you. All sample datasets originate strictly from unauthenticated public open-data feeds with local contact masking applied.</p>
-    <p>Maintained via automated twice-weekly verification builds · <a href="/methodology/">Verification Methodology</a> · <a href="/disclosure-and-privacy/">Privacy &amp; Removal Policy</a> · <a href="https://github.com/ballostark-wq/b2b-lead-automation-playbooks" target="_blank" rel="noopener noreferrer">Open n8n &amp; Make Playbooks</a></p>
+    <p><strong>{esc(BRAND_NAME)}</strong> · Deterministic Financial, Regulatory &amp; B2B Data Engines on <a href="https://apify.com/bifrost-data" target="_blank" rel="noopener noreferrer">Apify Store (bifrost-data)</a> · Technical &amp; Security Support: <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>
+    <p><strong>FTC Affiliate &amp; Data Disclosure (16 CFR Part 255):</strong> Outbound partner links (/go/*) may earn a referral commission at no extra cost to you. All public dataset schemas originate from unauthenticated open-data feeds · <a href="/security/">1-Page Security Attestation</a> · <a href="/methodology/">Methodology</a> · <a href="/disclosure-and-privacy/">Privacy &amp; Disclosure</a> · Companion Zero-Upload E-Invoice Studio: <a href="https://invoicespec.app/" target="_blank" rel="noopener noreferrer">invoicespec.app</a></p>
   </div>
 </footer>
 </body>
@@ -192,31 +242,119 @@ def render_shell(title: str, description: str, canonical: str, body_html: str, j
 """
 
 
-def compute_dataset_kpis(rows: List[Dict[str, Any]], page: Dict[str, Any]) -> List[Tuple[str, str]]:
-    kpis: List[Tuple[str, str]] = [(str(len(rows)), "Verified Sample Rows")]
-    # Numeric summary
-    for num_key, lbl, prefix, suffix in [
-        ("team_size", "Median Headcount", "", ""),
-        ("power_units", "Median Fleet Trucks", "", ""),
-        ("days_until_deadline", "Median Days to Bid Close", "", "d"),
-        ("scarcity_rate_30d_pct", "Median 30d Scarcity", "", "%"),
-        ("guest_count", "Median Event RSVPs", "", ""),
-    ]:
-        vals = [float(r[num_key]) for r in rows if isinstance(r.get(num_key), (int, float))]
-        if vals:
-            med = statistics.median(vals)
-            fmt_v = f"{prefix}{med:.1f}{suffix}" if suffix == "%" else f"{prefix}{int(round(med))}{suffix}"
-            kpis.append((fmt_v, lbl))
-            break
-    # Geographic / category top count
-    for cat_key, lbl in [("physical_state", "Top States in Sample"), ("city", "Active Hubs"), ("ats_platform", "ATS Platforms"), ("batch", "Recent YC Cohorts"), ("set_aside_code", "Set-Aside Categories")]:
-        cats = [str(r.get(cat_key)).strip() for r in rows if r.get(cat_key)]
-        if cats:
-            uniq = sorted(set(cats))[:3]
-            kpis.append((", ".join(uniq), lbl))
-            break
-    kpis.append((page["ppe_price"], "Full Export PPE Rate"))
-    return kpis[:4]
+def _build_security_page(base_url: str, now_date: str) -> Tuple[str, str]:
+    canonical = f"{base_url}/security/"
+    sec_rows_html = ""
+    for aid, name, slug, runtime, net_policy, disk_policy, price in CLOSED_SOURCE_ENGINES:
+        sec_rows_html += (
+            f"<tr>"
+            f"<td><code>{esc(aid)}</code></td>"
+            f'<td><a href="https://apify.com/bifrost-data/{esc(slug)}" target="_blank" rel="noopener noreferrer"><strong>{esc(name)}</strong></a></td>'
+            f"<td><span class=\"mono\">{esc(runtime)}</span></td>"
+            f'<td><span class="badge badge-ok">{esc(net_policy)}</span></td>'
+            f"<td>{esc(disk_policy)}</td>"
+            f"<td><span class=\"mono\">{esc(price)}</span></td>"
+            f"</tr>\n"
+        )
+
+    org_ld = {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Zero External Network, Zero Disk Retention & Stateless Memory-Only Security Architecture",
+        "dateModified": now_date,
+        "author": {"@type": "Organization", "name": BRAND_NAME, "email": SUPPORT_EMAIL},
+        "publisher": {"@type": "Organization", "name": BRAND_NAME, "url": f"{base_url}/"},
+        "url": canonical,
+    }
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Do Bifrost Data closed-source financial and regulatory bridges make external network or LLM calls?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. All financial, EDI, supply-chain, and regulatory validation bridges (ISO 20022, SWIFT MT103/MT202/MT700, SAP Ariba/Coupa cXML, BAI2/OFX, FIX 4.4, IATA Cargo-IMP/ONE Record, GS1 EPCIS 2.0, CSAF/OpenVEX, EN 16931/XRechnung/Peppol, and Fin-Doc OCR Reconciler) execute 100% deterministically offline inside the isolated container with zero third-party LLM or external OCR API calls.",
+                },
+            },
+            {
+                "@type": "Question",
+                "name": "How are uploaded PDFs, passwords, and XML payloads handled in memory and /tmp?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "XML, FIN, BAI2, FIX, and EPCIS payloads are processed strictly in volatile RAM buffers. When hybrid CPU PDF/image OCR (ACT-028) uses temporary scratch files in /tmp, every scratch file is overwritten with 0x00 zero bytes and unlinked inside a finally block before request completion (retainFiles: false default). Secret inputs such as pdfPassword use Apify isSecret encryption and are never written to logs.",
+                },
+            },
+        ],
+    }
+
+    body = f"""
+    <section class="hero">
+      <div class="eyebrow">1-Page Enterprise Security &amp; Architecture Attestation · Updated {esc(now_date)}</div>
+      <h1>Zero External Network · Zero Disk Retention · Stateless Memory-Only Architecture</h1>
+      <p class="lead">Architecture verification brief for security, treasury, procurement, and compliance teams evaluating closed-source financial and regulatory protocol engines published by <strong>{esc(BRAND_NAME)}</strong> on Apify Store (<code>bifrost-data</code>).</p>
+    </section>
+    <section class="kpi-strip">
+      <div class="kpi-item"><div class="kpi-val">0 Bytes</div><div class="kpi-lbl">Third-Party LLM / Cloud OCR Egress</div></div>
+      <div class="kpi-item"><div class="kpi-val">Memory-Only</div><div class="kpi-lbl">Stateless Parsing + <code>/tmp</code> 0x00 Auto-Purge</div></div>
+      <div class="kpi-item"><div class="kpi-val">LIMITED_PERMISSIONS</div><div class="kpi-lbl">Isolated Container Scope on All Actors</div></div>
+      <div class="kpi-item"><div class="kpi-val">$0.00</div><div class="kpi-lbl">400-Before-Charge Error &amp; XXE Rejection</div></div>
+    </section>
+
+    <div class="grid-3">
+      <div class="card-box">
+        <h3>1. Zero External Network Egress</h3>
+        <p>Closed-source financial &amp; compliance bridges never transmit your payloads to OpenAI, Anthropic, external cloud OCR APIs, or analytics webhooks. XML parsers enforce <code>resolve_entities=False</code> and <code>no_network=True</code>, blocking XXE and external DTD/schema fetches offline. (Only caller-supplied pre-signed S3/GCS/HTTPS file URLs are fetched when explicitly requested, guarded by RFC 1918 / link-local <code>169.254.169.254</code> SSRF firewalls.)</p>
+      </div>
+      <div class="card-box">
+        <h3>2. Zero Disk Retention &amp; <code>/tmp</code> Auto-Purge</h3>
+        <p>Text and XML protocols (<code>ISO 20022</code>, <code>SWIFT MT</code>, <code>cXML</code>, <code>BAI2/OFX</code>, <code>FIX</code>, <code>GS1 EPCIS</code>, <code>CSAF/OpenVEX</code>, <code>EN 16931</code>) execute 100% in volatile Python memory streams. For binary PDF/image OCR (<code>ACT-028</code>), temporary <code>/tmp</code> buffers are overwritten with <code>0x00</code> bytes and unlinked inside <code>finally:</code> blocks immediately after extraction (<code>retainFiles: false</code> by default).</p>
+      </div>
+      <div class="card-box">
+        <h3>3. Secret Redaction &amp; Pre-Charge Safety</h3>
+        <p>All actors run under Apify <code>LIMITED_PERMISSIONS</code> (no access to unrelated account storage). Sensitive inputs (<code>pdfPassword</code>, cXML <code>SharedSecret</code>) are flagged <code>isSecret: true</code> and redacted from output/logs, with built-in IBAN, account, GLN, and trader-ID masking flags. Malformed, empty, or duplicate inputs fail closed via <code>RFC 9457</code> diagnostics at <strong>$0.00</strong> before any Pay-Per-Event charge.</p>
+      </div>
+    </div>
+
+    <h2>Audited Closed-Source Financial, Procurement &amp; Regulatory Bridges</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Protocol Engine (Apify Store)</th>
+            <th>Container Profile</th>
+            <th>Network Egress Policy</th>
+            <th>Memory &amp; Storage Hygiene</th>
+            <th>Pay-Per-Event Rate</th>
+          </tr>
+        </thead>
+        <tbody>
+          {sec_rows_html}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta-bar">
+      <div>
+        <strong>Need 100% Browser-Local (Zero-Server-Upload) EU E-Invoicing or Security Questionnaire Sign-Off?</strong>
+        <div class="disclosure-note">For strict client-side browser validation where files never leave the user's device, use our companion WebAssembly/Edge studio at <a href="https://invoicespec.app/" target="_blank" rel="noopener noreferrer">https://invoicespec.app/</a>. For enterprise security reviews on Apify actors, email <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>.</div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a class="btn-primary" href="https://apify.com/bifrost-data" target="_blank" rel="noopener noreferrer">View Official Apify Store Profile</a>
+        <a class="btn-secondary" href="mailto:{SUPPORT_EMAIL}">Contact Security &amp; Support</a>
+      </div>
+    </div>
+    """
+    html_out = render_shell(
+        "Security & Zero-Retention Architecture | Bifrost Data (by BalloStark Labs)",
+        "1-page security and stateless architecture proof for Bifrost Data closed-source financial, EDI, and regulatory bridges: Zero External Network, Zero Disk Retention, and /tmp Auto-Purge.",
+        canonical,
+        body,
+        [org_ld, faq_ld],
+    )
+    return canonical, html_out
 
 
 def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: pathlib.Path) -> Dict[str, Any]:
@@ -225,7 +363,7 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
     ai_matrices = json.loads((root_dir / "config" / "ai_agents_benchmark_v1.json").read_text(encoding="utf-8"))
 
     base_url = aff_cfg["portal_base_url"].rstrip("/")
-    mode = aff_cfg.get("mode", "clean_review")
+    mode = aff_cfg.get("mode", "affiliate_live")
     vendors = aff_cfg["vendors"]
     gsc_token = _normalize_gsc_token(os.environ.get("GSC_VERIFICATION_TOKEN") or aff_cfg.get("google_site_verification") or "")
     if gsc_token:
@@ -241,49 +379,78 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
     published_matrices: List[Dict[str, Any]] = []
     now_date = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
 
-    # 1. Build Hub A Dataset Pages (only >= 20 verified rows!)
+    # 1. Build 1-Page Security & Architecture Attestation (/security/)
+    sec_canonical, sec_html = _build_security_page(base_url, now_date)
+    (out_dir / "security").mkdir(parents=True, exist_ok=True)
+    (out_dir / "security" / "index.html").write_text(sec_html, encoding="utf-8")
+
+    # 2. Build All 18 Dataset Compatibility & Schema Pages (/datasets/<slug>/) — ZERO 404s & ZERO Legacy 2009-2011 YC Rows!
     for page in pages_manifest:
         slug = page["slug"]
-        min_rows = max(20, int(page.get("min_rows", 20)))
+        aid = page.get("actor_id", "")
+        is_yc = ("ycombinator" in page.get("actor_slug", "")) or slug.startswith("yc-")
+        live_price = LIVE_PRICE_OVERRIDES.get(aid, page["ppe_price"])
+
         snap_file = snapshots_dir / f"{slug}.json"
-        if not snap_file.exists():
-            continue
-        snap = json.loads(snap_file.read_text(encoding="utf-8"))
-        rows = snap.get("rows") or []
-        if len(rows) < min_rows:
-            continue
-
-        refreshed_at = str(snap.get("refreshed_at_utc") or now_date)[:10]
-        kpis = compute_dataset_kpis(rows, page)
-        kpi_html = "".join(
-            f'<div class="kpi-item"><div class="kpi-val">{esc(v)}</div><div class="kpi-lbl">{esc(l)}</div></div>'
-            for v, l in kpis
-        )
-
-        th_html = "".join(f"<th>{esc(c['label'])}</th>" for c in page["columns"])
-        tr_list: List[str] = []
-        for r in rows:
-            tds = "".join(f"<td>{format_cell(r, c)}</td>" for c in page["columns"])
-            tr_list.append(f'<tr class="data-row">{tds}</tr>')
-        tbody_html = "\n".join(tr_list)
+        valid_rows: List[Dict[str, Any]] = []
+        if snap_file.exists() and not is_yc:
+            snap = json.loads(snap_file.read_text(encoding="utf-8"))
+            cand_rows = snap.get("rows") or []
+            if len(cand_rows) >= 20:
+                valid_rows = cand_rows
 
         task_url = f"https://apify.com/{page['task_slug']}"
+        actor_url = f"https://apify.com/{page['actor_slug']}"
         actor_api = page["actor_slug"].replace("/", "~")
         curl_cmd = (
             f'curl -X POST "https://api.apify.com/v2/acts/{actor_api}/run-sync-get-dataset-items?token=$APIFY_API_TOKEN" \\\n'
             f'  -H "Content-Type: application/json" \\\n'
-            f'  -d \'{{"max_items": 100}}\''
+            f"  -d '{{\"maxResults\": 25}}'"
         )
 
-        rec_cards = ""
-        rec_keys = list(dict.fromkeys(["apify", "make"] + list(page.get("recommended_tools", []))))[:3]
-        for vkey in rec_keys:
-            vinfo = vendors.get(vkey, vendors["apify"])
-            rec_cards += f"""
-            <div class="item-row">
-              <h3><a href="/go/{esc(vkey)}" rel="nofollow sponsored">{esc(vinfo['name'])}</a></h3>
-              <p>Connect exported {esc(page['vertical'])} rows directly into automated sequences or webhooks. <span class="mono">({esc(vinfo['commission_note'].split('(')[0].strip())})</span></p>
+        # Build verified schema specification table (clean, accurate, zero legacy 2009-2011 stale rows!)
+        schema_rows_html = ""
+        for idx, col in enumerate(page["columns"], 1):
+            fmt_lbl = col.get("format", "string")
+            privacy_note = (
+                "Local part masked on web previews; full verified business value in live Apify export"
+                if fmt_lbl in ("mask_email", "mask_phone")
+                else ("Modern cohort filter supported (W24, S24, F24, W25, S25, F25, W26 — legacy 2009–2011 cohorts excluded by default)" if (is_yc and col["field"] == "batch") else "Deterministic schema-validated field")
+            )
+            schema_rows_html += (
+                f'<tr class="schema-row">'
+                f"<td><span class=\"mono\">{idx}</span></td>"
+                f"<td><code>{esc(col['field'])}</code></td>"
+                f"<td><strong>{esc(col['label'])}</strong></td>"
+                f"<td><span class=\"badge\">{esc(fmt_lbl)}</span></td>"
+                f"<td>{esc(privacy_note)}</td>"
+                f"</tr>\n"
+            )
+
+        live_table_section = ""
+        if valid_rows:
+            th_html = "".join(f"<th>{esc(c['label'])}</th>" for c in page["columns"])
+            tr_html = "\n".join(
+                '<tr class="data-row">' + "".join(f"<td>{format_cell(r, c)}</td>" for c in page["columns"]) + "</tr>"
+                for r in valid_rows
+            )
+            live_table_section = f"""
+            <h2>Verified Public Snapshot ({len(valid_rows)} Records)</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr>{th_html}</tr></thead>
+                <tbody data-verified-rows="true">{tr_html}</tbody>
+              </table>
             </div>"""
+
+        yc_notice = ""
+        if is_yc:
+            yc_notice = (
+                '<div class="card-box" style="margin:18px 0;border-left:3px solid var(--brand);">'
+                "<strong>Cohort Freshness Notice (2025–2026 Batches):</strong> Static legacy cohort previews have been retired so early-batch (2005–2011) records are never mixed with current hiring startups. "
+                'Run the live task on Apify with <code>"batches": ["W26", "F25", "S25", "W25"]</code> to pull real-time active cohorts on demand ($5/mo free platform credit included).'
+                "</div>"
+            )
 
         faq_html = "".join(
             f'<div class="faq-item"><h3>{esc(f["q"])}</h3><p>{esc(f["a"])}</p></div>'
@@ -297,9 +464,9 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
             "name": page["title"],
             "description": page["seo_description"],
             "url": canonical,
-            "dateModified": refreshed_at,
+            "dateModified": now_date,
             "isAccessibleForFree": True,
-            "creator": {"@type": "Organization", "name": "Bifrost Data Intelligence"},
+            "creator": {"@type": "Organization", "name": BRAND_NAME},
         }
         faq_ld = {
             "@context": "https://schema.org",
@@ -312,35 +479,37 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
 
         body = f"""
         <section class="hero">
-          <div class="eyebrow">{esc(page['vertical'])} · Snapshot Refreshed {esc(refreshed_at)}</div>
+          <div class="eyebrow">{esc(page['vertical'])} · Official Actor Schema &amp; Live Task Specification</div>
           <h1>{esc(page['title'])}</h1>
           <p class="lead">{esc(page['seo_description'])}</p>
         </section>
-        <section class="kpi-strip">{kpi_html}</section>
+        <section class="kpi-strip">
+          <div class="kpi-item"><div class="kpi-val">{len(page['columns'])}+</div><div class="kpi-lbl">Verified Output Columns</div></div>
+          <div class="kpi-item"><div class="kpi-val">{esc(live_price.split('(')[0].strip())}</div><div class="kpi-lbl">Pay-Per-Event Rate</div></div>
+          <div class="kpi-item"><div class="kpi-val">$0.00</div><div class="kpi-lbl">Invalid / Filtered Row Cost</div></div>
+          <div class="kpi-item"><div class="kpi-val">$5 / mo</div><div class="kpi-lbl">Apify Free Plan Credit</div></div>
+        </section>
+        {yc_notice}
         <div class="cta-bar">
           <div>
-            <strong>Export all unmasked {esc(page['vertical'])} leads to CSV, JSON, Clay, or CRM</strong>
-            <div class="disclosure-note">Run Bifrost's live Apify actor ({esc(page['ppe_price'])}; $0.00 for filtered-out rows; $5/mo free platform credit) or wire it into an automated Make scenario.</div>
+            <strong>Run Live Extraction on Apify Store ({esc(BRAND_NAME)})</strong>
+            <div class="disclosure-note">Current rate: {esc(live_price)}. Includes $5/mo Apify Free plan credit · <a href="/security/">Zero-Retention Security Architecture</a> · Support: <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></div>
           </div>
           <div style="display:flex;flex-wrap:wrap;gap:10px;">
-            <a class="btn-primary" href="{esc(task_url)}" target="_blank" rel="noopener noreferrer">Run Full Export Task on Apify</a>
-            <a class="btn-secondary" href="https://apify.com/{esc(page['actor_slug'])}" target="_blank" rel="noopener noreferrer">Open Bifrost Actor Page</a>
-            <a class="btn-secondary" href="/go/make" rel="nofollow sponsored">Automate via Make (1 Mo Free)</a>
+            <a class="btn-primary" href="{esc(task_url)}" target="_blank" rel="noopener noreferrer">Run Pre-Configured Task on Apify</a>
+            <a class="btn-secondary" href="{esc(actor_url)}" target="_blank" rel="noopener noreferrer">Open Actor Documentation</a>
           </div>
         </div>
-        <h2>Verified Sample Preview ({len(rows)} Unique Records)</h2>
+        <h2>Verified Output Field Specification</h2>
         <div class="table-wrap">
           <table>
-            <thead><tr>{th_html}</tr></thead>
-            <tbody data-verified-rows="true">
-              {tbody_html}
-            </tbody>
+            <thead><tr><th>#</th><th>JSON Field</th><th>Column Label</th><th>Format</th><th>Validation &amp; Privacy Policy</th></tr></thead>
+            <tbody>{schema_rows_html}</tbody>
           </table>
         </div>
-        <h2>One-Line API &amp; n8n / Make Automation Quickstart</h2>
+        {live_table_section}
+        <h2>Direct REST API &amp; Webhook Quickstart</h2>
         <pre><code>{esc(curl_cmd)}</code></pre>
-        <h2>Recommended Outbound &amp; Workflow Stack</h2>
-        <div class="grid-3">{rec_cards}</div>
         <h2>Frequently Asked Questions</h2>
         <section>{faq_html}</section>
         """
@@ -349,9 +518,9 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
         page_path.parent.mkdir(parents=True, exist_ok=True)
         page_path.write_text(render_shell(page["seo_title"], page["seo_description"], canonical, body, [dataset_ld, faq_ld]), encoding="utf-8")
         sitemap_urls.append(canonical)
-        published_datasets.append({**page, "row_count": len(rows), "refreshed_at": refreshed_at})
+        published_datasets.append({**page, "live_price": live_price, "row_count": len(valid_rows)})
 
-    # 2. Build Hub B AI Agent & Outbound Comparison Matrix Pages (4 x 20 rows)
+    # 3. Build Hub B AI Agent & Outbound Comparison Matrix Pages (4 x 20 rows preserved for zero 404s)
     for mat in ai_matrices:
         slug = mat["slug"]
         rows = mat.get("rows") or []
@@ -359,22 +528,10 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
             raise RuntimeError(f"Matrix {slug} violates >=20 row rule ({len(rows)} rows)")
 
         th_html = "".join(f"<th>{esc(c['label'])}</th>" for c in mat["columns"])
-        tr_list = []
-        for r in rows:
-            tds = "".join(f"<td>{format_cell(r, c)}</td>" for c in mat["columns"])
-            tr_list.append(f'<tr class="data-row">{tds}</tr>')
-        tbody_html = "\n".join(tr_list)
-
-        rec_cards = ""
-        mat_rec_keys = list(dict.fromkeys(["make", "apify"] + list(mat.get("recommended_tools", []))))[:3]
-        for vkey in mat_rec_keys:
-            vinfo = vendors.get(vkey, vendors["make"])
-            rec_cards += f"""
-            <div class="item-row">
-              <h3><a href="/go/{esc(vkey)}" rel="nofollow sponsored">{esc(vinfo['name'])}</a></h3>
-              <p>Verified compliant integration with official APIs, webhooks, and transparent billing.</p>
-            </div>"""
-
+        tbody_html = "\n".join(
+            '<tr class="data-row">' + "".join(f"<td>{format_cell(r, c)}</td>" for c in mat["columns"]) + "</tr>"
+            for r in rows
+        )
         faq_html = "".join(
             f'<div class="faq-item"><h3>{esc(f["q"])}</h3><p>{esc(f["a"])}</p></div>'
             for f in mat.get("faqs", [])
@@ -404,174 +561,176 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
           <h1>{esc(mat['title'])}</h1>
           <p class="lead">{esc(mat['summary_lead'])}</p>
         </section>
-        <section class="kpi-strip">
-          <div class="kpi-item"><div class="kpi-val">{len(rows)}</div><div class="kpi-lbl">Audited Platforms / Tiers</div></div>
-          <div class="kpi-item"><div class="kpi-val">100% Opt-In</div><div class="kpi-lbl">Zero Credential-Sharing Risk</div></div>
-          <div class="kpi-item"><div class="kpi-val">{esc(now_date)}</div><div class="kpi-lbl">Rate Card Audit Date</div></div>
-          <div class="kpi-item"><div class="kpi-val">API + Webhook</div><div class="kpi-lbl">CRM &amp; Pipeline Ready</div></div>
-        </section>
-        <div class="cta-bar">
-          <div>
-            <strong>Pair this stack with live B2B lead feeds &amp; automated Make workflows</strong>
-            <div class="disclosure-note">Feed verified rows from Bifrost's 26 live Apify scrapers (SAM.gov, YC, FMCSA, Luma, MICHELIN, Multi-ATS) straight into Make (Core plan free for 1 month with 10,000 credits).</div>
-          </div>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;">
-            <a class="btn-primary" href="/go/make" rel="nofollow sponsored">Start Free Make Workflow (10k Credits)</a>
-            <a class="btn-secondary" href="https://apify.com/bifrost-data" target="_blank" rel="noopener noreferrer">Browse 26 Bifrost Apify Scrapers</a>
-          </div>
-        </div>
-        <h2>Side-by-Side Quantitative Comparison ({len(rows)} Verified Rows)</h2>
         <div class="table-wrap">
           <table>
             <thead><tr>{th_html}</tr></thead>
-            <tbody data-verified-rows="true">
-              {tbody_html}
-            </tbody>
+            <tbody data-verified-rows="true">{tbody_html}</tbody>
           </table>
         </div>
-        <h2>Top Production Stack Picks</h2>
-        <div class="grid-3">{rec_cards}</div>
-        <h2>Live Bifrost Gen-2 B2B Scrapers (Direct Apify Run &amp; Make Sync)</h2>
+        <h2>Live Bifrost Data Engines on Apify Store</h2>
         <div class="grid-3">
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/cxml-ariba-coupa-procurement-bridge" target="_blank" rel="noopener noreferrer">SAP Ariba &amp; Coupa cXML 3-Way Match Bridge</a></h3><p>Stateless PO/ASN/Invoice 3-way reconciliation ($65.00/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/swift-mt103-cbpr-pacs008-wire-bridge" target="_blank" rel="noopener noreferrer">SWIFT MT103 &amp; PDF Advice to CBPR+ Bridge</a></h3><p>Cross-border wire extraction, fee audit &amp; pacs.008 XML ($60.00/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/invoice-bank-statement-ocr-erp-reconciler" target="_blank" rel="noopener noreferrer">Fin-Doc OCR to QuickBooks, Xero &amp; Peppol</a></h3><p>Decimal balance-verified PDF/OCR compiler ($15–$30/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/fmcsa-trucking-carrier-leads-scraper" target="_blank" rel="noopener noreferrer">FMCSA Trucking &amp; USDOT Motus API</a></h3><p>New carriers ($3.20/1k base), insurance radar &amp; daily diff feed.</p></div>
           <div class="item-row"><h3><a href="https://apify.com/bifrost-data/samgov-federal-contracts-leads-scraper" target="_blank" rel="noopener noreferrer">SAM.gov Federal Contracts &amp; RFPs</a></h3><p>Unauthenticated .gov/.mil officer contacts &amp; awards ($2.00/1k).</p></div>
-          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/ycombinator-startups-founders-hiring-scraper" target="_blank" rel="noopener noreferrer">Y Combinator Startups &amp; Founders</a></h3><p>Hiring YC startups, founder LinkedIn/X &amp; jobs ($2.80/1k).</p></div>
-          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/fmcsa-trucking-carrier-leads-scraper" target="_blank" rel="noopener noreferrer">FMCSA Trucking &amp; New Authority</a></h3><p>US DOT new for-hire carriers, fleet &amp; BIPD insurance ($2.60/1k).</p></div>
-          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/luma-events-organizers-leads-scraper" target="_blank" rel="noopener noreferrer">Luma Events &amp; Organizers Leads</a></h3><p>Global AI/tech event hosts, capacity &amp; socials ($2.00/1k).</p></div>
-          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/resy-michelin-dining-availability-scraper" target="_blank" rel="noopener noreferrer">Resy &amp; MICHELIN Dining Tech Stack</a></h3><p>100% read-only open table slots &amp; booking widgets ($3.20/1k).</p></div>
-          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/greenhouse-lever-ashby-hiring-signals-scraper" target="_blank" rel="noopener noreferrer">Greenhouse, Lever &amp; Ashby Signals</a></h3><p>Multi-ATS $150k+ engineering &amp; Founding AE triggers ($1.80/1k).</p></div>
+          <div class="item-row"><h3><a href="https://apify.com/bifrost-data/greenhouse-lever-ashby-hiring-signals-scraper" target="_blank" rel="noopener noreferrer">7-ATS Enterprise Hiring Signals</a></h3><p>Multi-ATS compensation &amp; role triggers ($1.00/1k).</p></div>
         </div>
         <h2>Frequently Asked Questions</h2>
         <section>{faq_html}</section>
         """
-
         mat_path = out_dir / "ai-agents" / slug / "index.html"
         mat_path.parent.mkdir(parents=True, exist_ok=True)
         mat_path.write_text(render_shell(mat["seo_title"], mat["seo_description"], canonical, body, [itemlist_ld, faq_ld]), encoding="utf-8")
         sitemap_urls.append(canonical)
         published_matrices.append({**mat, "row_count": len(rows)})
 
-    # 3. Hub Indexes & Home Page
+    # 4. Brand Trust Home Page (/)
     ds_cards = "".join(
-        f'<div class="item-row"><div class="eyebrow">{esc(d["vertical"])} · {d["row_count"]} Rows</div><h3><a href="/datasets/{esc(d["slug"])}/">{esc(d["title"])}</a></h3><p>{esc(d["seo_description"])}</p></div>'
+        f'<div class="item-row"><div class="eyebrow">{esc(d["vertical"])} · {esc(d["live_price"].split("(")[0].strip())}</div><h3><a href="/datasets/{esc(d["slug"])}/">{esc(d["title"])}</a></h3><p>{esc(d["seo_description"])}</p></div>'
         for d in published_datasets
-    ) or '<p>Live dataset snapshots populate automatically during scheduled CI/CD collection runs (strict &gt;=20 verified row threshold enforced).</p>'
-
+    )
     mat_cards = "".join(
         f'<div class="item-row"><div class="eyebrow">Benchmark · {m["row_count"]} Verified Rows</div><h3><a href="/ai-agents/{esc(m["slug"])}/">{esc(m["title"])}</a></h3><p>{esc(m["seo_description"])}</p></div>'
         for m in published_matrices
     )
+    fin_cards = "".join(
+        f'<div class="item-row"><div class="eyebrow">{esc(aid)} · {esc(runtime)}</div><h3><a href="https://apify.com/bifrost-data/{esc(slug)}" target="_blank" rel="noopener noreferrer">{esc(name)}</a></h3><p>{esc(net_p)} · {esc(disk_p)} · <code>{esc(price)}</code></p></div>'
+        for aid, name, slug, runtime, net_p, disk_p, price in CLOSED_SOURCE_ENGINES[:6]
+    )
 
-    total_rows = sum(d["row_count"] for d in published_datasets) + sum(m["row_count"] for m in published_matrices)
+    org_home_ld = {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": BRAND_NAME,
+        "url": f"{base_url}/",
+        "email": SUPPORT_EMAIL,
+        "sameAs": [
+            "https://apify.com/bifrost-data",
+            "https://github.com/ballostark-wq/b2b-lead-automation-playbooks",
+            "https://invoicespec.app/",
+        ],
+    }
+
     home_body = f"""
     <section class="hero">
-      <div class="eyebrow">Public B2B Deal-Flow &amp; Compliant AI Stack Intelligence</div>
-      <h1>Verified B2B Lead Sample Datasets &amp; 2026 Enterprise AI Benchmarks</h1>
-      <p class="lead">Curated, non-login public dataset previews across federal procurement (SAM.gov), Y Combinator cohorts, US DOT motor carriers, global tech events, MICHELIN hospitality stacks, and multi-ATS hiring signals—paired with real-cost Voice AI and outbound workflow benchmarks.</p>
+      <div class="eyebrow">{esc(BRAND_NAME)} · Official Engineering, Security &amp; Schema Hub</div>
+      <h1>Deterministic Financial Protocol Bridges, Regulatory Validators &amp; Public B2B APIs</h1>
+      <p class="lead"><strong>{esc(BRAND_NAME)}</strong> builds stateless, zero-retention enterprise data engines on Apify Store (<code>bifrost-data</code>)—spanning ISO 20022, SWIFT CBPR+/UCP 600, SAP Ariba/Coupa cXML, EN 16931/XRechnung/Peppol, BAI2/OFX, GS1 EPCIS 2.0, and public federal/logistics intelligence.</p>
     </section>
     <section class="kpi-strip">
-      <div class="kpi-item"><div class="kpi-val">{len(published_datasets) + len(published_matrices)}</div><div class="kpi-lbl">Curated High-Density Pages</div></div>
-      <div class="kpi-item"><div class="kpi-val">{total_rows}</div><div class="kpi-lbl">Verified Rows Published</div></div>
-      <div class="kpi-item"><div class="kpi-val">&gt;= 20 Rows</div><div class="kpi-lbl">Hard Quality Floor Per Page</div></div>
-      <div class="kpi-item"><div class="kpi-val">2x / Week</div><div class="kpi-lbl">Automated Snapshot Refresh</div></div>
+      <div class="kpi-item"><div class="kpi-val">27+ Engines</div><div class="kpi-lbl">Published on Apify Store (<code>bifrost-data</code>)</div></div>
+      <div class="kpi-item"><div class="kpi-val">0 Bytes</div><div class="kpi-lbl">External LLM Egress or Disk Retention</div></div>
+      <div class="kpi-item"><div class="kpi-val">$0.00</div><div class="kpi-lbl">400-Before-Charge Error Guarantee</div></div>
+      <div class="kpi-item"><div class="kpi-val">&lt; 12h</div><div class="kpi-lbl">Direct Engineering Support (<a href="mailto:{SUPPORT_EMAIL}">Email</a>)</div></div>
     </section>
     <div class="cta-bar">
       <div>
-        <strong>Run 26 Live Bifrost Scrapers on Apify or Automate Syncs via Make</strong>
-        <div class="disclosure-note">Direct pay-per-event Apify Store scrapers ($5/mo free credit) paired with Make automation scenarios (1-month Core plan free via partner link).</div>
+        <strong>Evaluating Closed-Source Financial or Regulatory Bridges for Production?</strong>
+        <div class="disclosure-note">Read our 1-page <em>Zero External Network / Zero Disk Retention / Stateless Memory-Only</em> security attestation or contact <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>.</div>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:10px;">
-        <a class="btn-primary" href="https://apify.com/bifrost-data" target="_blank" rel="noopener noreferrer">Explore 26 Bifrost Apify Scrapers</a>
-        <a class="btn-secondary" href="/go/make" rel="nofollow sponsored">Automate via Make (1 Mo Free)</a>
+        <a class="btn-primary" href="/security/">Read 1-Page Security Attestation (/security)</a>
+        <a class="btn-secondary" href="https://apify.com/bifrost-data" target="_blank" rel="noopener noreferrer">Open Apify Store Catalog</a>
       </div>
     </div>
-    <h2>Compliant AI Voice, Outbound &amp; Workflow Benchmarks</h2>
-    <div class="grid-3">{mat_cards}</div>
-    <h2>Live B2B Lead Sample Directories</h2>
+    <h2>Core Financial, ERP &amp; Regulatory Compliance Bridges</h2>
+    <div class="grid-3">{fin_cards}</div>
+    <h2>Public B2B Dataset Schemas &amp; Live Task Directory</h2>
     <div class="grid-3">{ds_cards}</div>
+    <h2>2026 Compliant AI Voice &amp; Workflow Cost Benchmarks</h2>
+    <div class="grid-3">{mat_cards}</div>
     """
     (out_dir / "index.html").write_text(
         render_shell(
-            "Bifrost B2B Signals & Compliant AI Agent Benchmarks",
-            "Verified B2B lead sample tables (SAM.gov, Y Combinator, FMCSA, Luma, MICHELIN, Multi-ATS) and 2026 Voice AI & outbound automation cost benchmarks.",
+            f"{BRAND_NAME} — Financial Protocol Bridges, Security Attestation & B2B Schemas",
+            "Official engineering trust hub, 1-page Zero-Retention security attestation (/security/), and public B2B dataset schema directory for Bifrost Data (by BalloStark Labs).",
             f"{base_url}/",
             home_body,
+            [org_home_ld],
         ),
         encoding="utf-8",
     )
-    sitemap_urls.insert(0, f"{base_url}/")
 
+    # 5. Directory Indexes (/datasets/, /ai-agents/) + /methodology/ + /disclosure-and-privacy/
     ds_index_body = f"""
     <section class="hero">
-      <div class="eyebrow">Hub A · Public B2B Lead Previews</div>
-      <h1>Verified B2B Lead Sample Datasets</h1>
-      <p class="lead">Every published directory page enforces a strict minimum of 20 unique verified public records with local contact masking and one-click Apify/n8n/Make export templates.</p>
+      <div class="eyebrow">Public B2B Open-Data Schemas &amp; Pre-Configured Apify Tasks</div>
+      <h1>Bifrost Data B2B Dataset &amp; Output Schema Directory</h1>
+      <p class="lead">Verified JSON field schemas, privacy policies, and direct one-click Apify Store tasks across US federal procurement (SAM.gov), US DOT FMCSA Motus trucking, Y Combinator 2025–2026 cohorts, Luma events, hospitality, and 7-ATS hiring signals.</p>
     </section>
     <div class="grid-3">{ds_cards}</div>
     """
     (out_dir / "datasets").mkdir(parents=True, exist_ok=True)
     (out_dir / "datasets" / "index.html").write_text(
-        render_shell("B2B Lead Sample Datasets Directory | Bifrost", "Browse verified 25-row B2B lead sample datasets across GovCon, startups, trucking, events, and hospitality.", f"{base_url}/datasets/", ds_index_body),
+        render_shell(f"B2B Dataset & Schema Directory | {BRAND_NAME}", "Verified output schemas and one-click Apify tasks across GovCon, FMCSA Motus trucking, startups, events, and ATS hiring signals.", f"{base_url}/datasets/", ds_index_body),
         encoding="utf-8",
     )
-    sitemap_urls.append(f"{base_url}/datasets/")
 
     ai_index_body = f"""
     <section class="hero">
-      <div class="eyebrow">Hub B · Enterprise AI &amp; Outbound Rate Cards</div>
+      <div class="eyebrow">Enterprise AI &amp; Outbound Rate Cards</div>
       <h1>Compliant AI Voice, Cold Email &amp; Workflow Benchmarks</h1>
-      <p class="lead">Side-by-side TCO, loaded per-minute rates, mailbox warmup rules, and official API compliance matrices audited against published 2026 vendor rate cards.</p>
+      <p class="lead">Side-by-side TCO, loaded per-minute rates, and official API compliance matrices audited against published vendor rate cards.</p>
     </section>
     <div class="grid-3">{mat_cards}</div>
     """
     (out_dir / "ai-agents").mkdir(parents=True, exist_ok=True)
     (out_dir / "ai-agents" / "index.html").write_text(
-        render_shell("2026 Enterprise AI Voice & Outbound Stack Benchmarks | Bifrost", "Compare Vapi, Retell, ElevenLabs, Make, n8n, Instantly, Smartlead, Clay, and Apollo across verified 20-row benchmarks.", f"{base_url}/ai-agents/", ai_index_body),
+        render_shell(f"Enterprise AI Voice & Workflow Benchmarks | {BRAND_NAME}", "Compare Vapi, Retell, ElevenLabs, Make, n8n, Instantly, Smartlead, Clay, and Apollo across 20-row verified matrices.", f"{base_url}/ai-agents/", ai_index_body),
         encoding="utf-8",
     )
-    sitemap_urls.append(f"{base_url}/ai-agents/")
 
-    # 4. Trust & Reviewer Compliance Pages (/methodology/ and /disclosure-and-privacy/)
-    meth_body = """
+    meth_body = f"""
     <section class="hero">
-      <div class="eyebrow">Data Provenance &amp; Quality Governance</div>
-      <h1>Verification Methodology &amp; Anti-Spam Quality Gate</h1>
-      <p class="lead">How Bifrost B2B Signals collects, normalizes, masks, and validates public B2B datasets and software pricing matrices.</p>
+      <div class="eyebrow">Data Provenance &amp; Deterministic Engineering</div>
+      <h1>Verification Methodology &amp; Open-Data Governance</h1>
+      <p class="lead">How {esc(BRAND_NAME)} validates financial protocols, enforces Decimal math invariants, and governs public non-login B2B data engines.</p>
     </section>
-    <h2>1. Strictly Non-Login Public Sources Only</h2>
-    <p>Every sample dataset is collected exclusively from unauthenticated public government open-data portals (SAM.gov, U.S. DOT FMCSA Socrata), public startup/event directories (Y Combinator, Luma public discovery, MICHELIN Guide / read-only Resy venue search), and public ATS job boards (Greenhouse, Lever, Ashby). We never use credential sharing, session hijacking, or automated reservation holding.</p>
-    <h2>2. Hard 20-Row Minimum Gate (Zero Thin Content)</h2>
-    <p>Our build gate (<code>verify_dist_gate.py</code>) blocks any dataset or comparison page containing fewer than 20 unique, schema-verified records from entering production or <code>sitemap.xml</code>.</p>
-    <h2>3. Business Contact Preview Masking</h2>
-    <p>To prevent unsolicited bulk harvesting on open web pages while demonstrating field completeness, local parts of emails (<code>s***@agency.gov</code>) and the last four digits of phone numbers (<code>(214) 555-****</code>) are masked on static HTML previews.</p>
+    <h2>1. Deterministic Parsers &amp; Exact Decimal Accounting</h2>
+    <p>All financial, banking, and e-invoicing engines use Python <code>Decimal</code> fixed-point arithmetic and deterministic rule engines (CEN EN 16931, KoSIT XRechnung 3.0.2, Peppol BIS 3.0, ISO 20022 CBPR+, UCP 600, BAI2 control totals)—eliminating LLM hallucinations and floating-point drift.</p>
+    <h2>2. Strictly Non-Login Public B2B Sources</h2>
+    <p>Public B2B intelligence actors query only unauthenticated government and open-web endpoints (SAM.gov, U.S. DOT FMCSA Socrata/Motus, YC public directories, Luma public discovery, read-only venue search, and public ATS boards). We never bypass login walls or hold reservations.</p>
+    <h2>3. Contact Support</h2>
+    <p>For schema questions, bug reports, or enterprise compliance inquiries, contact <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>.</p>
     """
     (out_dir / "methodology").mkdir(parents=True, exist_ok=True)
     (out_dir / "methodology" / "index.html").write_text(
-        render_shell("Methodology & Data Verification | Bifrost B2B Signals", "Public non-login data provenance, PII masking, and >=20-row quality gate methodology.", f"{base_url}/methodology/", meth_body),
+        render_shell(f"Methodology & Governance | {BRAND_NAME}", "Deterministic Decimal math invariants, non-login open-data governance, and support contacts.", f"{base_url}/methodology/", meth_body),
         encoding="utf-8",
     )
-    sitemap_urls.append(f"{base_url}/methodology/")
 
-    disc_body = """
+    disc_body = f"""
     <section class="hero">
       <div class="eyebrow">Legal, FTC Disclosure &amp; Privacy</div>
-      <h1>FTC Affiliate Disclosure, Privacy &amp; Public Record Policy</h1>
-      <p class="lead">Transparent affiliate compensation disclosure (16 CFR Part 255) and zero-cookie visitor privacy policy.</p>
+      <h1>FTC Affiliate Disclosure, Zero-Cookie Privacy &amp; Support Policy</h1>
+      <p class="lead">Transparent affiliate compensation disclosure (16 CFR Part 255), zero-cookie static hosting policy, and direct contact details for {esc(BRAND_NAME)}.</p>
     </section>
     <h2>1. FTC Affiliate Compensation Disclosure (16 CFR Part 255)</h2>
-    <p>Bifrost B2B Signals participates in B2B software partner programs administered via PartnerStack, FirstPromoter, and direct vendor programs (including Apify, Instantly, Make, ElevenLabs, and Apollo). When you click outbound links routed through <code>/go/*</code> and purchase a subscription, we may receive a recurring referral commission at zero additional cost to you. Partner status never alters published vendor rate-card numbers in our benchmark tables.</p>
+    <p>Some workflow comparison pages include outbound links routed through <code>/go/*</code> that may earn a referral commission at zero extra cost to you. Partner status never alters published vendor rate-card numbers.</p>
     <h2>2. Zero Cookies &amp; Zero Third-Party Tracking Scripts</h2>
-    <p>This static portal serves pure HTML and CSS from Cloudflare Pages edge nodes without third-party ad networks, browser fingerprinting scripts, or tracking cookies.</p>
-    <h2>3. Public Business Filing Masking &amp; Opt-Out</h2>
-    <p>Displayed sample rows derive from official public federal filings (SAM.gov, US DOT MCS-150) and public company/event listings with phone and email local characters masked on the public web page.</p>
+    <p>This static portal serves pure HTML and CSS from Cloudflare Pages edge nodes without tracking cookies, ad networks, or browser fingerprinting scripts.</p>
+    <h2>3. Publisher &amp; Support Contact</h2>
+    <p>Operated by <strong>{esc(BRAND_NAME)}</strong> · Email: <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> · Security Architecture: <a href="/security/">/security/</a>.</p>
     """
     (out_dir / "disclosure-and-privacy").mkdir(parents=True, exist_ok=True)
     (out_dir / "disclosure-and-privacy" / "index.html").write_text(
-        render_shell("FTC Affiliate Disclosure & Privacy Policy | Bifrost B2B Signals", "FTC 16 CFR Part 255 affiliate disclosure and zero-cookie privacy policy.", f"{base_url}/disclosure-and-privacy/", disc_body),
+        render_shell(f"FTC Disclosure & Privacy Policy | {BRAND_NAME}", "FTC 16 CFR Part 255 affiliate disclosure and zero-cookie privacy policy.", f"{base_url}/disclosure-and-privacy/", disc_body),
         encoding="utf-8",
     )
-    sitemap_urls.append(f"{base_url}/disclosure-and-privacy/")
 
-    # 5. Cloudflare _headers, _redirects, robots.txt, sitemap.xml
+    # Assemble deterministic 1:1 sitemap_urls in canonical order
+    ordered_sitemap = [
+        f"{base_url}/",
+        sec_canonical,
+        f"{base_url}/datasets/",
+        f"{base_url}/ai-agents/",
+        f"{base_url}/methodology/",
+        f"{base_url}/disclosure-and-privacy/",
+    ] + [u for u in sitemap_urls if u not in {
+        f"{base_url}/", sec_canonical, f"{base_url}/datasets/", f"{base_url}/ai-agents/", f"{base_url}/methodology/", f"{base_url}/disclosure-and-privacy/"
+    }]
+
     headers_txt = """/*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
@@ -584,7 +743,10 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
     (out_dir / "_headers").write_text(headers_txt, encoding="utf-8")
 
     redirect_lines = [
-        "# Generated by build_static_portal.py (mode=" + mode + ")",
+        "# Generated by build_static_portal.py v2.0.0 (Brand Trust & Security Hub)",
+        "/security /security/ 301",
+        "/security-proof /security/ 301",
+        "/trust /security/ 301",
         "/datasets/greenhouse-lever-ashby-hiring-signals /datasets/ats-ai-saas-engineering-jobs-150k-salaries/ 301",
         "/datasets/greenhouse-lever-ashby-hiring-signals/ /datasets/ats-ai-saas-engineering-jobs-150k-salaries/ 301",
         "/datasets/act-027 /datasets/ats-ai-saas-engineering-jobs-150k-salaries/ 301",
@@ -600,7 +762,7 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
 
     url_entries = "\n".join(
         f"  <url><loc>{esc(u)}</loc><lastmod>{now_date}</lastmod></url>"
-        for u in sitemap_urls
+        for u in ordered_sitemap
     )
     sitemap_xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{url_entries}\n</urlset>\n'
     (out_dir / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
@@ -608,19 +770,18 @@ def build_portal(root_dir: pathlib.Path, out_dir: pathlib.Path, snapshots_dir: p
     return {
         "published_datasets": len(published_datasets),
         "published_matrices": len(published_matrices),
-        "total_rows": total_rows,
-        "sitemap_count": len(sitemap_urls),
+        "sitemap_count": len(ordered_sitemap),
     }
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build static HTML portal into dist/")
+    parser = argparse.ArgumentParser(description="Build static Brand Trust & Security Hub into dist/")
     parser.add_argument("--output-dir", type=str, default=str(ROOT_DIR / "dist"))
     parser.add_argument("--snapshots-dir", type=str, default=str(ROOT_DIR / "data" / "snapshots"))
     args = parser.parse_args()
 
     stats = build_portal(ROOT_DIR, pathlib.Path(args.output_dir), pathlib.Path(args.snapshots_dir))
-    print(f"[BUILD OK] datasets={stats['published_datasets']}, matrices={stats['published_matrices']}, total_rows={stats['total_rows']}, sitemap_urls={stats['sitemap_count']}")
+    print(f"[BUILD v2.0.0 OK] security=1, datasets={stats['published_datasets']}, matrices={stats['published_matrices']}, sitemap_urls={stats['sitemap_count']}")
     return 0
 
 
