@@ -193,6 +193,24 @@ def collect_samgov(cfg: Dict[str, Any], target_rows: int) -> List[Dict[str, Any]
     return results
 
 
+def _parse_yc_batch_sort_key(batch_raw: Any) -> tuple[int, int]:
+    """Parses YC batch code (e.g., 'W26', 'S25', 'F24', 'W09', 'Winter 2025') -> (year, season_rank).
+    Returns (0, 0) if unparseable. Used to enforce modern >=2023 cohorts and block legacy 2009-2011 rows.
+    """
+    s = str(batch_raw or "").strip().upper()
+    m_short = re.match(r"^([WSFX])(\d{2})$", s)
+    season_map = {"W": 1, "X": 2, "S": 3, "F": 4}
+    if m_short:
+        yy = int(m_short.group(2))
+        year = (2000 + yy) if yy <= 40 else (1900 + yy)
+        return (year, season_map.get(m_short.group(1), 0))
+    m_long = re.search(r"(WINTER|SPRING|SUMMER|FALL)\s+(20\d{2})", s)
+    if m_long:
+        lmap = {"WINTER": 1, "SPRING": 2, "SUMMER": 3, "FALL": 4}
+        return (int(m_long.group(2)), lmap.get(m_long.group(1), 0))
+    return (0, 0)
+
+
 def collect_yc(cfg: Dict[str, Any], target_rows: int) -> List[Dict[str, Any]]:
     mode = cfg.get("mode", "hiring")
     endpoint = "hiring.json" if mode == "hiring" else "all.json"
@@ -204,8 +222,17 @@ def collect_yc(cfg: Dict[str, Any], target_rows: int) -> List[Dict[str, Any]]:
     inds_any = [x.lower() for x in (cfg.get("industries_any") or [])]
     min_t = int(cfg.get("min_team", 0))
     max_t = int(cfg.get("max_team", 999999))
-    out: List[Dict[str, Any]] = []
+    min_batch_year = int(cfg.get("min_batch_year", 2023))
+    modern_rows = []
     for r in rows:
+        byear, bseason = _parse_yc_batch_sort_key(r.get("batch"))
+        if byear >= min_batch_year:
+            modern_rows.append(((byear, bseason, int(r.get("id") or 0)), r))
+    modern_rows.sort(key=lambda item: item[0], reverse=True)
+    sorted_candidates = [item[1] for item in modern_rows]
+
+    out: List[Dict[str, Any]] = []
+    for r in sorted_candidates:
         if str(r.get("status") or "Active") != "Active":
             continue
         tsize = int(r.get("team_size") or 0)
